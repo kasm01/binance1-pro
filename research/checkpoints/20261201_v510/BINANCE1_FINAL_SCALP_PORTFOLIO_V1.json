@@ -1,0 +1,683 @@
+{
+  "scope": "development calibration retrospective measured-only counterfactual; not full causal replay; no EV/AMMG admission applied; actual EV gate rejects all 14834 audited late-calibration candidates",
+  "assumptions": {
+    "initial": 2000,
+    "leverage": 2,
+    "slots": 8,
+    "max_side": 4,
+    "margin_max": 250,
+    "margin_rule": "min(250, realized equity/8, available realized cash)",
+    "cost_roi": 0.28,
+    "extra_stress_roi": 0.16,
+    "stop_gross_roi": 0.75,
+    "horizon_s": 300,
+    "drawdown": "realized only; no intratrade mark-to-market",
+    "missing": "excluded retrospectively before admission, may bias results",
+    "tie": "observed_ms,symbol,direction",
+    "correlation": "not applied; same-symbol exclusion only"
+  },
+  "profiles": {
+    "ULTRA_EARLY": {
+      "normal": {
+        "counts": {
+          "candidates": 9534,
+          "measured": 8453,
+          "opened": 3598,
+          "side_full": 640,
+          "symbol_busy": 4215,
+          "unavailable": 1081
+        },
+        "wins": 1764,
+        "losses": 1834,
+        "flat": 0,
+        "gross_profit": 1037.9103981595285,
+        "gross_loss": -2430.1799378339915,
+        "net": -1392.2695396744652,
+        "final": 607.7304603255348,
+        "return_pct": -69.61347698372326,
+        "pf": 0.42709199512387275,
+        "realized_dd_pct": 69.64672701630525,
+        "max_open": 8,
+        "worst_trade": -6.209073544460223,
+        "mean_roi": -0.2641106484715609,
+        "reasons": {
+          "LOCK": 1756,
+          "STOP": 1384,
+          "TIME": 458
+        },
+        "by_direction": {
+          "LONG": {
+            "n": 1854,
+            "wins": 946,
+            "losses": 908,
+            "pnl": -640.4526268414642
+          },
+          "SHORT": {
+            "n": 1744,
+            "wins": 818,
+            "losses": 926,
+            "pnl": -751.8169128329986
+          }
+        },
+        "daily": {
+          "2026-11-15": {
+            "wins": 1764,
+            "pnl": -1392.2695396744655,
+            "losses": 1834
+          }
+        }
+      },
+      "stress": {
+        "counts": {
+          "candidates": 9534,
+          "measured": 8453,
+          "opened": 3598,
+          "side_full": 640,
+          "symbol_busy": 4215,
+          "unavailable": 1081
+        },
+        "wins": 1374,
+        "losses": 2224,
+        "flat": 0,
+        "gross_profit": 506.471798115309,
+        "gross_loss": -2211.3911497558693,
+        "net": -1704.9193516405644,
+        "final": 295.08064835943554,
+        "return_pct": -85.24596758202823,
+        "pf": 0.22902859051924032,
+        "realized_dd_pct": 85.25916703735957,
+        "max_open": 8,
+        "worst_trade": -4.75486308939527,
+        "mean_roi": -0.4241106484715609,
+        "reasons": {
+          "LOCK": 1756,
+          "STOP": 1384,
+          "TIME": 458
+        },
+        "by_direction": {
+          "LONG": {
+            "n": 1854,
+            "wins": 743,
+            "losses": 1111,
+            "pnl": -819.9981745214385
+          },
+          "SHORT": {
+            "n": 1744,
+            "wins": 631,
+            "losses": 1113,
+            "pnl": -884.9211771191269
+          }
+        },
+        "daily": {
+          "2026-11-15": {
+            "wins": 1374,
+            "pnl": -1704.919351640562,
+            "losses": 2224
+          }
+        }
+      }
+    },
+    "EARLY": {
+      "normal": {
+        "counts": {
+          "candidates": 8115,
+          "measured": 7273,
+          "opened": 3572,
+          "unavailable": 842,
+          "side_full": 497,
+          "symbol_busy": 3204
+        },
+        "wins": 1772,
+        "losses": 1800,
+        "flat": 0,
+        "gross_profit": 1076.780971775953,
+        "gross_loss": -2439.5134437513398,
+        "net": -1362.732471975383,
+        "final": 637.2675280246169,
+        "return_pct": -68.13662359876915,
+        "pf": 0.44139169412411305,
+        "realized_dd_pct": 68.1947290678296,
+        "max_open": 8,
+        "worst_trade": -5.190086541363063,
+        "mean_roi": -0.25544460321537554,
+        "reasons": {
+          "LOCK": 1781,
+          "STOP": 1379,
+          "TIME": 412
+        },
+        "by_direction": {
+          "LONG": {
+            "n": 1844,
+            "wins": 948,
+            "losses": 896,
+            "pnl": -651.1392885616652
+          },
+          "SHORT": {
+            "n": 1728,
+            "wins": 824,
+            "losses": 904,
+            "pnl": -711.5931834137214
+          }
+        },
+        "daily": {
+          "2026-11-15": {
+            "wins": 1772,
+            "pnl": -1362.732471975387,
+            "losses": 1800
+          }
+        }
+      },
+      "stress": {
+        "counts": {
+          "candidates": 8115,
+          "measured": 7273,
+          "opened": 3572,
+          "unavailable": 842,
+          "side_full": 497,
+          "symbol_busy": 3204
+        },
+        "wins": 1402,
+        "losses": 2170,
+        "flat": 0,
+        "gross_profit": 528.4885470528088,
+        "gross_loss": -2217.411322411773,
+        "net": -1688.9227753589585,
+        "final": 311.0772246410416,
+        "return_pct": -84.44613876794791,
+        "pf": 0.23833582056305047,
+        "realized_dd_pct": 84.45696368218039,
+        "max_open": 8,
+        "worst_trade": -5.338090393951515,
+        "mean_roi": -0.4154446032153755,
+        "reasons": {
+          "LOCK": 1781,
+          "STOP": 1379,
+          "TIME": 412
+        },
+        "by_direction": {
+          "LONG": {
+            "n": 1844,
+            "wins": 749,
+            "losses": 1095,
+            "pnl": -832.1909381820268
+          },
+          "SHORT": {
+            "n": 1728,
+            "wins": 653,
+            "losses": 1075,
+            "pnl": -856.7318371769346
+          }
+        },
+        "daily": {
+          "2026-11-15": {
+            "losses": 2170,
+            "pnl": -1688.9227753589646,
+            "wins": 1402
+          }
+        }
+      }
+    },
+    "BALANCED": {
+      "normal": {
+        "counts": {
+          "candidates": 6965,
+          "measured": 6349,
+          "opened": 3471,
+          "symbol_busy": 2498,
+          "side_full": 380,
+          "unavailable": 616
+        },
+        "wins": 1689,
+        "losses": 1782,
+        "flat": 0,
+        "gross_profit": 1073.8071040674686,
+        "gross_loss": -2433.0734906286607,
+        "net": -1359.2663865611855,
+        "final": 640.7336134388145,
+        "return_pct": -67.96331932805928,
+        "pf": 0.4413377188167123,
+        "realized_dd_pct": 68.00479944262877,
+        "max_open": 8,
+        "worst_trade": -5.297608383584605,
+        "mean_roi": -0.2616225404785573,
+        "reasons": {
+          "LOCK": 1716,
+          "STOP": 1364,
+          "TIME": 391
+        },
+        "by_direction": {
+          "LONG": {
+            "n": 1811,
+            "wins": 907,
+            "losses": 904,
+            "pnl": -655.9325338692429
+          },
+          "SHORT": {
+            "n": 1660,
+            "wins": 782,
+            "losses": 878,
+            "pnl": -703.3338526919426
+          }
+        },
+        "daily": {
+          "2026-11-15": {
+            "wins": 1689,
+            "pnl": -1359.2663865611848,
+            "losses": 1782
+          }
+        }
+      },
+      "stress": {
+        "counts": {
+          "candidates": 6965,
+          "measured": 6349,
+          "opened": 3471,
+          "symbol_busy": 2498,
+          "side_full": 380,
+          "unavailable": 616
+        },
+        "wins": 1377,
+        "losses": 2094,
+        "flat": 0,
+        "gross_profit": 535.4399351884566,
+        "gross_loss": -2216.248651691936,
+        "net": -1680.8087165034808,
+        "final": 319.1912834965192,
+        "return_pct": -84.04043582517404,
+        "pf": 0.24159741046190336,
+        "realized_dd_pct": 84.05154309370386,
+        "max_open": 8,
+        "worst_trade": -5.454395844688589,
+        "mean_roi": -0.4216225404785573,
+        "reasons": {
+          "LOCK": 1716,
+          "STOP": 1364,
+          "TIME": 391
+        },
+        "by_direction": {
+          "LONG": {
+            "n": 1811,
+            "wins": 732,
+            "losses": 1079,
+            "pnl": -834.8655221761366
+          },
+          "SHORT": {
+            "n": 1660,
+            "wins": 645,
+            "losses": 1015,
+            "pnl": -845.9431943273414
+          }
+        },
+        "daily": {
+          "2026-11-15": {
+            "losses": 2094,
+            "pnl": -1680.8087165034767,
+            "wins": 1377
+          }
+        }
+      }
+    },
+    "BASE": {
+      "normal": {
+        "counts": {
+          "candidates": 5272,
+          "measured": 4862,
+          "opened": 2981,
+          "symbol_busy": 1688,
+          "unavailable": 410,
+          "side_full": 193
+        },
+        "wins": 1449,
+        "losses": 1532,
+        "flat": 0,
+        "gross_profit": 967.8879058498774,
+        "gross_loss": -2211.642424174316,
+        "net": -1243.754518324441,
+        "final": 756.2454816755591,
+        "return_pct": -62.18772591622205,
+        "pf": 0.43763308899774966,
+        "realized_dd_pct": 62.18772591622205,
+        "max_open": 8,
+        "worst_trade": -14.24419592407836,
+        "mean_roi": -0.26025897748246707,
+        "reasons": {
+          "STOP": 1182,
+          "LOCK": 1476,
+          "TIME": 323
+        },
+        "by_direction": {
+          "LONG": {
+            "n": 1534,
+            "wins": 772,
+            "losses": 762,
+            "pnl": -603.2084530697252
+          },
+          "SHORT": {
+            "n": 1447,
+            "wins": 677,
+            "losses": 770,
+            "pnl": -640.5460652547162
+          }
+        },
+        "daily": {
+          "2026-11-15": {
+            "losses": 1532,
+            "pnl": -1243.7545183244415,
+            "wins": 1449
+          }
+        }
+      },
+      "stress": {
+        "counts": {
+          "candidates": 5272,
+          "measured": 4862,
+          "opened": 2981,
+          "symbol_busy": 1688,
+          "unavailable": 410,
+          "side_full": 193
+        },
+        "wins": 1172,
+        "losses": 1809,
+        "flat": 0,
+        "gross_profit": 494.2605492157082,
+        "gross_loss": -2078.4691275517057,
+        "net": -1584.208578336,
+        "final": 415.791421664,
+        "return_pct": -79.2104289168,
+        "pf": 0.23780028419181443,
+        "realized_dd_pct": 79.21042891680001,
+        "max_open": 8,
+        "worst_trade": -11.677946566192091,
+        "mean_roi": -0.4202589774824671,
+        "reasons": {
+          "STOP": 1182,
+          "LOCK": 1476,
+          "TIME": 323
+        },
+        "by_direction": {
+          "LONG": {
+            "n": 1534,
+            "wins": 611,
+            "losses": 923,
+            "pnl": -779.5158048918646
+          },
+          "SHORT": {
+            "n": 1447,
+            "wins": 561,
+            "losses": 886,
+            "pnl": -804.6927734441346
+          }
+        },
+        "daily": {
+          "2026-11-15": {
+            "losses": 1809,
+            "pnl": -1584.2085783359976,
+            "wins": 1172
+          }
+        }
+      }
+    },
+    "BASE_FAST": {
+      "normal": {
+        "counts": {
+          "candidates": 5828,
+          "measured": 5410,
+          "opened": 3267,
+          "symbol_busy": 1887,
+          "unavailable": 418,
+          "side_full": 256
+        },
+        "wins": 1614,
+        "losses": 1653,
+        "flat": 0,
+        "gross_profit": 1056.5600653563124,
+        "gross_loss": -2356.5975154276366,
+        "net": -1300.0374500713215,
+        "final": 699.9625499286784,
+        "return_pct": -65.00187250356608,
+        "pf": 0.44834133043061675,
+        "realized_dd_pct": 65.04795122609094,
+        "max_open": 8,
+        "worst_trade": -5.333110857396787,
+        "mean_roi": -0.25637239059357675,
+        "reasons": {
+          "LOCK": 1641,
+          "STOP": 1299,
+          "TIME": 327
+        },
+        "by_direction": {
+          "LONG": {
+            "n": 1702,
+            "wins": 867,
+            "losses": 835,
+            "pnl": -628.6599246894092
+          },
+          "SHORT": {
+            "n": 1565,
+            "wins": 747,
+            "losses": 818,
+            "pnl": -671.3775253819122
+          }
+        },
+        "daily": {
+          "2026-11-15": {
+            "wins": 1614,
+            "pnl": -1300.0374500713206,
+            "losses": 1653
+          }
+        }
+      },
+      "stress": {
+        "counts": {
+          "candidates": 5828,
+          "measured": 5410,
+          "opened": 3267,
+          "symbol_busy": 1887,
+          "unavailable": 418,
+          "side_full": 256
+        },
+        "wins": 1333,
+        "losses": 1934,
+        "flat": 0,
+        "gross_profit": 528.382819228282,
+        "gross_loss": -2165.0389197944883,
+        "net": -1636.6561005662063,
+        "final": 363.34389943379364,
+        "return_pct": -81.83280502831032,
+        "pf": 0.24405234215301663,
+        "realized_dd_pct": 81.84584582084096,
+        "max_open": 8,
+        "worst_trade": -5.506519376775247,
+        "mean_roi": -0.4163723905935768,
+        "reasons": {
+          "LOCK": 1641,
+          "STOP": 1299,
+          "TIME": 327
+        },
+        "by_direction": {
+          "LONG": {
+            "n": 1702,
+            "wins": 704,
+            "losses": 998,
+            "pnl": -811.6988323927521
+          },
+          "SHORT": {
+            "n": 1565,
+            "wins": 629,
+            "losses": 936,
+            "pnl": -824.9572681734548
+          }
+        },
+        "daily": {
+          "2026-11-15": {
+            "losses": 1934,
+            "pnl": -1636.6561005662086,
+            "wins": 1333
+          }
+        }
+      }
+    },
+    "BASE_CAL_6D": {
+      "normal": {
+        "counts": {
+          "candidates": 29793,
+          "measured": 27074,
+          "opened": 17140,
+          "unavailable": 2719,
+          "symbol_busy": 8745,
+          "side_full": 1189
+        },
+        "wins": 8105,
+        "losses": 9035,
+        "flat": 0,
+        "gross_profit": 1319.5179968786063,
+        "gross_loss": -3313.993204857221,
+        "net": -1994.475207978612,
+        "final": 5.524792021387959,
+        "return_pct": -99.72376039893061,
+        "pf": 0.3981655710532623,
+        "realized_dd_pct": 99.72424424076874,
+        "max_open": 8,
+        "worst_trade": -8.197460225642807,
+        "mean_roi": -0.27423450399987265,
+        "reasons": {
+          "LOCK": 8377,
+          "STOP": 6632,
+          "TIME": 2131
+        },
+        "by_direction": {
+          "LONG": {
+            "n": 8695,
+            "wins": 4086,
+            "losses": 4609,
+            "pnl": -1054.7355171303911
+          },
+          "SHORT": {
+            "n": 8445,
+            "wins": 4019,
+            "losses": 4426,
+            "pnl": -939.7396908482192
+          }
+        },
+        "daily": {
+          "2026-11-11": {
+            "wins": 166,
+            "pnl": -175.08291299621305,
+            "losses": 158
+          },
+          "2026-11-12": {
+            "wins": 1331,
+            "pnl": -1182.343862256437,
+            "losses": 1564
+          },
+          "2026-11-13": {
+            "losses": 1596,
+            "pnl": -417.71655019860196,
+            "wins": 1394
+          },
+          "2026-11-14": {
+            "wins": 1445,
+            "pnl": -141.1345044267924,
+            "losses": 1563
+          },
+          "2026-11-15": {
+            "losses": 1532,
+            "pnl": -52.06491368655668,
+            "wins": 1449
+          },
+          "2026-11-16": {
+            "losses": 1408,
+            "pnl": -19.45116715575678,
+            "wins": 1211
+          },
+          "2026-11-17": {
+            "wins": 1109,
+            "pnl": -6.681297258257136,
+            "losses": 1214
+          }
+        }
+      },
+      "stress": {
+        "counts": {
+          "candidates": 29793,
+          "measured": 27074,
+          "opened": 17140,
+          "unavailable": 2719,
+          "symbol_busy": 8745,
+          "side_full": 1189
+        },
+        "wins": 6235,
+        "losses": 10905,
+        "flat": 0,
+        "gross_profit": 533.0666745717547,
+        "gross_loss": -2532.889474927799,
+        "net": -1999.8228003560337,
+        "final": 0.17719964396634455,
+        "return_pct": -99.99114001780168,
+        "pf": 0.2104579295103076,
+        "realized_dd_pct": 99.99114606590148,
+        "max_open": 8,
+        "worst_trade": -7.210284616198325,
+        "mean_roi": -0.4342345039998726,
+        "reasons": {
+          "LOCK": 8377,
+          "STOP": 6632,
+          "TIME": 2131
+        },
+        "by_direction": {
+          "LONG": {
+            "n": 8695,
+            "wins": 3095,
+            "losses": 5600,
+            "pnl": -1038.2452816062853
+          },
+          "SHORT": {
+            "n": 8445,
+            "wins": 3140,
+            "losses": 5305,
+            "pnl": -961.5775187497505
+          }
+        },
+        "daily": {
+          "2026-11-11": {
+            "wins": 118,
+            "pnl": -289.9104314070686,
+            "losses": 206
+          },
+          "2026-11-12": {
+            "wins": 997,
+            "pnl": -1373.3166736734727,
+            "losses": 1898
+          },
+          "2026-11-13": {
+            "losses": 1945,
+            "pnl": -272.10294217296706,
+            "wins": 1045
+          },
+          "2026-11-14": {
+            "wins": 1164,
+            "pnl": -51.50194276432319,
+            "losses": 1844
+          },
+          "2026-11-15": {
+            "losses": 1809,
+            "pnl": -10.43043718668425,
+            "wins": 1172
+          },
+          "2026-11-16": {
+            "losses": 1730,
+            "pnl": -2.1135666670514768,
+            "wins": 889
+          },
+          "2026-11-17": {
+            "losses": 1473,
+            "pnl": -0.44680648446837495,
+            "wins": 850
+          }
+        }
+      }
+    }
+  },
+  "test_used": false,
+  "order_authorized": false
+}

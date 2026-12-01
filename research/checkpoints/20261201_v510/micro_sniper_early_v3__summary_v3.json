@@ -1,0 +1,4013 @@
+{
+  "day": "2026-11-15",
+  "complete": true,
+  "aggregate": {
+    "BASE": {
+      "candidates": 5272,
+      "valid": 4862,
+      "mean": -0.26524505452854696,
+      "stress": -0.425245054528547,
+      "wins": 2358,
+      "pf": 0.41637327995350293,
+      "worst": -8.058053009660657,
+      "first_1_3s": 0,
+      "common": 5272,
+      "earlier": 0,
+      "same": 5272,
+      "later": 0,
+      "mean_lead_s": 0.0,
+      "paired": 4862,
+      "paired_delta": 0.0,
+      "new_only": {
+        "candidates": 0,
+        "valid": 0,
+        "mean": null,
+        "stress": null,
+        "wins": 0,
+        "worst": null
+      },
+      "base_only": {
+        "candidates": 0,
+        "valid": 0,
+        "mean": null,
+        "stress": null,
+        "wins": 0,
+        "worst": null
+      },
+      "paired_base": {
+        "candidates": 4862,
+        "valid": 4862,
+        "mean": -0.26524505452854696,
+        "stress": -0.425245054528547,
+        "wins": 2358,
+        "worst": -8.058053009660657
+      },
+      "paired_new": {
+        "candidates": 4862,
+        "valid": 4862,
+        "mean": -0.26524505452854696,
+        "stress": -0.425245054528547,
+        "wins": 2358,
+        "worst": -8.058053009660657
+      }
+    },
+    "BASE_FAST": {
+      "candidates": 5828,
+      "valid": 5410,
+      "mean": -0.25939487852307863,
+      "stress": -0.41939487852307866,
+      "wins": 2662,
+      "pf": 0.429169665620192,
+      "worst": -2.562749675745777,
+      "first_1_3s": 1689,
+      "common": 5272,
+      "earlier": 1121,
+      "same": 4151,
+      "later": 0,
+      "mean_lead_s": 1.2264639605462822,
+      "paired": 4856,
+      "paired_delta": 0.04013552088579505,
+      "new_only": {
+        "candidates": 556,
+        "valid": 546,
+        "mean": -0.560843296447211,
+        "stress": -0.720843296447211,
+        "wins": 173,
+        "worst": -2.562749675745777
+      },
+      "base_only": {
+        "candidates": 0,
+        "valid": 0,
+        "mean": null,
+        "stress": null,
+        "wins": 0,
+        "worst": null
+      },
+      "paired_base": {
+        "candidates": 4856,
+        "valid": 4856,
+        "mean": -0.265444213317595,
+        "stress": -0.42544421331759497,
+        "wins": 2355,
+        "worst": -8.058053009660657
+      },
+      "paired_new": {
+        "candidates": 4856,
+        "valid": 4856,
+        "mean": -0.22530869243179993,
+        "stress": -0.38530869243179994,
+        "wins": 2486,
+        "worst": -2.334735388068707
+      }
+    },
+    "ULTRA_EARLY": {
+      "candidates": 9534,
+      "valid": 8453,
+      "mean": -0.2683444288320339,
+      "stress": -0.42834442883203394,
+      "wins": 4110,
+      "pf": 0.3916022582031075,
+      "worst": -5.405541125541111,
+      "first_1_3s": 4867,
+      "common": 4904,
+      "earlier": 3399,
+      "same": 1385,
+      "later": 120,
+      "mean_lead_s": 7.098184543230016,
+      "paired": 4401,
+      "paired_delta": 0.14061537138802707,
+      "new_only": {
+        "candidates": 4630,
+        "valid": 3954,
+        "mean": -0.4324665740393335,
+        "stress": -0.5924665740393334,
+        "wins": 1439,
+        "worst": -2.4403871413757416
+      },
+      "base_only": {
+        "candidates": 368,
+        "valid": 357,
+        "mean": -0.3077968310791342,
+        "stress": -0.46779683107913417,
+        "wins": 167,
+        "worst": -1.798518518518519
+      },
+      "paired_base": {
+        "candidates": 4401,
+        "valid": 4401,
+        "mean": -0.26293157197261524,
+        "stress": -0.4229315719726152,
+        "wins": 2143,
+        "worst": -8.058053009660657
+      },
+      "paired_new": {
+        "candidates": 4401,
+        "valid": 4401,
+        "mean": -0.12231620058458817,
+        "stress": -0.2823162005845882,
+        "wins": 2621,
+        "worst": -5.405541125541111
+      }
+    },
+    "EARLY": {
+      "candidates": 8115,
+      "valid": 7273,
+      "mean": -0.2640437993378679,
+      "stress": -0.42404379933786795,
+      "wins": 3565,
+      "pf": 0.40628689984129507,
+      "worst": -2.562749675745777,
+      "first_1_3s": 3258,
+      "common": 5068,
+      "earlier": 2928,
+      "same": 2070,
+      "later": 70,
+      "mean_lead_s": 5.130451657458564,
+      "paired": 4592,
+      "paired_delta": 0.10486908864568188,
+      "new_only": {
+        "candidates": 3047,
+        "valid": 2612,
+        "mean": -0.4448560433723957,
+        "stress": -0.6048560433723957,
+        "wins": 942,
+        "worst": -2.562749675745777
+      },
+      "base_only": {
+        "candidates": 204,
+        "valid": 195,
+        "mean": -0.2592808041291867,
+        "stress": -0.41928080412918667,
+        "wins": 95,
+        "worst": -1.3108816278965738
+      },
+      "paired_base": {
+        "candidates": 4592,
+        "valid": 4592,
+        "mean": -0.26667844131322443,
+        "stress": -0.4266784413132244,
+        "wins": 2229,
+        "worst": -8.058053009660657
+      },
+      "paired_new": {
+        "candidates": 4592,
+        "valid": 4592,
+        "mean": -0.16180935266754254,
+        "stress": -0.3218093526675425,
+        "wins": 2589,
+        "worst": -2.334735388068707
+      }
+    },
+    "BALANCED": {
+      "candidates": 6965,
+      "valid": 6349,
+      "mean": -0.259093349294204,
+      "stress": -0.41909334929420405,
+      "wins": 3116,
+      "pf": 0.4227817742921769,
+      "worst": -2.562749675745777,
+      "first_1_3s": 2294,
+      "common": 5272,
+      "earlier": 2120,
+      "same": 3152,
+      "later": 0,
+      "mean_lead_s": 3.0457276176024277,
+      "paired": 4814,
+      "paired_delta": 0.07241584017457929,
+      "new_only": {
+        "candidates": 1693,
+        "valid": 1500,
+        "mean": -0.4698352220365661,
+        "stress": -0.6298352220365661,
+        "wins": 522,
+        "worst": -2.562749675745777
+      },
+      "base_only": {
+        "candidates": 0,
+        "valid": 0,
+        "mean": null,
+        "stress": null,
+        "wins": 0,
+        "worst": null
+      },
+      "paired_base": {
+        "candidates": 4814,
+        "valid": 4814,
+        "mean": -0.2651965327641807,
+        "stress": -0.4251965327641807,
+        "wins": 2339,
+        "worst": -8.058053009660657
+      },
+      "paired_new": {
+        "candidates": 4814,
+        "valid": 4814,
+        "mean": -0.19278069258960143,
+        "stress": -0.35278069258960143,
+        "wins": 2581,
+        "worst": -2.334735388068707
+      }
+    }
+  },
+  "excluding_qnt": {
+    "BASE": {
+      "candidates": 4756,
+      "valid": 4356,
+      "mean": -0.2645920684643241,
+      "stress": -0.42459206846432407,
+      "wins": 2124,
+      "pf": 0.42960443869494125,
+      "worst": -8.058053009660657,
+      "first_1_3s": 0,
+      "common": 4756,
+      "earlier": 0,
+      "same": 4756,
+      "later": 0,
+      "mean_lead_s": 0.0,
+      "paired": 4356,
+      "paired_delta": 0.0,
+      "new_only": {
+        "candidates": 0,
+        "valid": 0,
+        "mean": null,
+        "stress": null,
+        "wins": 0,
+        "worst": null
+      },
+      "base_only": {
+        "candidates": 0,
+        "valid": 0,
+        "mean": null,
+        "stress": null,
+        "wins": 0,
+        "worst": null
+      },
+      "paired_base": {
+        "candidates": 4356,
+        "valid": 4356,
+        "mean": -0.2645920684643241,
+        "stress": -0.42459206846432407,
+        "wins": 2124,
+        "worst": -8.058053009660657
+      },
+      "paired_new": {
+        "candidates": 4356,
+        "valid": 4356,
+        "mean": -0.2645920684643241,
+        "stress": -0.42459206846432407,
+        "wins": 2124,
+        "worst": -8.058053009660657
+      }
+    },
+    "BASE_FAST": {
+      "candidates": 5296,
+      "valid": 4889,
+      "mean": -0.2572783215519823,
+      "stress": -0.4172783215519823,
+      "wins": 2423,
+      "pf": 0.4432212432905441,
+      "worst": -2.562749675745777,
+      "first_1_3s": 1628,
+      "common": 4756,
+      "earlier": 1076,
+      "same": 3680,
+      "later": 0,
+      "mean_lead_s": 1.3204167367535744,
+      "paired": 4351,
+      "paired_delta": 0.04488735962201857,
+      "new_only": {
+        "candidates": 540,
+        "valid": 530,
+        "mean": -0.5626367920000704,
+        "stress": -0.7226367920000705,
+        "wins": 168,
+        "worst": -2.562749675745777
+      },
+      "base_only": {
+        "candidates": 0,
+        "valid": 0,
+        "mean": null,
+        "stress": null,
+        "wins": 0,
+        "worst": null
+      },
+      "paired_base": {
+        "candidates": 4351,
+        "valid": 4351,
+        "mean": -0.26475161423170523,
+        "stress": -0.42475161423170527,
+        "wins": 2122,
+        "worst": -8.058053009660657
+      },
+      "paired_new": {
+        "candidates": 4351,
+        "valid": 4351,
+        "mean": -0.21986425460968664,
+        "stress": -0.37986425460968665,
+        "wins": 2252,
+        "worst": -2.334735388068707
+      }
+    },
+    "ULTRA_EARLY": {
+      "candidates": 8384,
+      "valid": 7341,
+      "mean": -0.26956992420177667,
+      "stress": -0.42956992420177664,
+      "wins": 3551,
+      "pf": 0.4055239373064874,
+      "worst": -5.405541125541111,
+      "first_1_3s": 4325,
+      "common": 4410,
+      "earlier": 2993,
+      "same": 1305,
+      "later": 112,
+      "mean_lead_s": 6.782054875283447,
+      "paired": 3925,
+      "paired_delta": 0.14250668987468515,
+      "new_only": {
+        "candidates": 3974,
+        "valid": 3327,
+        "mean": -0.4484164680669735,
+        "stress": -0.6084164680669735,
+        "wins": 1175,
+        "worst": -2.4403871413757416
+      },
+      "base_only": {
+        "candidates": 346,
+        "valid": 335,
+        "mean": -0.31117971843061826,
+        "stress": -0.47117971843061823,
+        "wins": 156,
+        "worst": -1.798518518518519
+      },
+      "paired_base": {
+        "candidates": 3925,
+        "valid": 3925,
+        "mean": -0.2620688069430362,
+        "stress": -0.42206880694303617,
+        "wins": 1923,
+        "worst": -8.058053009660657
+      },
+      "paired_new": {
+        "candidates": 3925,
+        "valid": 3925,
+        "mean": -0.11956211706835107,
+        "stress": -0.2795621170683511,
+        "wins": 2329,
+        "worst": -5.405541125541111
+      }
+    },
+    "EARLY": {
+      "candidates": 7226,
+      "valid": 6419,
+      "mean": -0.262870615205635,
+      "stress": -0.42287061520563496,
+      "wins": 3146,
+      "pf": 0.42173880996324187,
+      "worst": -2.562749675745777,
+      "first_1_3s": 2989,
+      "common": 4562,
+      "earlier": 2571,
+      "same": 1928,
+      "later": 63,
+      "mean_lead_s": 4.882624287593161,
+      "paired": 4101,
+      "paired_delta": 0.1077141142984515,
+      "new_only": {
+        "candidates": 2664,
+        "valid": 2256,
+        "mean": -0.4543169471213962,
+        "stress": -0.6143169471213962,
+        "wins": 803,
+        "worst": -2.562749675745777
+      },
+      "base_only": {
+        "candidates": 194,
+        "valid": 185,
+        "mean": -0.26328377174631196,
+        "stress": -0.42328377174631193,
+        "wins": 90,
+        "worst": -1.3108816278965738
+      },
+      "paired_base": {
+        "candidates": 4101,
+        "valid": 4101,
+        "mean": -0.2660710429993546,
+        "stress": -0.4260710429993546,
+        "wins": 2001,
+        "worst": -8.058053009660657
+      },
+      "paired_new": {
+        "candidates": 4101,
+        "valid": 4101,
+        "mean": -0.1583569287009031,
+        "stress": -0.3183569287009031,
+        "wins": 2311,
+        "worst": -2.334735388068707
+      }
+    },
+    "BALANCED": {
+      "candidates": 6267,
+      "valid": 5678,
+      "mean": -0.2578106919668505,
+      "stress": -0.4178106919668505,
+      "wins": 2801,
+      "pf": 0.43726555970370257,
+      "worst": -2.562749675745777,
+      "first_1_3s": 2176,
+      "common": 4756,
+      "earlier": 1898,
+      "same": 2858,
+      "later": 0,
+      "mean_lead_s": 2.9825330109335577,
+      "paired": 4312,
+      "paired_delta": 0.07498155624786515,
+      "new_only": {
+        "candidates": 1511,
+        "valid": 1335,
+        "mean": -0.47569690996454955,
+        "stress": -0.6356969099645495,
+        "wins": 467,
+        "worst": -2.562749675745777
+      },
+      "base_only": {
+        "candidates": 0,
+        "valid": 0,
+        "mean": null,
+        "stress": null,
+        "wins": 0,
+        "worst": null
+      },
+      "paired_base": {
+        "candidates": 4312,
+        "valid": 4312,
+        "mean": -0.26469557160577295,
+        "stress": -0.424695571605773,
+        "wins": 2106,
+        "worst": -8.058053009660657
+      },
+      "paired_new": {
+        "candidates": 4312,
+        "valid": 4312,
+        "mean": -0.18971401535790777,
+        "stress": -0.3497140153579078,
+        "wins": 2322,
+        "worst": -2.334735388068707
+      }
+    }
+  },
+  "by_strategy": {
+    "LONG_-1": {
+      "BASE": {
+        "candidates": 1253,
+        "valid": 1146,
+        "mean": -0.22237878858307786,
+        "stress": -0.38237878858307783,
+        "wins": 594,
+        "pf": 0.45838330073380373,
+        "worst": -2.3319758723716033,
+        "first_1_3s": 0,
+        "common": 1253,
+        "earlier": 0,
+        "same": 1253,
+        "later": 0,
+        "mean_lead_s": 0.0,
+        "paired": 1146,
+        "paired_delta": 0.0,
+        "new_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "base_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "paired_base": {
+          "candidates": 1146,
+          "valid": 1146,
+          "mean": -0.22237878858307786,
+          "stress": -0.38237878858307783,
+          "wins": 594,
+          "worst": -2.3319758723716033
+        },
+        "paired_new": {
+          "candidates": 1146,
+          "valid": 1146,
+          "mean": -0.22237878858307786,
+          "stress": -0.38237878858307783,
+          "wins": 594,
+          "worst": -2.3319758723716033
+        }
+      },
+      "BASE_FAST": {
+        "candidates": 1390,
+        "valid": 1278,
+        "mean": -0.22079628285267072,
+        "stress": -0.38079628285267075,
+        "wins": 667,
+        "pf": 0.47148835110674864,
+        "worst": -2.24316886726895,
+        "first_1_3s": 384,
+        "common": 1253,
+        "earlier": 244,
+        "same": 1009,
+        "later": 0,
+        "mean_lead_s": 1.053632881085395,
+        "paired": 1144,
+        "paired_delta": 0.035290426442653414,
+        "new_only": {
+          "candidates": 137,
+          "valid": 133,
+          "mean": -0.5111314803337567,
+          "stress": -0.6711314803337567,
+          "wins": 46,
+          "worst": -1.4339213768824608
+        },
+        "base_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "paired_base": {
+          "candidates": 1144,
+          "valid": 1144,
+          "mean": -0.22267911844656932,
+          "stress": -0.3826791184465693,
+          "wins": 593,
+          "worst": -2.3319758723716033
+        },
+        "paired_new": {
+          "candidates": 1144,
+          "valid": 1144,
+          "mean": -0.18738869200391592,
+          "stress": -0.3473886920039159,
+          "wins": 620,
+          "worst": -2.24316886726895
+        }
+      },
+      "ULTRA_EARLY": {
+        "candidates": 2399,
+        "valid": 2135,
+        "mean": -0.23037907223885393,
+        "stress": -0.39037907223885393,
+        "wins": 1103,
+        "pf": 0.4299612427005778,
+        "worst": -2.2984934596301443,
+        "first_1_3s": 1204,
+        "common": 1183,
+        "earlier": 803,
+        "same": 351,
+        "later": 29,
+        "mean_lead_s": 6.890908706677937,
+        "paired": 1066,
+        "paired_delta": 0.13987026316436987,
+        "new_only": {
+          "candidates": 1216,
+          "valid": 1049,
+          "mean": -0.38204073618137757,
+          "stress": -0.5420407361813776,
+          "wins": 426,
+          "worst": -2.2984934596301443
+        },
+        "base_only": {
+          "candidates": 70,
+          "valid": 66,
+          "mean": -0.18855719351843753,
+          "stress": -0.3485571935184375,
+          "wins": 37,
+          "worst": -1.604636226793774
+        },
+        "paired_base": {
+          "candidates": 1066,
+          "valid": 1066,
+          "mean": -0.22350548623191013,
+          "stress": -0.38350548623191016,
+          "wins": 554,
+          "worst": -2.3319758723716033
+        },
+        "paired_new": {
+          "candidates": 1066,
+          "valid": 1066,
+          "mean": -0.08363522306754027,
+          "stress": -0.24363522306754026,
+          "wins": 666,
+          "worst": -2.24316886726895
+        }
+      },
+      "EARLY": {
+        "candidates": 2007,
+        "valid": 1802,
+        "mean": -0.21995640637073707,
+        "stress": -0.3799564063707371,
+        "wins": 946,
+        "pf": 0.45440546422500555,
+        "worst": -2.2984934596301443,
+        "first_1_3s": 774,
+        "common": 1207,
+        "earlier": 680,
+        "same": 511,
+        "later": 16,
+        "mean_lead_s": 4.902631317315659,
+        "paired": 1091,
+        "paired_delta": 0.09783585822736912,
+        "new_only": {
+          "candidates": 800,
+          "valid": 696,
+          "mean": -0.3785546073475988,
+          "stress": -0.5385546073475989,
+          "wins": 286,
+          "worst": -2.2984934596301443
+        },
+        "base_only": {
+          "candidates": 46,
+          "valid": 43,
+          "mean": -0.28906441778894915,
+          "stress": -0.4490644177889491,
+          "wins": 21,
+          "worst": -1.30140606324026
+        },
+        "paired_base": {
+          "candidates": 1091,
+          "valid": 1091,
+          "mean": -0.21904872058256933,
+          "stress": -0.37904872058256933,
+          "wins": 571,
+          "worst": -2.3319758723716033
+        },
+        "paired_new": {
+          "candidates": 1091,
+          "valid": 1091,
+          "mean": -0.12121286235520021,
+          "stress": -0.2812128623552002,
+          "wins": 652,
+          "worst": -2.24316886726895
+        }
+      },
+      "BALANCED": {
+        "candidates": 1686,
+        "valid": 1525,
+        "mean": -0.22323400567202314,
+        "stress": -0.38323400567202315,
+        "wins": 797,
+        "pf": 0.4614946938275162,
+        "worst": -2.24316886726895,
+        "first_1_3s": 519,
+        "common": 1253,
+        "earlier": 463,
+        "same": 790,
+        "later": 0,
+        "mean_lead_s": 2.668810055865922,
+        "paired": 1138,
+        "paired_delta": 0.06238152420000747,
+        "new_only": {
+          "candidates": 433,
+          "valid": 379,
+          "mean": -0.41137353076235345,
+          "stress": -0.5713735307623534,
+          "wins": 151,
+          "worst": -1.7049616834431267
+        },
+        "base_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "paired_base": {
+          "candidates": 1138,
+          "valid": 1138,
+          "mean": -0.22173188096553723,
+          "stress": -0.38173188096553723,
+          "wins": 593,
+          "worst": -2.3319758723716033
+        },
+        "paired_new": {
+          "candidates": 1138,
+          "valid": 1138,
+          "mean": -0.15935035676552975,
+          "stress": -0.31935035676552975,
+          "wins": 645,
+          "worst": -2.24316886726895
+        }
+      }
+    },
+    "LONG_1": {
+      "BASE": {
+        "candidates": 1486,
+        "valid": 1385,
+        "mean": -0.26748182494055933,
+        "stress": -0.4274818249405593,
+        "wins": 681,
+        "pf": 0.42194828161319153,
+        "worst": -8.058053009660657,
+        "first_1_3s": 0,
+        "common": 1486,
+        "earlier": 0,
+        "same": 1486,
+        "later": 0,
+        "mean_lead_s": 0.0,
+        "paired": 1385,
+        "paired_delta": 0.0,
+        "new_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "base_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "paired_base": {
+          "candidates": 1385,
+          "valid": 1385,
+          "mean": -0.26748182494055933,
+          "stress": -0.4274818249405593,
+          "wins": 681,
+          "worst": -8.058053009660657
+        },
+        "paired_new": {
+          "candidates": 1385,
+          "valid": 1385,
+          "mean": -0.26748182494055933,
+          "stress": -0.4274818249405593,
+          "wins": 681,
+          "worst": -8.058053009660657
+        }
+      },
+      "BASE_FAST": {
+        "candidates": 1654,
+        "valid": 1552,
+        "mean": -0.2573741666523771,
+        "stress": -0.41737416665237714,
+        "wins": 772,
+        "pf": 0.4385192593882427,
+        "worst": -2.334735388068707,
+        "first_1_3s": 522,
+        "common": 1486,
+        "earlier": 351,
+        "same": 1135,
+        "later": 0,
+        "mean_lead_s": 1.4124131897711978,
+        "paired": 1383,
+        "paired_delta": 0.04573846735861439,
+        "new_only": {
+          "candidates": 168,
+          "valid": 166,
+          "mean": -0.5527440897656655,
+          "stress": -0.7127440897656655,
+          "wins": 51,
+          "worst": -1.6560668873018523
+        },
+        "base_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "paired_base": {
+          "candidates": 1383,
+          "valid": 1383,
+          "mean": -0.2676141898158907,
+          "stress": -0.4276141898158907,
+          "wins": 680,
+          "worst": -8.058053009660657
+        },
+        "paired_new": {
+          "candidates": 1383,
+          "valid": 1383,
+          "mean": -0.2218757224572763,
+          "stress": -0.3818757224572763,
+          "wins": 720,
+          "worst": -2.334735388068707
+        }
+      },
+      "ULTRA_EARLY": {
+        "candidates": 2556,
+        "valid": 2306,
+        "mean": -0.25475151658228107,
+        "stress": -0.41475151658228104,
+        "wins": 1153,
+        "pf": 0.4187609429492325,
+        "worst": -5.405541125541111,
+        "first_1_3s": 1360,
+        "common": 1385,
+        "earlier": 960,
+        "same": 393,
+        "later": 32,
+        "mean_lead_s": 7.112763898916968,
+        "paired": 1254,
+        "paired_delta": 0.15966655544964803,
+        "new_only": {
+          "candidates": 1171,
+          "valid": 1021,
+          "mean": -0.4374601812044198,
+          "stress": -0.5974601812044198,
+          "wins": 371,
+          "worst": -1.8075784293623307
+        },
+        "base_only": {
+          "candidates": 101,
+          "valid": 101,
+          "mean": -0.28970722551456385,
+          "stress": -0.4497072255145639,
+          "wins": 47,
+          "worst": -1.5336873156342221
+        },
+        "paired_base": {
+          "candidates": 1254,
+          "valid": 1254,
+          "mean": -0.26588099479864336,
+          "stress": -0.4258809947986434,
+          "wins": 619,
+          "worst": -8.058053009660657
+        },
+        "paired_new": {
+          "candidates": 1254,
+          "valid": 1254,
+          "mean": -0.1062144393489953,
+          "stress": -0.2662144393489953,
+          "wins": 768,
+          "worst": -5.405541125541111
+        }
+      },
+      "EARLY": {
+        "candidates": 2226,
+        "valid": 2023,
+        "mean": -0.2511057057051126,
+        "stress": -0.4111057057051126,
+        "wins": 1015,
+        "pf": 0.4326758706974386,
+        "worst": -2.334735388068707,
+        "first_1_3s": 974,
+        "common": 1434,
+        "earlier": 838,
+        "same": 580,
+        "later": 16,
+        "mean_lead_s": 5.207101813110182,
+        "paired": 1312,
+        "paired_delta": 0.12341186664918231,
+        "new_only": {
+          "candidates": 792,
+          "valid": 687,
+          "mean": -0.44830735525332444,
+          "stress": -0.6083073552533245,
+          "wins": 249,
+          "worst": -1.8075784293623307
+        },
+        "base_only": {
+          "candidates": 52,
+          "valid": 52,
+          "mean": -0.20785288008940514,
+          "stress": -0.36785288008940514,
+          "wins": 25,
+          "worst": -1.3108816278965738
+        },
+        "paired_base": {
+          "candidates": 1312,
+          "valid": 1312,
+          "mean": -0.2703137940346306,
+          "stress": -0.43031379403463055,
+          "wins": 646,
+          "worst": -8.058053009660657
+        },
+        "paired_new": {
+          "candidates": 1312,
+          "valid": 1312,
+          "mean": -0.14690192738544827,
+          "stress": -0.3069019273854483,
+          "wins": 756,
+          "worst": -2.334735388068707
+        }
+      },
+      "BALANCED": {
+        "candidates": 1960,
+        "valid": 1815,
+        "mean": -0.24851905435263782,
+        "stress": -0.4085190543526378,
+        "wins": 908,
+        "pf": 0.443414605750542,
+        "worst": -2.334735388068707,
+        "first_1_3s": 707,
+        "common": 1486,
+        "earlier": 617,
+        "same": 869,
+        "later": 0,
+        "mean_lead_s": 3.1339219380888292,
+        "paired": 1374,
+        "paired_delta": 0.0857032969769895,
+        "new_only": {
+          "candidates": 474,
+          "valid": 427,
+          "mean": -0.4651518227821332,
+          "stress": -0.6251518227821332,
+          "wins": 149,
+          "worst": -1.8055813953488185
+        },
+        "base_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "paired_base": {
+          "candidates": 1374,
+          "valid": 1374,
+          "mean": -0.26601743071233797,
+          "stress": -0.426017430712338,
+          "wins": 678,
+          "worst": -8.058053009660657
+        },
+        "paired_new": {
+          "candidates": 1374,
+          "valid": 1374,
+          "mean": -0.18031413373534846,
+          "stress": -0.34031413373534847,
+          "wins": 753,
+          "worst": -2.334735388068707
+        }
+      }
+    },
+    "SHORT_-1": {
+      "BASE": {
+        "candidates": 1359,
+        "valid": 1256,
+        "mean": -0.2746300685427522,
+        "stress": -0.4346300685427522,
+        "wins": 599,
+        "pf": 0.41708090191685093,
+        "worst": -2.218735944164405,
+        "first_1_3s": 0,
+        "common": 1359,
+        "earlier": 0,
+        "same": 1359,
+        "later": 0,
+        "mean_lead_s": 0.0,
+        "paired": 1256,
+        "paired_delta": 0.0,
+        "new_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "base_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "paired_base": {
+          "candidates": 1256,
+          "valid": 1256,
+          "mean": -0.2746300685427522,
+          "stress": -0.4346300685427522,
+          "wins": 599,
+          "worst": -2.218735944164405
+        },
+        "paired_new": {
+          "candidates": 1256,
+          "valid": 1256,
+          "mean": -0.2746300685427522,
+          "stress": -0.4346300685427522,
+          "wins": 599,
+          "worst": -2.218735944164405
+        }
+      },
+      "BASE_FAST": {
+        "candidates": 1500,
+        "valid": 1396,
+        "mean": -0.26941974240018884,
+        "stress": -0.4294197424001889,
+        "wins": 685,
+        "pf": 0.424709554290288,
+        "worst": -2.562749675745777,
+        "first_1_3s": 434,
+        "common": 1359,
+        "earlier": 290,
+        "same": 1069,
+        "later": 0,
+        "mean_lead_s": 1.1622597498160412,
+        "paired": 1255,
+        "paired_delta": 0.03829601010926747,
+        "new_only": {
+          "candidates": 141,
+          "valid": 139,
+          "mean": -0.5564618031087785,
+          "stress": -0.7164618031087785,
+          "wins": 48,
+          "worst": -2.562749675745777
+        },
+        "base_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "paired_base": {
+          "candidates": 1255,
+          "valid": 1255,
+          "mean": -0.275040298145761,
+          "stress": -0.43504029814576095,
+          "wins": 598,
+          "worst": -2.218735944164405
+        },
+        "paired_new": {
+          "candidates": 1255,
+          "valid": 1255,
+          "mean": -0.23674428803649353,
+          "stress": -0.39674428803649353,
+          "wins": 637,
+          "worst": -2.2094347189854124
+        }
+      },
+      "ULTRA_EARLY": {
+        "candidates": 2385,
+        "valid": 2094,
+        "mean": -0.29322792743591175,
+        "stress": -0.4532279274359118,
+        "wins": 987,
+        "pf": 0.3731731501792428,
+        "worst": -2.4403871413757416,
+        "first_1_3s": 1218,
+        "common": 1251,
+        "earlier": 876,
+        "same": 342,
+        "later": 33,
+        "mean_lead_s": 7.029427657873701,
+        "paired": 1125,
+        "paired_delta": 0.11220723860895117,
+        "new_only": {
+          "candidates": 1134,
+          "valid": 947,
+          "mean": -0.4569894779466962,
+          "stress": -0.6169894779466962,
+          "wins": 331,
+          "worst": -2.4403871413757416
+        },
+        "base_only": {
+          "candidates": 108,
+          "valid": 103,
+          "mean": -0.3434433227206327,
+          "stress": -0.5034433227206327,
+          "wins": 45,
+          "worst": -1.798518518518519
+        },
+        "paired_base": {
+          "candidates": 1125,
+          "valid": 1125,
+          "mean": -0.26937962921478054,
+          "stress": -0.42937962921478057,
+          "wins": 538,
+          "worst": -2.218735944164405
+        },
+        "paired_new": {
+          "candidates": 1125,
+          "valid": 1125,
+          "mean": -0.15717239060582935,
+          "stress": -0.31717239060582936,
+          "wins": 644,
+          "worst": -2.2094347189854124
+        }
+      },
+      "EARLY": {
+        "candidates": 2033,
+        "valid": 1820,
+        "mean": -0.28801367278639406,
+        "stress": -0.44801367278639403,
+        "wins": 864,
+        "pf": 0.3847669432895425,
+        "worst": -2.562749675745777,
+        "first_1_3s": 794,
+        "common": 1297,
+        "earlier": 747,
+        "same": 527,
+        "later": 23,
+        "mean_lead_s": 4.935433307632999,
+        "paired": 1177,
+        "paired_delta": 0.08459110061128074,
+        "new_only": {
+          "candidates": 736,
+          "valid": 630,
+          "mean": -0.4628394035621835,
+          "stress": -0.6228394035621835,
+          "wins": 220,
+          "worst": -2.562749675745777
+        },
+        "base_only": {
+          "candidates": 62,
+          "valid": 58,
+          "mean": -0.225465519313841,
+          "stress": -0.385465519313841,
+          "wins": 30,
+          "worst": -1.270268055318433
+        },
+        "paired_base": {
+          "candidates": 1177,
+          "valid": 1177,
+          "mean": -0.2775760044805699,
+          "stress": -0.4375760044805699,
+          "wins": 558,
+          "worst": -2.218735944164405
+        },
+        "paired_new": {
+          "candidates": 1177,
+          "valid": 1177,
+          "mean": -0.19298490386928918,
+          "stress": -0.35298490386928916,
+          "wins": 640,
+          "worst": -2.2094347189854124
+        }
+      },
+      "BALANCED": {
+        "candidates": 1752,
+        "valid": 1608,
+        "mean": -0.277147761132692,
+        "stress": -0.43714776113269205,
+        "wins": 771,
+        "pf": 0.4110673801274796,
+        "worst": -2.562749675745777,
+        "first_1_3s": 571,
+        "common": 1359,
+        "earlier": 563,
+        "same": 796,
+        "later": 0,
+        "mean_lead_s": 3.097122148638705,
+        "paired": 1240,
+        "paired_delta": 0.065912143655142,
+        "new_only": {
+          "candidates": 393,
+          "valid": 360,
+          "mean": -0.5051597741331039,
+          "stress": -0.6651597741331039,
+          "wins": 116,
+          "worst": -2.562749675745777
+        },
+        "base_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "paired_base": {
+          "candidates": 1240,
+          "valid": 1240,
+          "mean": -0.2757303152807573,
+          "stress": -0.43573031528075734,
+          "wins": 590,
+          "worst": -2.218735944164405
+        },
+        "paired_new": {
+          "candidates": 1240,
+          "valid": 1240,
+          "mean": -0.20981817162561534,
+          "stress": -0.36981817162561537,
+          "wins": 652,
+          "worst": -2.2094347189854124
+        }
+      }
+    },
+    "SHORT_1": {
+      "BASE": {
+        "candidates": 1174,
+        "valid": 1075,
+        "mean": -0.29709550676206214,
+        "stress": -0.4570955067620621,
+        "wins": 484,
+        "pf": 0.36946790632798104,
+        "worst": -2.3017309043732093,
+        "first_1_3s": 0,
+        "common": 1174,
+        "earlier": 0,
+        "same": 1174,
+        "later": 0,
+        "mean_lead_s": 0.0,
+        "paired": 1075,
+        "paired_delta": 0.0,
+        "new_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "base_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "paired_base": {
+          "candidates": 1075,
+          "valid": 1075,
+          "mean": -0.29709550676206214,
+          "stress": -0.4570955067620621,
+          "wins": 484,
+          "worst": -2.3017309043732093
+        },
+        "paired_new": {
+          "candidates": 1075,
+          "valid": 1075,
+          "mean": -0.29709550676206214,
+          "stress": -0.4570955067620621,
+          "wins": 484,
+          "worst": -2.3017309043732093
+        }
+      },
+      "BASE_FAST": {
+        "candidates": 1284,
+        "valid": 1184,
+        "mean": -0.2918868042981328,
+        "stress": -0.45188680429813277,
+        "wins": 538,
+        "pf": 0.38209297116174723,
+        "worst": -2.3017309043732093,
+        "first_1_3s": 349,
+        "common": 1174,
+        "earlier": 236,
+        "same": 938,
+        "later": 0,
+        "mean_lead_s": 1.2498798977853491,
+        "paired": 1074,
+        "paired_delta": 0.04023095766008464,
+        "new_only": {
+          "candidates": 110,
+          "valid": 108,
+          "mean": -0.6401504022459898,
+          "stress": -0.8001504022459899,
+          "wins": 28,
+          "worst": -1.8270453969058884
+        },
+        "base_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "paired_base": {
+          "candidates": 1074,
+          "valid": 1074,
+          "mean": -0.29698900342556706,
+          "stress": -0.45698900342556703,
+          "wins": 484,
+          "worst": -2.3017309043732093
+        },
+        "paired_new": {
+          "candidates": 1074,
+          "valid": 1074,
+          "mean": -0.25675804576548245,
+          "stress": -0.4167580457654825,
+          "wins": 509,
+          "worst": -2.3017309043732093
+        }
+      },
+      "ULTRA_EARLY": {
+        "candidates": 2194,
+        "valid": 1918,
+        "mean": -0.2997809491124557,
+        "stress": -0.4597809491124557,
+        "wins": 867,
+        "pf": 0.3430492632336318,
+        "worst": -2.170767651666581,
+        "first_1_3s": 1085,
+        "common": 1085,
+        "earlier": 760,
+        "same": 299,
+        "later": 26,
+        "mean_lead_s": 7.384847926267281,
+        "paired": 956,
+        "paired_delta": 0.14988655332276168,
+        "new_only": {
+          "candidates": 1109,
+          "valid": 937,
+          "mean": -0.45869393903097716,
+          "stress": -0.6186939390309771,
+          "wins": 311,
+          "worst": -1.9766343937298234
+        },
+        "base_only": {
+          "candidates": 89,
+          "valid": 87,
+          "mean": -0.37705289546940124,
+          "stress": -0.5370528954694013,
+          "wins": 38,
+          "worst": -1.2986464088397962
+        },
+        "paired_base": {
+          "candidates": 956,
+          "valid": 956,
+          "mean": -0.29543739496248606,
+          "stress": -0.45543739496248603,
+          "wins": 432,
+          "worst": -2.3017309043732093
+        },
+        "paired_new": {
+          "candidates": 956,
+          "valid": 956,
+          "mean": -0.14555084163972437,
+          "stress": -0.30555084163972435,
+          "wins": 543,
+          "worst": -2.170767651666581
+        }
+      },
+      "EARLY": {
+        "candidates": 1849,
+        "valid": 1628,
+        "mean": -0.30212369852061743,
+        "stress": -0.4621236985206174,
+        "wins": 740,
+        "pf": 0.35337060448137486,
+        "worst": -2.170767651666581,
+        "first_1_3s": 716,
+        "common": 1130,
+        "earlier": 663,
+        "same": 452,
+        "later": 15,
+        "mean_lead_s": 5.5003646017699115,
+        "paired": 1012,
+        "paired_delta": 0.11199588860840601,
+        "new_only": {
+          "candidates": 719,
+          "valid": 599,
+          "mean": -0.499021704960867,
+          "stress": -0.659021704960867,
+          "wins": 187,
+          "worst": -1.9766343937298234
+        },
+        "base_only": {
+          "candidates": 44,
+          "valid": 42,
+          "mean": -0.3391580227479701,
+          "stress": -0.49915802274797005,
+          "wins": 19,
+          "worst": -1.2836741643516312
+        },
+        "paired_base": {
+          "candidates": 1012,
+          "valid": 1012,
+          "mean": -0.30063892619335697,
+          "stress": -0.460638926193357,
+          "wins": 454,
+          "worst": -2.3017309043732093
+        },
+        "paired_new": {
+          "candidates": 1012,
+          "valid": 1012,
+          "mean": -0.18864303758495096,
+          "stress": -0.34864303758495097,
+          "wins": 541,
+          "worst": -2.170767651666581
+        }
+      },
+      "BALANCED": {
+        "candidates": 1567,
+        "valid": 1401,
+        "mean": -0.29110359205400405,
+        "stress": -0.4511035920540041,
+        "wins": 640,
+        "pf": 0.3730847779888666,
+        "worst": -2.170767651666581,
+        "first_1_3s": 497,
+        "common": 1174,
+        "earlier": 477,
+        "same": 697,
+        "later": 0,
+        "mean_lead_s": 3.2768824531516185,
+        "paired": 1062,
+        "paired_delta": 0.07357089631078773,
+        "new_only": {
+          "candidates": 393,
+          "valid": 334,
+          "mean": -0.5040865804791284,
+          "stress": -0.6640865804791284,
+          "wins": 106,
+          "worst": -1.9807117108790215
+        },
+        "base_only": {
+          "candidates": 0,
+          "valid": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null
+        },
+        "paired_base": {
+          "candidates": 1062,
+          "valid": 1062,
+          "mean": -0.29841025182777137,
+          "stress": -0.4584102518277714,
+          "wins": 478,
+          "worst": -2.3017309043732093
+        },
+        "paired_new": {
+          "candidates": 1062,
+          "valid": 1062,
+          "mean": -0.22483935551698367,
+          "stress": -0.38483935551698367,
+          "wins": 531,
+          "worst": -2.170767651666581
+        }
+      }
+    }
+  },
+  "coins": [
+    {
+      "symbol": "PIEVERSEUSDT",
+      "rc": 0,
+      "sha256": "e226d51ad455fa51031077fbd3f915d7589cf1355cf7acecc8863fa02256e9b8",
+      "summary": {
+        "BASE": {
+          "candidates": 827,
+          "valid": 823,
+          "mean": -0.278598099477655,
+          "stress": -0.43859809947765505,
+          "wins": 398,
+          "pf": 0.449554815506226,
+          "worst": -2.3319758723716033,
+          "first_1_3s": 0,
+          "common": 827,
+          "earlier": 0,
+          "same": 827,
+          "later": 0,
+          "mean_lead_s": 0.0,
+          "paired": 823,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 823,
+            "valid": 823,
+            "mean": -0.278598099477655,
+            "stress": -0.43859809947765505,
+            "wins": 398,
+            "worst": -2.3319758723716033
+          },
+          "paired_new": {
+            "candidates": 823,
+            "valid": 823,
+            "mean": -0.278598099477655,
+            "stress": -0.43859809947765505,
+            "wins": 398,
+            "worst": -2.3319758723716033
+          }
+        },
+        "BASE_FAST": {
+          "candidates": 900,
+          "valid": 896,
+          "mean": -0.27781839177600115,
+          "stress": -0.4378183917760011,
+          "wins": 436,
+          "pf": 0.4504492709015899,
+          "worst": -2.3017309043732093,
+          "first_1_3s": 276,
+          "common": 827,
+          "earlier": 199,
+          "same": 628,
+          "later": 0,
+          "mean_lead_s": 1.379675937122128,
+          "paired": 823,
+          "paired_delta": 0.023251453235833358,
+          "new_only": {
+            "candidates": 73,
+            "valid": 73,
+            "mean": -0.5311642352640792,
+            "stress": -0.6911642352640792,
+            "wins": 23,
+            "worst": -1.2506666666666753
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 823,
+            "valid": 823,
+            "mean": -0.278598099477655,
+            "stress": -0.43859809947765505,
+            "wins": 398,
+            "worst": -2.3319758723716033
+          },
+          "paired_new": {
+            "candidates": 823,
+            "valid": 823,
+            "mean": -0.2553466462418217,
+            "stress": -0.4153466462418217,
+            "wins": 413,
+            "worst": -2.3017309043732093
+          }
+        },
+        "ULTRA_EARLY": {
+          "candidates": 1246,
+          "valid": 1227,
+          "mean": -0.3055286963485816,
+          "stress": -0.4655286963485816,
+          "wins": 585,
+          "pf": 0.4171262120837697,
+          "worst": -2.2984934596301443,
+          "first_1_3s": 758,
+          "common": 768,
+          "earlier": 531,
+          "same": 212,
+          "later": 25,
+          "mean_lead_s": 6.763696614583333,
+          "paired": 758,
+          "paired_delta": 0.12697990235916756,
+          "new_only": {
+            "candidates": 478,
+            "valid": 467,
+            "mean": -0.5685800369973155,
+            "stress": -0.7285800369973155,
+            "wins": 142,
+            "worst": -2.2984934596301443
+          },
+          "base_only": {
+            "candidates": 59,
+            "valid": 58,
+            "mean": -0.37014153726331384,
+            "stress": -0.5301415372633138,
+            "wins": 24,
+            "worst": -1.2207914919725924
+          },
+          "paired_base": {
+            "candidates": 758,
+            "valid": 758,
+            "mean": -0.27091292622527396,
+            "stress": -0.430912926225274,
+            "wins": 371,
+            "worst": -2.3319758723716033
+          },
+          "paired_new": {
+            "candidates": 758,
+            "valid": 758,
+            "mean": -0.14393302386610637,
+            "stress": -0.3039330238661064,
+            "wins": 442,
+            "worst": -2.242664260335001
+          }
+        },
+        "EARLY": {
+          "candidates": 1122,
+          "valid": 1112,
+          "mean": -0.29772059393038475,
+          "stress": -0.4577205939303848,
+          "wins": 535,
+          "pf": 0.42667656364828216,
+          "worst": -2.2984934596301443,
+          "first_1_3s": 540,
+          "common": 798,
+          "earlier": 451,
+          "same": 338,
+          "later": 9,
+          "mean_lead_s": 4.952901002506266,
+          "paired": 793,
+          "paired_delta": 0.09479861678269527,
+          "new_only": {
+            "candidates": 324,
+            "valid": 319,
+            "mean": -0.5878405045392422,
+            "stress": -0.7478405045392422,
+            "wins": 94,
+            "worst": -2.2984934596301443
+          },
+          "base_only": {
+            "candidates": 29,
+            "valid": 28,
+            "mean": -0.3617473971404986,
+            "stress": -0.5217473971404986,
+            "wins": 11,
+            "worst": -1.2207914919725924
+          },
+          "paired_base": {
+            "candidates": 793,
+            "valid": 793,
+            "mean": -0.2758127145160743,
+            "stress": -0.4358127145160743,
+            "wins": 386,
+            "worst": -2.3319758723716033
+          },
+          "paired_new": {
+            "candidates": 793,
+            "valid": 793,
+            "mean": -0.18101409773337906,
+            "stress": -0.3410140977333791,
+            "wins": 441,
+            "worst": -2.242664260335001
+          }
+        },
+        "BALANCED": {
+          "candidates": 1025,
+          "valid": 1019,
+          "mean": -0.2864455470503394,
+          "stress": -0.44644554705033945,
+          "wins": 488,
+          "pf": 0.4406416728360192,
+          "worst": -2.242664260335001,
+          "first_1_3s": 394,
+          "common": 827,
+          "earlier": 348,
+          "same": 479,
+          "later": 0,
+          "mean_lead_s": 3.2137158403869406,
+          "paired": 822,
+          "paired_delta": 0.05749586895192361,
+          "new_only": {
+            "candidates": 198,
+            "valid": 197,
+            "mean": -0.5630546274185144,
+            "stress": -0.7230546274185145,
+            "wins": 58,
+            "worst": -1.6189299187078319
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 822,
+            "valid": 822,
+            "mean": -0.27764945878507263,
+            "stress": -0.43764945878507266,
+            "wins": 398,
+            "worst": -2.3319758723716033
+          },
+          "paired_new": {
+            "candidates": 822,
+            "valid": 822,
+            "mean": -0.22015358983314903,
+            "stress": -0.38015358983314906,
+            "wins": 430,
+            "worst": -2.242664260335001
+          }
+        }
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "rc": 0,
+      "sha256": "2b57fb7d1b0b29aa7909d082d9db4774e7a3c8bfb74c79e540d9f7be4c7d297b",
+      "summary": {
+        "BASE": {
+          "candidates": 772,
+          "valid": 770,
+          "mean": -0.2864124577773506,
+          "stress": -0.4464124577773506,
+          "wins": 364,
+          "pf": 0.4567468185317654,
+          "worst": -3.376027898273346,
+          "first_1_3s": 0,
+          "common": 772,
+          "earlier": 0,
+          "same": 772,
+          "later": 0,
+          "mean_lead_s": 0.0,
+          "paired": 770,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 770,
+            "valid": 770,
+            "mean": -0.2864124577773506,
+            "stress": -0.4464124577773506,
+            "wins": 364,
+            "worst": -3.376027898273346
+          },
+          "paired_new": {
+            "candidates": 770,
+            "valid": 770,
+            "mean": -0.2864124577773506,
+            "stress": -0.4464124577773506,
+            "wins": 364,
+            "worst": -3.376027898273346
+          }
+        },
+        "BASE_FAST": {
+          "candidates": 902,
+          "valid": 900,
+          "mean": -0.27983549359872123,
+          "stress": -0.4398354935987212,
+          "wins": 430,
+          "pf": 0.4656002088929854,
+          "worst": -2.2018449711723376,
+          "first_1_3s": 401,
+          "common": 772,
+          "earlier": 269,
+          "same": 503,
+          "later": 0,
+          "mean_lead_s": 2.0444093264248706,
+          "paired": 770,
+          "paired_delta": 0.08315411905103394,
+          "new_only": {
+            "candidates": 130,
+            "valid": 130,
+            "mean": -0.7334078724583484,
+            "stress": -0.8934078724583484,
+            "wins": 28,
+            "worst": -2.2018449711723376
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 770,
+            "valid": 770,
+            "mean": -0.2864124577773506,
+            "stress": -0.4464124577773506,
+            "wins": 364,
+            "worst": -3.376027898273346
+          },
+          "paired_new": {
+            "candidates": 770,
+            "valid": 770,
+            "mean": -0.20325833872631666,
+            "stress": -0.36325833872631663,
+            "wins": 402,
+            "worst": -1.8812886109531888
+          }
+        },
+        "ULTRA_EARLY": {
+          "candidates": 1067,
+          "valid": 1062,
+          "mean": -0.26383569777037935,
+          "stress": -0.4238356977703793,
+          "wins": 512,
+          "pf": 0.48786330156404406,
+          "worst": -2.2018449711723376,
+          "first_1_3s": 693,
+          "common": 706,
+          "earlier": 464,
+          "same": 212,
+          "later": 30,
+          "mean_lead_s": 4.840803116147309,
+          "paired": 701,
+          "paired_delta": 0.18537674255606454,
+          "new_only": {
+            "candidates": 361,
+            "valid": 360,
+            "mean": -0.5913021644617461,
+            "stress": -0.7513021644617461,
+            "wins": 100,
+            "worst": -2.2018449711723376
+          },
+          "base_only": {
+            "candidates": 66,
+            "valid": 66,
+            "mean": -0.3976172164395705,
+            "stress": -0.5576172164395705,
+            "wins": 27,
+            "worst": -1.3108816278965738
+          },
+          "paired_base": {
+            "candidates": 701,
+            "valid": 701,
+            "mean": -0.27991042044071557,
+            "stress": -0.4399104204407156,
+            "wins": 334,
+            "worst": -3.376027898273346
+          },
+          "paired_new": {
+            "candidates": 701,
+            "valid": 701,
+            "mean": -0.09453367788465104,
+            "stress": -0.25453367788465103,
+            "wins": 412,
+            "worst": -2.066138425727968
+          }
+        },
+        "EARLY": {
+          "candidates": 1026,
+          "valid": 1023,
+          "mean": -0.26909075060791854,
+          "stress": -0.42909075060791857,
+          "wins": 492,
+          "pf": 0.4791463781199898,
+          "worst": -2.2018449711723376,
+          "first_1_3s": 578,
+          "common": 734,
+          "earlier": 422,
+          "same": 292,
+          "later": 20,
+          "mean_lead_s": 3.6834373297002725,
+          "paired": 731,
+          "paired_delta": 0.1464713127129716,
+          "new_only": {
+            "candidates": 292,
+            "valid": 292,
+            "mean": -0.6053489287359236,
+            "stress": -0.7653489287359236,
+            "wins": 80,
+            "worst": -2.2018449711723376
+          },
+          "base_only": {
+            "candidates": 38,
+            "valid": 38,
+            "mean": -0.4159546531919241,
+            "stress": -0.5759546531919241,
+            "wins": 16,
+            "worst": -1.3108816278965738
+          },
+          "paired_base": {
+            "candidates": 731,
+            "valid": 731,
+            "mean": -0.28124279107276773,
+            "stress": -0.44124279107276776,
+            "wins": 347,
+            "worst": -3.376027898273346
+          },
+          "paired_new": {
+            "candidates": 731,
+            "valid": 731,
+            "mean": -0.13477147835979614,
+            "stress": -0.2947714783597961,
+            "wins": 412,
+            "worst": -2.066138425727968
+          }
+        },
+        "BALANCED": {
+          "candidates": 983,
+          "valid": 981,
+          "mean": -0.27837294524123485,
+          "stress": -0.4383729452412348,
+          "wins": 469,
+          "pf": 0.4690127082648068,
+          "worst": -2.2018449711723376,
+          "first_1_3s": 486,
+          "common": 772,
+          "earlier": 362,
+          "same": 410,
+          "later": 0,
+          "mean_lead_s": 3.0198769430051815,
+          "paired": 770,
+          "paired_delta": 0.11509542232083421,
+          "new_only": {
+            "candidates": 211,
+            "valid": 211,
+            "mean": -0.6690509098584541,
+            "stress": -0.8290509098584541,
+            "wins": 52,
+            "worst": -2.2018449711723376
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 770,
+            "valid": 770,
+            "mean": -0.2864124577773506,
+            "stress": -0.4464124577773506,
+            "wins": 364,
+            "worst": -3.376027898273346
+          },
+          "paired_new": {
+            "candidates": 770,
+            "valid": 770,
+            "mean": -0.1713170354565164,
+            "stress": -0.33131703545651636,
+            "wins": 417,
+            "worst": -1.8812886109531888
+          }
+        }
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "rc": 0,
+      "sha256": "bd63e8c8f3f8a1cf9bcedbe810a29d1a72b6dd8a75ca47b4c06678ff8d2e96e4",
+      "summary": {
+        "BASE": {
+          "candidates": 363,
+          "valid": 138,
+          "mean": -0.2553761691079168,
+          "stress": -0.41537616910791675,
+          "wins": 68,
+          "pf": 0.3468855389672221,
+          "worst": -1.3173096871340026,
+          "first_1_3s": 0,
+          "common": 363,
+          "earlier": 0,
+          "same": 363,
+          "later": 0,
+          "mean_lead_s": 0.0,
+          "paired": 138,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 138,
+            "valid": 138,
+            "mean": -0.2553761691079168,
+            "stress": -0.41537616910791675,
+            "wins": 68,
+            "worst": -1.3173096871340026
+          },
+          "paired_new": {
+            "candidates": 138,
+            "valid": 138,
+            "mean": -0.2553761691079168,
+            "stress": -0.41537616910791675,
+            "wins": 68,
+            "worst": -1.3173096871340026
+          }
+        },
+        "BASE_FAST": {
+          "candidates": 371,
+          "valid": 146,
+          "mean": -0.24591067775479888,
+          "stress": -0.4059106777547989,
+          "wins": 73,
+          "pf": 0.3619974014884403,
+          "worst": -1.3173096871340026,
+          "first_1_3s": 40,
+          "common": 363,
+          "earlier": 27,
+          "same": 336,
+          "later": 0,
+          "mean_lead_s": 0.5526528925619835,
+          "paired": 136,
+          "paired_delta": 0.020151661701885558,
+          "new_only": {
+            "candidates": 8,
+            "valid": 3,
+            "mean": -0.20227206450916557,
+            "stress": -0.3622720645091656,
+            "wins": 2,
+            "worst": -0.9444518272425515
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 136,
+            "valid": 136,
+            "mean": -0.26352593497911136,
+            "stress": -0.4235259349791114,
+            "wins": 67,
+            "worst": -1.3173096871340026
+          },
+          "paired_new": {
+            "candidates": 136,
+            "valid": 136,
+            "mean": -0.24337427327722583,
+            "stress": -0.40337427327722586,
+            "wins": 68,
+            "worst": -1.3173096871340026
+          }
+        },
+        "ULTRA_EARLY": {
+          "candidates": 738,
+          "valid": 272,
+          "mean": -0.28561063639721407,
+          "stress": -0.4456106363972141,
+          "wins": 128,
+          "pf": 0.3024226530825003,
+          "worst": -1.4606375442739103,
+          "first_1_3s": 156,
+          "common": 356,
+          "earlier": 157,
+          "same": 195,
+          "later": 4,
+          "mean_lead_s": 5.479508426966293,
+          "paired": 109,
+          "paired_delta": 0.06555937597563538,
+          "new_only": {
+            "candidates": 382,
+            "valid": 126,
+            "mean": -0.37291744216947315,
+            "stress": -0.5329174421694731,
+            "wins": 53,
+            "worst": -1.4606375442739103
+          },
+          "base_only": {
+            "candidates": 7,
+            "valid": 3,
+            "mean": -1.1514175271435254,
+            "stress": -1.3114175271435253,
+            "wins": 0,
+            "worst": -1.270268055318433
+          },
+          "paired_base": {
+            "candidates": 109,
+            "valid": 109,
+            "mean": -0.27731224771123575,
+            "stress": -0.4373122477112358,
+            "wins": 52,
+            "worst": -1.2635509581142876
+          },
+          "paired_new": {
+            "candidates": 109,
+            "valid": 109,
+            "mean": -0.21175287173560034,
+            "stress": -0.37175287173560034,
+            "wins": 56,
+            "worst": -1.2635509581142876
+          }
+        },
+        "EARLY": {
+          "candidates": 613,
+          "valid": 220,
+          "mean": -0.30891412831365156,
+          "stress": -0.46891412831365153,
+          "wins": 96,
+          "pf": 0.2788933896590489,
+          "worst": -1.4606375442739103,
+          "first_1_3s": 99,
+          "common": 357,
+          "earlier": 129,
+          "same": 226,
+          "later": 2,
+          "mean_lead_s": 4.11596918767507,
+          "paired": 114,
+          "paired_delta": 0.04708148384951473,
+          "new_only": {
+            "candidates": 256,
+            "valid": 77,
+            "mean": -0.4587718741152742,
+            "stress": -0.6187718741152742,
+            "wins": 25,
+            "worst": -1.4606375442739103
+          },
+          "base_only": {
+            "candidates": 6,
+            "valid": 2,
+            "mean": -1.1325808361698473,
+            "stress": -1.2925808361698472,
+            "wins": 0,
+            "worst": -1.270268055318433
+          },
+          "paired_base": {
+            "candidates": 114,
+            "valid": 114,
+            "mean": -0.2850175928157972,
+            "stress": -0.4450175928157972,
+            "wins": 53,
+            "worst": -1.3173096871340026
+          },
+          "paired_new": {
+            "candidates": 114,
+            "valid": 114,
+            "mean": -0.23793610896628248,
+            "stress": -0.3979361089662825,
+            "wins": 55,
+            "worst": -1.2635509581142876
+          }
+        },
+        "BALANCED": {
+          "candidates": 457,
+          "valid": 168,
+          "mean": -0.2859586432588808,
+          "stress": -0.4459586432588808,
+          "wins": 76,
+          "pf": 0.30918832660625545,
+          "worst": -1.3173096871340026,
+          "first_1_3s": 51,
+          "common": 363,
+          "earlier": 64,
+          "same": 299,
+          "later": 0,
+          "mean_lead_s": 1.6733471074380166,
+          "paired": 126,
+          "paired_delta": 0.021568016989017804,
+          "new_only": {
+            "candidates": 94,
+            "valid": 28,
+            "mean": -0.380145468980134,
+            "stress": -0.540145468980134,
+            "wins": 10,
+            "worst": -1.29522842639592
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 126,
+            "valid": 126,
+            "mean": -0.27958642653299126,
+            "stress": -0.4395864265329913,
+            "wins": 60,
+            "worst": -1.3173096871340026
+          },
+          "paired_new": {
+            "candidates": 126,
+            "valid": 126,
+            "mean": -0.2580184095439734,
+            "stress": -0.4180184095439734,
+            "wins": 60,
+            "worst": -1.3173096871340026
+          }
+        }
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "rc": 0,
+      "sha256": "3237bde63eaf10ff6029d024ff14fb52fa849c39c7ef7c8c311d59221b6523ee",
+      "summary": {
+        "BASE": {
+          "candidates": 300,
+          "valid": 219,
+          "mean": -0.3017204780604377,
+          "stress": -0.4617204780604377,
+          "wins": 89,
+          "pf": 0.2598285561505019,
+          "worst": -2.1902196752626812,
+          "first_1_3s": 0,
+          "common": 300,
+          "earlier": 0,
+          "same": 300,
+          "later": 0,
+          "mean_lead_s": 0.0,
+          "paired": 219,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 219,
+            "valid": 219,
+            "mean": -0.3017204780604377,
+            "stress": -0.4617204780604377,
+            "wins": 89,
+            "worst": -2.1902196752626812
+          },
+          "paired_new": {
+            "candidates": 219,
+            "valid": 219,
+            "mean": -0.3017204780604377,
+            "stress": -0.4617204780604377,
+            "wins": 89,
+            "worst": -2.1902196752626812
+          }
+        },
+        "BASE_FAST": {
+          "candidates": 306,
+          "valid": 223,
+          "mean": -0.308925295600158,
+          "stress": -0.46892529560015805,
+          "wins": 91,
+          "pf": 0.2462692187594526,
+          "worst": -2.1902196752626812,
+          "first_1_3s": 37,
+          "common": 300,
+          "earlier": 31,
+          "same": 269,
+          "later": 0,
+          "mean_lead_s": 0.6844633333333333,
+          "paired": 218,
+          "paired_delta": 0.007877484089394735,
+          "new_only": {
+            "candidates": 6,
+            "valid": 4,
+            "mean": -0.8702596909917124,
+            "stress": -1.0302596909917123,
+            "wins": 0,
+            "worst": -1.1111295806573194
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 218,
+            "valid": 218,
+            "mean": -0.30420638889206036,
+            "stress": -0.46420638889206034,
+            "wins": 88,
+            "worst": -2.1902196752626812
+          },
+          "paired_new": {
+            "candidates": 218,
+            "valid": 218,
+            "mean": -0.29632890480266566,
+            "stress": -0.45632890480266564,
+            "wins": 91,
+            "worst": -2.1902196752626812
+          }
+        },
+        "ULTRA_EARLY": {
+          "candidates": 810,
+          "valid": 521,
+          "mean": -0.3172608873367158,
+          "stress": -0.4772608873367158,
+          "wins": 200,
+          "pf": 0.1832191478985729,
+          "worst": -2.1902196752626812,
+          "first_1_3s": 175,
+          "common": 296,
+          "earlier": 176,
+          "same": 119,
+          "later": 1,
+          "mean_lead_s": 7.732597972972973,
+          "paired": 193,
+          "paired_delta": 0.061706401005219014,
+          "new_only": {
+            "candidates": 514,
+            "valid": 308,
+            "mean": -0.35920540670899975,
+            "stress": -0.5192054067089997,
+            "wins": 96,
+            "worst": -1.354237483215068
+          },
+          "base_only": {
+            "candidates": 4,
+            "valid": 3,
+            "mean": 0.9658531662251193,
+            "stress": 0.8058531662251193,
+            "wins": 3,
+            "worst": 0.4342857142857117
+          },
+          "paired_base": {
+            "candidates": 193,
+            "valid": 193,
+            "mean": -0.3246430809325368,
+            "stress": -0.48464308093253683,
+            "wins": 77,
+            "worst": -2.1902196752626812
+          },
+          "paired_new": {
+            "candidates": 193,
+            "valid": 193,
+            "mean": -0.2629366799273178,
+            "stress": -0.42293667992731776,
+            "wins": 95,
+            "worst": -2.1902196752626812
+          }
+        },
+        "EARLY": {
+          "candidates": 606,
+          "valid": 395,
+          "mean": -0.29565977364399865,
+          "stress": -0.4556597736439987,
+          "wins": 162,
+          "pf": 0.22857601322563664,
+          "worst": -2.1902196752626812,
+          "first_1_3s": 100,
+          "common": 298,
+          "earlier": 148,
+          "same": 150,
+          "later": 0,
+          "mean_lead_s": 5.606469798657718,
+          "paired": 195,
+          "paired_delta": 0.042983135086749905,
+          "new_only": {
+            "candidates": 308,
+            "valid": 184,
+            "mean": -0.3223559987624632,
+            "stress": -0.48235599876246316,
+            "wins": 67,
+            "worst": -1.4305273250239867
+          },
+          "base_only": {
+            "candidates": 2,
+            "valid": 2,
+            "mean": 0.6015867546735911,
+            "stress": 0.4415867546735911,
+            "wins": 2,
+            "worst": 0.18074102514876977
+          },
+          "paired_base": {
+            "candidates": 195,
+            "valid": 195,
+            "mean": -0.31327659800010393,
+            "stress": -0.4732765980001039,
+            "wins": 80,
+            "worst": -2.1902196752626812
+          },
+          "paired_new": {
+            "candidates": 195,
+            "valid": 195,
+            "mean": -0.270293462913354,
+            "stress": -0.430293462913354,
+            "wins": 90,
+            "worst": -2.1902196752626812
+          }
+        },
+        "BALANCED": {
+          "candidates": 457,
+          "valid": 314,
+          "mean": -0.29061912250576627,
+          "stress": -0.4506191225057663,
+          "wins": 134,
+          "pf": 0.25198115251002134,
+          "worst": -2.1902196752626812,
+          "first_1_3s": 61,
+          "common": 300,
+          "earlier": 103,
+          "same": 197,
+          "later": 0,
+          "mean_lead_s": 3.2887133333333334,
+          "paired": 204,
+          "paired_delta": 0.023650839539826336,
+          "new_only": {
+            "candidates": 157,
+            "valid": 99,
+            "mean": -0.32748990565411706,
+            "stress": -0.4874899056541171,
+            "wins": 38,
+            "worst": -1.4305273250239867
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 204,
+            "valid": 204,
+            "mean": -0.29714344815995164,
+            "stress": -0.45714344815995167,
+            "wins": 85,
+            "worst": -2.1902196752626812
+          },
+          "paired_new": {
+            "candidates": 204,
+            "valid": 204,
+            "mean": -0.2734926086201253,
+            "stress": -0.4334926086201253,
+            "wins": 92,
+            "worst": -2.1902196752626812
+          }
+        }
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "rc": 0,
+      "sha256": "559b4e982e6535f6ba0c9cf84bd53a0c42c770bb87a0e70bf2fecf0702dacff3",
+      "summary": {
+        "BASE": {
+          "candidates": 647,
+          "valid": 641,
+          "mean": -0.26326378214945817,
+          "stress": -0.42326378214945815,
+          "wins": 321,
+          "pf": 0.4015109410484833,
+          "worst": -1.6632199546485402,
+          "first_1_3s": 0,
+          "common": 647,
+          "earlier": 0,
+          "same": 647,
+          "later": 0,
+          "mean_lead_s": 0.0,
+          "paired": 641,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 641,
+            "valid": 641,
+            "mean": -0.26326378214945817,
+            "stress": -0.42326378214945815,
+            "wins": 321,
+            "worst": -1.6632199546485402
+          },
+          "paired_new": {
+            "candidates": 641,
+            "valid": 641,
+            "mean": -0.26326378214945817,
+            "stress": -0.42326378214945815,
+            "wins": 321,
+            "worst": -1.6632199546485402
+          }
+        },
+        "BASE_FAST": {
+          "candidates": 680,
+          "valid": 673,
+          "mean": -0.2639326728429924,
+          "stress": -0.4239326728429924,
+          "wins": 337,
+          "pf": 0.400825932406081,
+          "worst": -1.6632199546485402,
+          "first_1_3s": 138,
+          "common": 647,
+          "earlier": 105,
+          "same": 542,
+          "later": 0,
+          "mean_lead_s": 0.7852565687789799,
+          "paired": 641,
+          "paired_delta": 0.0062571302508317665,
+          "new_only": {
+            "candidates": 33,
+            "valid": 32,
+            "mean": -0.4026695298848231,
+            "stress": -0.5626695298848231,
+            "wins": 13,
+            "worst": -1.2340068286804537
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 641,
+            "valid": 641,
+            "mean": -0.26326378214945817,
+            "stress": -0.42326378214945815,
+            "wins": 321,
+            "worst": -1.6632199546485402
+          },
+          "paired_new": {
+            "candidates": 641,
+            "valid": 641,
+            "mean": -0.2570066518986264,
+            "stress": -0.4170066518986264,
+            "wins": 324,
+            "worst": -1.6632199546485402
+          }
+        },
+        "ULTRA_EARLY": {
+          "candidates": 1175,
+          "valid": 1164,
+          "mean": -0.2436111062814128,
+          "stress": -0.40361110628141283,
+          "wins": 598,
+          "pf": 0.4211459007711101,
+          "worst": -1.7548349834983632,
+          "first_1_3s": 683,
+          "common": 615,
+          "earlier": 456,
+          "same": 145,
+          "later": 14,
+          "mean_lead_s": 8.048063414634147,
+          "paired": 606,
+          "paired_delta": 0.1584212932448948,
+          "new_only": {
+            "candidates": 560,
+            "valid": 554,
+            "mean": -0.3979590755012705,
+            "stress": -0.5579590755012706,
+            "wins": 219,
+            "worst": -1.7548349834983632
+          },
+          "base_only": {
+            "candidates": 32,
+            "valid": 32,
+            "mean": -0.24553606698078134,
+            "stress": -0.4055360669807814,
+            "wins": 17,
+            "worst": -1.1621170809943713
+          },
+          "paired_base": {
+            "candidates": 606,
+            "valid": 606,
+            "mean": -0.2634634452353953,
+            "stress": -0.42346344523539525,
+            "wins": 303,
+            "worst": -1.6632199546485402
+          },
+          "paired_new": {
+            "candidates": 606,
+            "valid": 606,
+            "mean": -0.1050421519905005,
+            "stress": -0.2650421519905005,
+            "wins": 376,
+            "worst": -1.6632199546485402
+          }
+        },
+        "EARLY": {
+          "candidates": 983,
+          "valid": 970,
+          "mean": -0.223268907384403,
+          "stress": -0.383268907384403,
+          "wins": 511,
+          "pf": 0.4512129657159564,
+          "worst": -1.671178895300893,
+          "first_1_3s": 413,
+          "common": 627,
+          "earlier": 386,
+          "same": 235,
+          "later": 6,
+          "mean_lead_s": 5.659280701754386,
+          "paired": 618,
+          "paired_delta": 0.12337011105769755,
+          "new_only": {
+            "candidates": 356,
+            "valid": 352,
+            "mean": -0.373673558272434,
+            "stress": -0.533673558272434,
+            "wins": 146,
+            "worst": -1.671178895300893
+          },
+          "base_only": {
+            "candidates": 20,
+            "valid": 20,
+            "mean": -0.3117762835701652,
+            "stress": -0.4717762835701652,
+            "wins": 9,
+            "worst": -1.1869601548965523
+          },
+          "paired_base": {
+            "candidates": 618,
+            "valid": 618,
+            "mean": -0.26097164447351334,
+            "stress": -0.4209716444735133,
+            "wins": 311,
+            "worst": -1.6632199546485402
+          },
+          "paired_new": {
+            "candidates": 618,
+            "valid": 618,
+            "mean": -0.1376015334158158,
+            "stress": -0.2976015334158158,
+            "wins": 365,
+            "worst": -1.6632199546485402
+          }
+        },
+        "BALANCED": {
+          "candidates": 832,
+          "valid": 826,
+          "mean": -0.21844990988996257,
+          "stress": -0.3784499098899626,
+          "wins": 441,
+          "pf": 0.45973414491762354,
+          "worst": -1.6632199546485402,
+          "first_1_3s": 238,
+          "common": 647,
+          "earlier": 268,
+          "same": 379,
+          "later": 0,
+          "mean_lead_s": 3.1652565687789798,
+          "paired": 641,
+          "paired_delta": 0.07967903371998657,
+          "new_only": {
+            "candidates": 185,
+            "valid": 185,
+            "mean": -0.3392529828422583,
+            "stress": -0.4992529828422583,
+            "wins": 84,
+            "worst": -1.6255013455013765
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 641,
+            "valid": 641,
+            "mean": -0.26326378214945817,
+            "stress": -0.42326378214945815,
+            "wins": 321,
+            "worst": -1.6632199546485402
+          },
+          "paired_new": {
+            "candidates": 641,
+            "valid": 641,
+            "mean": -0.18358474842947162,
+            "stress": -0.3435847484294716,
+            "wins": 357,
+            "worst": -1.6632199546485402
+          }
+        }
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "rc": 0,
+      "sha256": "0a1609f95e6574f2898c52d26dfe4d6aafe25d0670102981078af524068432cd",
+      "summary": {
+        "BASE": {
+          "candidates": 663,
+          "valid": 658,
+          "mean": -0.24435306940889134,
+          "stress": -0.4043530694088914,
+          "wins": 345,
+          "pf": 0.3647794954755786,
+          "worst": -1.3707565375472217,
+          "first_1_3s": 0,
+          "common": 663,
+          "earlier": 0,
+          "same": 663,
+          "later": 0,
+          "mean_lead_s": 0.0,
+          "paired": 658,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 658,
+            "valid": 658,
+            "mean": -0.24435306940889134,
+            "stress": -0.4043530694088914,
+            "wins": 345,
+            "worst": -1.3707565375472217
+          },
+          "paired_new": {
+            "candidates": 658,
+            "valid": 658,
+            "mean": -0.24435306940889134,
+            "stress": -0.4043530694088914,
+            "wins": 345,
+            "worst": -1.3707565375472217
+          }
+        },
+        "BASE_FAST": {
+          "candidates": 694,
+          "valid": 689,
+          "mean": -0.23153636545727752,
+          "stress": -0.39153636545727755,
+          "wins": 367,
+          "pf": 0.39230596705027015,
+          "worst": -1.3707565375472217,
+          "first_1_3s": 120,
+          "common": 663,
+          "earlier": 88,
+          "same": 575,
+          "later": 0,
+          "mean_lead_s": 0.5725279034690799,
+          "paired": 658,
+          "paired_delta": 0.009114292653741803,
+          "new_only": {
+            "candidates": 31,
+            "valid": 31,
+            "mean": -0.15294969984438114,
+            "stress": -0.31294969984438115,
+            "wins": 18,
+            "worst": -1.2185407205570573
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 658,
+            "valid": 658,
+            "mean": -0.24435306940889134,
+            "stress": -0.4043530694088914,
+            "wins": 345,
+            "worst": -1.3707565375472217
+          },
+          "paired_new": {
+            "candidates": 658,
+            "valid": 658,
+            "mean": -0.23523877675514954,
+            "stress": -0.3952387767551495,
+            "wins": 349,
+            "worst": -1.3707565375472217
+          }
+        },
+        "ULTRA_EARLY": {
+          "candidates": 1255,
+          "valid": 1244,
+          "mean": -0.2469167689659398,
+          "stress": -0.4069167689659398,
+          "wins": 649,
+          "pf": 0.3654945887032592,
+          "worst": -1.6388110403397025,
+          "first_1_3s": 695,
+          "common": 637,
+          "earlier": 506,
+          "same": 121,
+          "later": 10,
+          "mean_lead_s": 8.806284144427002,
+          "paired": 628,
+          "paired_delta": 0.12011375086402008,
+          "new_only": {
+            "candidates": 618,
+            "valid": 612,
+            "mean": -0.38053192048813395,
+            "stress": -0.5405319204881339,
+            "wins": 254,
+            "worst": -1.6388110403397025
+          },
+          "base_only": {
+            "candidates": 26,
+            "valid": 26,
+            "mean": -0.4664255145142042,
+            "stress": -0.6264255145142043,
+            "wins": 11,
+            "worst": -1.1002517324282344
+          },
+          "paired_base": {
+            "candidates": 628,
+            "valid": 628,
+            "mean": -0.2362055021930304,
+            "stress": -0.3962055021930304,
+            "wins": 332,
+            "worst": -1.3707565375472217
+          },
+          "paired_new": {
+            "candidates": 628,
+            "valid": 628,
+            "mean": -0.11609175132901034,
+            "stress": -0.2760917513290103,
+            "wins": 393,
+            "worst": -1.5292736780941094
+          }
+        },
+        "EARLY": {
+          "candidates": 1024,
+          "valid": 1009,
+          "mean": -0.230334345989813,
+          "stress": -0.390334345989813,
+          "wins": 540,
+          "pf": 0.3893474327186917,
+          "worst": -1.6103141805830699,
+          "first_1_3s": 353,
+          "common": 647,
+          "earlier": 409,
+          "same": 231,
+          "later": 7,
+          "mean_lead_s": 5.905823802163833,
+          "paired": 638,
+          "paired_delta": 0.0704018859748091,
+          "new_only": {
+            "candidates": 377,
+            "valid": 370,
+            "mean": -0.34025906712121623,
+            "stress": -0.5002590671212163,
+            "wins": 164,
+            "worst": -1.6103141805830699
+          },
+          "base_only": {
+            "candidates": 16,
+            "valid": 16,
+            "mean": -0.4891481016554514,
+            "stress": -0.6491481016554514,
+            "wins": 5,
+            "worst": -1.0868001728857688
+          },
+          "paired_base": {
+            "candidates": 638,
+            "valid": 638,
+            "mean": -0.23762813584223175,
+            "stress": -0.3976281358422318,
+            "wins": 339,
+            "worst": -1.3707565375472217
+          },
+          "paired_new": {
+            "candidates": 638,
+            "valid": 638,
+            "mean": -0.16722624986742265,
+            "stress": -0.32722624986742266,
+            "wins": 375,
+            "worst": -1.3426398210290766
+          }
+        },
+        "BALANCED": {
+          "candidates": 825,
+          "valid": 815,
+          "mean": -0.2353073926905547,
+          "stress": -0.3953073926905547,
+          "wins": 429,
+          "pf": 0.3880672562447249,
+          "worst": -1.3707003444316832,
+          "first_1_3s": 184,
+          "common": 663,
+          "earlier": 248,
+          "same": 415,
+          "later": 0,
+          "mean_lead_s": 2.8562488687782803,
+          "paired": 655,
+          "paired_delta": 0.03186171411197825,
+          "new_only": {
+            "candidates": 162,
+            "valid": 160,
+            "mean": -0.334548563366717,
+            "stress": -0.49454856336671704,
+            "wins": 67,
+            "worst": -1.357250177179323
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 655,
+            "valid": 655,
+            "mean": -0.24292698877476812,
+            "stress": -0.4029269887747681,
+            "wins": 345,
+            "worst": -1.3707565375472217
+          },
+          "paired_new": {
+            "candidates": 655,
+            "valid": 655,
+            "mean": -0.21106527466278988,
+            "stress": -0.3710652746627899,
+            "wins": 362,
+            "worst": -1.3707003444316832
+          }
+        }
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "rc": 0,
+      "sha256": "8fdcd81a679b3082f34733a65dc01cc5d85d1b80192f0e9f75db3f31ac604c33",
+      "summary": {
+        "BASE": {
+          "candidates": 45,
+          "valid": 7,
+          "mean": -0.20317243737599397,
+          "stress": -0.363172437375994,
+          "wins": 3,
+          "pf": 0.28851660849569233,
+          "worst": -0.8983745583038913,
+          "first_1_3s": 0,
+          "common": 45,
+          "earlier": 0,
+          "same": 45,
+          "later": 0,
+          "mean_lead_s": 0.0,
+          "paired": 7,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 7,
+            "valid": 7,
+            "mean": -0.20317243737599397,
+            "stress": -0.363172437375994,
+            "wins": 3,
+            "worst": -0.8983745583038913
+          },
+          "paired_new": {
+            "candidates": 7,
+            "valid": 7,
+            "mean": -0.20317243737599397,
+            "stress": -0.363172437375994,
+            "wins": 3,
+            "worst": -0.8983745583038913
+          }
+        },
+        "BASE_FAST": {
+          "candidates": 45,
+          "valid": 7,
+          "mean": -0.20317243737599397,
+          "stress": -0.363172437375994,
+          "wins": 3,
+          "pf": 0.28851660849569233,
+          "worst": -0.8983745583038913,
+          "first_1_3s": 0,
+          "common": 45,
+          "earlier": 0,
+          "same": 45,
+          "later": 0,
+          "mean_lead_s": 0.0,
+          "paired": 7,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 7,
+            "valid": 7,
+            "mean": -0.20317243737599397,
+            "stress": -0.363172437375994,
+            "wins": 3,
+            "worst": -0.8983745583038913
+          },
+          "paired_new": {
+            "candidates": 7,
+            "valid": 7,
+            "mean": -0.20317243737599397,
+            "stress": -0.363172437375994,
+            "wins": 3,
+            "worst": -0.8983745583038913
+          }
+        },
+        "ULTRA_EARLY": {
+          "candidates": 108,
+          "valid": 13,
+          "mean": -0.38057863961636834,
+          "stress": -0.5405786396163683,
+          "wins": 6,
+          "pf": 0.15477911057963661,
+          "worst": -1.201658986175089,
+          "first_1_3s": 7,
+          "common": 43,
+          "earlier": 13,
+          "same": 29,
+          "later": 1,
+          "mean_lead_s": 4.008,
+          "paired": 4,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 65,
+            "valid": 6,
+            "mean": -0.4785382583011064,
+            "stress": -0.6385382583011064,
+            "wins": 2,
+            "worst": -1.201658986175089
+          },
+          "base_only": {
+            "candidates": 2,
+            "valid": 1,
+            "mean": -0.02187997418799692,
+            "stress": -0.18187997418799692,
+            "wins": 0,
+            "worst": -0.02187997418799692
+          },
+          "paired_base": {
+            "candidates": 4,
+            "valid": 4,
+            "mean": 0.01966754733705689,
+            "stress": -0.1403324526629431,
+            "wins": 3,
+            "worst": -0.4980549498473683
+          },
+          "paired_new": {
+            "candidates": 4,
+            "valid": 4,
+            "mean": 0.01966754733705689,
+            "stress": -0.1403324526629431,
+            "wins": 3,
+            "worst": -0.4980549498473683
+          }
+        },
+        "EARLY": {
+          "candidates": 88,
+          "valid": 11,
+          "mean": -0.20870492038736183,
+          "stress": -0.3687049203873618,
+          "wins": 6,
+          "pf": 0.2829706751050583,
+          "worst": -1.201658986175089,
+          "first_1_3s": 3,
+          "common": 45,
+          "earlier": 11,
+          "same": 34,
+          "later": 0,
+          "mean_lead_s": 2.832622222222222,
+          "paired": 6,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 43,
+            "valid": 3,
+            "mean": -0.3121308809454764,
+            "stress": -0.4721308809454764,
+            "wins": 2,
+            "worst": -1.201658986175089
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 6,
+            "valid": 6,
+            "mean": -0.1402640571906101,
+            "stress": -0.3002640571906101,
+            "wins": 3,
+            "worst": -0.8983745583038913
+          },
+          "paired_new": {
+            "candidates": 6,
+            "valid": 6,
+            "mean": -0.1402640571906101,
+            "stress": -0.3002640571906101,
+            "wins": 3,
+            "worst": -0.8983745583038913
+          }
+        },
+        "BALANCED": {
+          "candidates": 62,
+          "valid": 9,
+          "mean": -0.12867857538970193,
+          "stress": -0.28867857538970193,
+          "wins": 5,
+          "pf": 0.42097497435240494,
+          "worst": -0.8983745583038913,
+          "first_1_3s": 1,
+          "common": 45,
+          "earlier": 6,
+          "same": 39,
+          "later": 0,
+          "mean_lead_s": 1.293311111111111,
+          "paired": 6,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 17,
+            "valid": 2,
+            "mean": 0.13263317166932986,
+            "stress": -0.02736682833067014,
+            "wins": 2,
+            "worst": 0.11534372940916993
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 6,
+            "valid": 6,
+            "mean": -0.1402640571906101,
+            "stress": -0.3002640571906101,
+            "wins": 3,
+            "worst": -0.8983745583038913
+          },
+          "paired_new": {
+            "candidates": 6,
+            "valid": 6,
+            "mean": -0.1402640571906101,
+            "stress": -0.3002640571906101,
+            "wins": 3,
+            "worst": -0.8983745583038913
+          }
+        }
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "rc": 0,
+      "sha256": "b3d4f24b8a5cfd35ba6a41405cd3565b02a543836350829afd04f59ba28fc693",
+      "summary": {
+        "BASE": {
+          "candidates": 692,
+          "valid": 692,
+          "mean": -0.2715592038979003,
+          "stress": -0.43155920389790026,
+          "wins": 327,
+          "pf": 0.4920650210205234,
+          "worst": -8.058053009660657,
+          "first_1_3s": 0,
+          "common": 692,
+          "earlier": 0,
+          "same": 692,
+          "later": 0,
+          "mean_lead_s": 0.0,
+          "paired": 692,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 692,
+            "valid": 692,
+            "mean": -0.2715592038979003,
+            "stress": -0.43155920389790026,
+            "wins": 327,
+            "worst": -8.058053009660657
+          },
+          "paired_new": {
+            "candidates": 692,
+            "valid": 692,
+            "mean": -0.2715592038979003,
+            "stress": -0.43155920389790026,
+            "wins": 327,
+            "worst": -8.058053009660657
+          }
+        },
+        "BASE_FAST": {
+          "candidates": 930,
+          "valid": 930,
+          "mean": -0.24453839313574485,
+          "stress": -0.40453839313574486,
+          "wins": 465,
+          "pf": 0.5173213207520322,
+          "worst": -2.562749675745777,
+          "first_1_3s": 550,
+          "common": 692,
+          "earlier": 312,
+          "same": 380,
+          "later": 0,
+          "mean_lead_s": 2.7262673410404625,
+          "paired": 692,
+          "paired_delta": 0.1320387593076659,
+          "new_only": {
+            "candidates": 238,
+            "valid": 238,
+            "mean": -0.5498846973100863,
+            "stress": -0.7098846973100863,
+            "wins": 78,
+            "worst": -2.562749675745777
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 692,
+            "valid": 692,
+            "mean": -0.2715592038979003,
+            "stress": -0.43155920389790026,
+            "wins": 327,
+            "worst": -8.058053009660657
+          },
+          "paired_new": {
+            "candidates": 692,
+            "valid": 692,
+            "mean": -0.13952044459023438,
+            "stress": -0.2995204445902344,
+            "wins": 387,
+            "worst": -2.334735388068707
+          }
+        },
+        "ULTRA_EARLY": {
+          "candidates": 963,
+          "valid": 963,
+          "mean": -0.2679938328233474,
+          "stress": -0.42799383282334735,
+          "wins": 468,
+          "pf": 0.4899158373910693,
+          "worst": -5.405541125541111,
+          "first_1_3s": 752,
+          "common": 566,
+          "earlier": 408,
+          "same": 136,
+          "later": 22,
+          "mean_lead_s": 4.753031802120141,
+          "paired": 566,
+          "paired_delta": 0.19693114912947135,
+          "new_only": {
+            "candidates": 397,
+            "valid": 397,
+            "mean": -0.5418158045044016,
+            "stress": -0.7018158045044016,
+            "wins": 128,
+            "worst": -2.4403871413757416
+          },
+          "base_only": {
+            "candidates": 126,
+            "valid": 126,
+            "mean": -0.26570438150341347,
+            "stress": -0.4257043815034135,
+            "wins": 62,
+            "worst": -1.604636226793774
+          },
+          "paired_base": {
+            "candidates": 566,
+            "valid": 566,
+            "mean": -0.27286257425427013,
+            "stress": -0.4328625742542701,
+            "wins": 265,
+            "worst": -8.058053009660657
+          },
+          "paired_new": {
+            "candidates": 566,
+            "valid": 566,
+            "mean": -0.0759314251247988,
+            "stress": -0.2359314251247988,
+            "wins": 340,
+            "worst": -5.405541125541111
+          }
+        },
+        "EARLY": {
+          "candidates": 982,
+          "valid": 982,
+          "mean": -0.26733861031892553,
+          "stress": -0.4273386103189255,
+          "wins": 476,
+          "pf": 0.48920331759509633,
+          "worst": -2.562749675745777,
+          "first_1_3s": 698,
+          "common": 623,
+          "earlier": 400,
+          "same": 207,
+          "later": 16,
+          "mean_lead_s": 4.0746677367576245,
+          "paired": 623,
+          "paired_delta": 0.169682426117432,
+          "new_only": {
+            "candidates": 359,
+            "valid": 359,
+            "mean": -0.5290026641444581,
+            "stress": -0.6890026641444581,
+            "wins": 120,
+            "worst": -2.562749675745777
+          },
+          "base_only": {
+            "candidates": 69,
+            "valid": 69,
+            "mean": -0.1390182423313391,
+            "stress": -0.2990182423313391,
+            "wins": 40,
+            "worst": -1.30140606324026
+          },
+          "paired_base": {
+            "candidates": 623,
+            "valid": 623,
+            "mean": -0.2862387004437955,
+            "stress": -0.44623870044379554,
+            "wins": 287,
+            "worst": -8.058053009660657
+          },
+          "paired_new": {
+            "candidates": 623,
+            "valid": 623,
+            "mean": -0.11655627432636351,
+            "stress": -0.27655627432636354,
+            "wins": 356,
+            "worst": -2.334735388068707
+          }
+        },
+        "BALANCED": {
+          "candidates": 1006,
+          "valid": 1006,
+          "mean": -0.2579680560203431,
+          "stress": -0.41796805602034315,
+          "wins": 494,
+          "pf": 0.5010847152975799,
+          "worst": -2.562749675745777,
+          "first_1_3s": 644,
+          "common": 692,
+          "earlier": 368,
+          "same": 324,
+          "later": 0,
+          "mean_lead_s": 3.3580043352601154,
+          "paired": 692,
+          "paired_delta": 0.14368518441976888,
+          "new_only": {
+            "candidates": 314,
+            "valid": 314,
+            "mean": -0.5446721110751536,
+            "stress": -0.7046721110751536,
+            "wins": 103,
+            "worst": -2.562749675745777
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 692,
+            "valid": 692,
+            "mean": -0.2715592038979003,
+            "stress": -0.43155920389790026,
+            "wins": 327,
+            "worst": -8.058053009660657
+          },
+          "paired_new": {
+            "candidates": 692,
+            "valid": 692,
+            "mean": -0.12787401947813143,
+            "stress": -0.2878740194781314,
+            "wins": 391,
+            "worst": -2.334735388068707
+          }
+        }
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "rc": 0,
+      "sha256": "b42d8faf687bef5f8aef677f25373218aec1bf8ef640b261f49f991764c24bf4",
+      "summary": {
+        "BASE": {
+          "candidates": 516,
+          "valid": 506,
+          "mean": -0.2708664128205528,
+          "stress": -0.4308664128205528,
+          "wins": 234,
+          "pf": 0.27493874755561365,
+          "worst": -1.321800643086832,
+          "first_1_3s": 0,
+          "common": 516,
+          "earlier": 0,
+          "same": 516,
+          "later": 0,
+          "mean_lead_s": 0.0,
+          "paired": 506,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 506,
+            "valid": 506,
+            "mean": -0.2708664128205528,
+            "stress": -0.4308664128205528,
+            "wins": 234,
+            "worst": -1.321800643086832
+          },
+          "paired_new": {
+            "candidates": 506,
+            "valid": 506,
+            "mean": -0.2708664128205528,
+            "stress": -0.4308664128205528,
+            "wins": 234,
+            "worst": -1.321800643086832
+          }
+        },
+        "BASE_FAST": {
+          "candidates": 532,
+          "valid": 521,
+          "mean": -0.2792563891405253,
+          "stress": -0.43925638914052534,
+          "wins": 239,
+          "pf": 0.2698652378322778,
+          "worst": -1.321800643086832,
+          "first_1_3s": 61,
+          "common": 516,
+          "earlier": 45,
+          "same": 471,
+          "later": 0,
+          "mean_lead_s": 0.3604961240310077,
+          "paired": 505,
+          "paired_delta": -0.0008055688989743137,
+          "new_only": {
+            "candidates": 16,
+            "valid": 16,
+            "mean": -0.5014337562587432,
+            "stress": -0.6614337562587432,
+            "wins": 5,
+            "worst": -1.1324378430739166
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 505,
+            "valid": 505,
+            "mean": -0.271411537322954,
+            "stress": -0.431411537322954,
+            "wins": 233,
+            "worst": -1.321800643086832
+          },
+          "paired_new": {
+            "candidates": 505,
+            "valid": 505,
+            "mean": -0.2722171062219283,
+            "stress": -0.4322171062219283,
+            "wins": 234,
+            "worst": -1.321800643086832
+          }
+        },
+        "ULTRA_EARLY": {
+          "candidates": 1150,
+          "valid": 1112,
+          "mean": -0.2602541756762048,
+          "stress": -0.4202541756762048,
+          "wins": 559,
+          "pf": 0.27560209515832046,
+          "worst": -1.3271881060116317,
+          "first_1_3s": 542,
+          "common": 494,
+          "earlier": 406,
+          "same": 80,
+          "later": 8,
+          "mean_lead_s": 9.920313765182186,
+          "paired": 476,
+          "paired_delta": 0.1250199405894285,
+          "new_only": {
+            "candidates": 656,
+            "valid": 627,
+            "mean": -0.3478329258256839,
+            "stress": -0.507832925825684,
+            "wins": 264,
+            "worst": -1.3271881060116317
+          },
+          "base_only": {
+            "candidates": 22,
+            "valid": 22,
+            "mean": -0.25628468277244476,
+            "stress": -0.4162846827724448,
+            "wins": 11,
+            "worst": -1.0763825335763009
+          },
+          "paired_base": {
+            "candidates": 476,
+            "valid": 476,
+            "mean": -0.2700457584034927,
+            "stress": -0.4300457584034927,
+            "wins": 220,
+            "worst": -1.321800643086832
+          },
+          "paired_new": {
+            "candidates": 476,
+            "valid": 476,
+            "mean": -0.14502581781406423,
+            "stress": -0.30502581781406424,
+            "wins": 292,
+            "worst": -1.321800643086832
+          }
+        },
+        "EARLY": {
+          "candidates": 889,
+          "valid": 854,
+          "mean": -0.27286191285637285,
+          "stress": -0.4328619128563729,
+          "wins": 419,
+          "pf": 0.2638457061641425,
+          "worst": -1.4128124999999911,
+          "first_1_3s": 269,
+          "common": 506,
+          "earlier": 357,
+          "same": 142,
+          "later": 7,
+          "mean_lead_s": 7.364816205533597,
+          "paired": 491,
+          "paired_delta": 0.08110646094301749,
+          "new_only": {
+            "candidates": 383,
+            "valid": 356,
+            "mean": -0.3849015521989546,
+            "stress": -0.5449015521989546,
+            "wins": 139,
+            "worst": -1.2299024072869178
+          },
+          "base_only": {
+            "candidates": 10,
+            "valid": 10,
+            "mean": -0.1852259032123691,
+            "stress": -0.3452259032123691,
+            "wins": 5,
+            "worst": -1.0621387940841973
+          },
+          "paired_base": {
+            "candidates": 491,
+            "valid": 491,
+            "mean": -0.27175163985737955,
+            "stress": -0.4317516398573795,
+            "wins": 228,
+            "worst": -1.321800643086832
+          },
+          "paired_new": {
+            "candidates": 491,
+            "valid": 491,
+            "mean": -0.19064517891436206,
+            "stress": -0.3506451789143621,
+            "wins": 278,
+            "worst": -1.4128124999999911
+          }
+        },
+        "BALANCED": {
+          "candidates": 698,
+          "valid": 671,
+          "mean": -0.2699471917751478,
+          "stress": -0.42994719177514784,
+          "wins": 315,
+          "pf": 0.27118460028184505,
+          "worst": -1.321800643086832,
+          "first_1_3s": 118,
+          "common": 516,
+          "earlier": 222,
+          "same": 294,
+          "later": 0,
+          "mean_lead_s": 3.6281957364341086,
+          "paired": 502,
+          "paired_delta": 0.05037725908292867,
+          "new_only": {
+            "candidates": 182,
+            "valid": 165,
+            "mean": -0.42240883789197214,
+            "stress": -0.5824088378919722,
+            "wins": 55,
+            "worst": -1.2125216940810677
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 502,
+            "valid": 502,
+            "mean": -0.26949960948739676,
+            "stress": -0.42949960948739674,
+            "wins": 233,
+            "worst": -1.321800643086832
+          },
+          "paired_new": {
+            "candidates": 502,
+            "valid": 502,
+            "mean": -0.2191223504044681,
+            "stress": -0.37912235040446807,
+            "wins": 259,
+            "worst": -1.321800643086832
+          }
+        }
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "rc": 0,
+      "sha256": "8348ec2a89688abcf6d054ef086a253bb9f8181895ba9e567de500a7754b019e",
+      "summary": {
+        "BASE": {
+          "candidates": 447,
+          "valid": 408,
+          "mean": -0.20231114130383612,
+          "stress": -0.3623111413038361,
+          "wins": 209,
+          "pf": 0.44173851672667885,
+          "worst": -1.798518518518519,
+          "first_1_3s": 0,
+          "common": 447,
+          "earlier": 0,
+          "same": 447,
+          "later": 0,
+          "mean_lead_s": 0.0,
+          "paired": 408,
+          "paired_delta": 0.0,
+          "new_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 408,
+            "valid": 408,
+            "mean": -0.20231114130383612,
+            "stress": -0.3623111413038361,
+            "wins": 209,
+            "worst": -1.798518518518519
+          },
+          "paired_new": {
+            "candidates": 408,
+            "valid": 408,
+            "mean": -0.20231114130383612,
+            "stress": -0.3623111413038361,
+            "wins": 209,
+            "worst": -1.798518518518519
+          }
+        },
+        "BASE_FAST": {
+          "candidates": 468,
+          "valid": 425,
+          "mean": -0.20297654970632215,
+          "stress": -0.36297654970632215,
+          "wins": 221,
+          "pf": 0.4437463352016632,
+          "worst": -1.798518518518519,
+          "first_1_3s": 66,
+          "common": 447,
+          "earlier": 45,
+          "same": 402,
+          "later": 0,
+          "mean_lead_s": 0.8511185682326622,
+          "paired": 406,
+          "paired_delta": 0.015525911360150869,
+          "new_only": {
+            "candidates": 21,
+            "valid": 19,
+            "mean": -0.6048530840731173,
+            "stress": -0.7648530840731174,
+            "wins": 6,
+            "worst": -1.549380723547009
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 406,
+            "valid": 406,
+            "mean": -0.19969543113305155,
+            "stress": -0.3596954311330516,
+            "wins": 209,
+            "worst": -1.798518518518519
+          },
+          "paired_new": {
+            "candidates": 406,
+            "valid": 406,
+            "mean": -0.1841695197729007,
+            "stress": -0.34416951977290067,
+            "wins": 215,
+            "worst": -1.798518518518519
+          }
+        },
+        "ULTRA_EARLY": {
+          "candidates": 1022,
+          "valid": 875,
+          "mean": -0.25954652009351903,
+          "stress": -0.419546520093519,
+          "wins": 405,
+          "pf": 0.33017952613455753,
+          "worst": -2.3465691294806446,
+          "first_1_3s": 406,
+          "common": 423,
+          "earlier": 282,
+          "same": 136,
+          "later": 5,
+          "mean_lead_s": 8.594468085106383,
+          "paired": 360,
+          "paired_delta": 0.08662727279568264,
+          "new_only": {
+            "candidates": 599,
+            "valid": 497,
+            "mean": -0.3713000054137313,
+            "stress": -0.5313000054137313,
+            "wins": 181,
+            "worst": -2.3465691294806446
+          },
+          "base_only": {
+            "candidates": 24,
+            "valid": 20,
+            "mean": -0.12463587904228168,
+            "stress": -0.2846358790422817,
+            "wins": 12,
+            "worst": -1.798518518518519
+          },
+          "paired_base": {
+            "candidates": 360,
+            "valid": 360,
+            "mean": -0.19947295776325624,
+            "stress": -0.3594729577632563,
+            "wins": 186,
+            "worst": -1.6980478821362641
+          },
+          "paired_new": {
+            "candidates": 360,
+            "valid": 360,
+            "mean": -0.1128456849675736,
+            "stress": -0.2728456849675736,
+            "wins": 212,
+            "worst": -2.013893046176305
+          }
+        },
+        "EARLY": {
+          "candidates": 782,
+          "valid": 697,
+          "mean": -0.26179936461988723,
+          "stress": -0.4217993646198872,
+          "wins": 328,
+          "pf": 0.33408066592143404,
+          "worst": -2.013893046176305,
+          "first_1_3s": 205,
+          "common": 433,
+          "earlier": 215,
+          "same": 215,
+          "later": 3,
+          "mean_lead_s": 5.641852193995381,
+          "paired": 383,
+          "paired_delta": 0.04926753571431774,
+          "new_only": {
+            "candidates": 349,
+            "valid": 300,
+            "mean": -0.3924659669011629,
+            "stress": -0.5524659669011629,
+            "wins": 105,
+            "worst": -1.9766343937298234
+          },
+          "base_only": {
+            "candidates": 14,
+            "valid": 10,
+            "mean": 0.19438483499047998,
+            "stress": 0.03438483499047998,
+            "wins": 7,
+            "worst": -1.042152616414169
+          },
+          "paired_base": {
+            "candidates": 383,
+            "valid": 383,
+            "mean": -0.2120441790921371,
+            "stress": -0.3720441790921371,
+            "wins": 195,
+            "worst": -1.798518518518519
+          },
+          "paired_new": {
+            "candidates": 383,
+            "valid": 383,
+            "mean": -0.16277664337781939,
+            "stress": -0.3227766433778194,
+            "wins": 214,
+            "worst": -2.013893046176305
+          }
+        },
+        "BALANCED": {
+          "candidates": 620,
+          "valid": 540,
+          "mean": -0.23461603440859946,
+          "stress": -0.3946160344085995,
+          "wins": 265,
+          "pf": 0.37931971289962213,
+          "worst": -1.883686635944701,
+          "first_1_3s": 117,
+          "common": 447,
+          "earlier": 131,
+          "same": 316,
+          "later": 0,
+          "mean_lead_s": 2.8596152125279644,
+          "paired": 396,
+          "paired_delta": 0.0215131785156388,
+          "new_only": {
+            "candidates": 173,
+            "valid": 139,
+            "mean": -0.38019387720243963,
+            "stress": -0.5401938772024396,
+            "wins": 53,
+            "worst": -1.883686635944701
+          },
+          "base_only": {
+            "candidates": 0,
+            "valid": 0,
+            "mean": null,
+            "stress": null,
+            "wins": 0,
+            "worst": null
+          },
+          "paired_base": {
+            "candidates": 396,
+            "valid": 396,
+            "mean": -0.20234062762790328,
+            "stress": -0.3623406276279033,
+            "wins": 203,
+            "worst": -1.798518518518519
+          },
+          "paired_new": {
+            "candidates": 396,
+            "valid": 396,
+            "mean": -0.18082744911226448,
+            "stress": -0.3408274491122645,
+            "wins": 210,
+            "worst": -1.798518518518519
+          }
+        }
+      }
+    }
+  ],
+  "order_authorized": false,
+  "test_used": false,
+  "notes": "Same-day development calibration; V1 candidate geometry, nonneutral only. Overlapping candidates, timestamp and print-fill proxies, no portfolio. Stress extra .16 ROI. No V2 lifecycle gate."
+}

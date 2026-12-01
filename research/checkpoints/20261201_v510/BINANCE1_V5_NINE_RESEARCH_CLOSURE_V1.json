@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-12-01T10:35:44.569570+00:00",
+  "archive_count": 310,
+  "archive_rows": 143720,
+  "financial_count": 250,
+  "financial_rows": 109885,
+  "profile_counts": {
+    "P1:UNAVAILABLE": 12303,
+    "P2:UNAVAILABLE": 12317,
+    "P3:UNAVAILABLE": 12450,
+    "P4:UNAVAILABLE": 12525,
+    "P5:UNAVAILABLE": 12424,
+    "P2:MEASURED": 97568,
+    "P3:MEASURED": 97435,
+    "P4:MEASURED": 97360,
+    "P5:MEASURED": 97461,
+    "P1:MEASURED": 97582
+  },
+  "models": {
+    "models/scalp_multiclass_v1_pilot": {
+      "count": 20,
+      "manifest_sha256": "dfe5c622d429966214d011fbbd9528340312507c9ac5fc8804d2f9756ce3fcb1"
+    },
+    "models/scalp_net_roi_v1_smoke": {
+      "count": 20,
+      "manifest_sha256": "eb4c4335804755209c9b23060ba6f3aafcfd7b6571edd6afcacef9125057189d"
+    }
+  },
+  "module_hashes": {
+    "scalp_expected_value_shadow_v1": "fc037d96cd49324175f7e48cc006655623963e597edc101c02d8bf88d0362fc6",
+    "scalp_liquidity_execution_guard_v1": "d8050cb02067765988c6bd1923e0b206a2115a8ea29ef70505d56cf96bf44c77",
+    "scalp_dynamic_ammg_shadow_v2": "7fd29146d17670a2a6971cc5f09627f044999343fa35e15b325c0164140813fe",
+    "micro_sniper_signal_shadow_v2": "dec468a5997a818514be026ba37f2cfa151e1748cf0e175322cc22c4270d3b3e"
+  },
+  "qnt_sha256": "1a4cf61877d5419582705a5513df43c5c697ad3e7cca7716a850e33af93339cc",
+  "scope": "nine research milestones only; not integrated, not validated for profitability",
+  "order_authorized": false,
+  "production_ready": false
+}

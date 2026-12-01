@@ -1,0 +1,873 @@
+{
+  "schema": "scalp.multiclass.v1",
+  "mode": "pilot",
+  "features": [
+    "ret1",
+    "ret3",
+    "ret5",
+    "ret15",
+    "ret30",
+    "ret45",
+    "flow1",
+    "flow3",
+    "flow5",
+    "flow15",
+    "flow30",
+    "flow45",
+    "prep_score",
+    "volume5",
+    "break_noise",
+    "prior5_noise",
+    "flow_delta",
+    "volume1",
+    "noise",
+    "seconds",
+    "micro_ret",
+    "micro_flow",
+    "micro_body",
+    "micro_retrace",
+    "micro_quality",
+    "micro_count",
+    "flow_delta_micro",
+    "momentum_delta_micro",
+    "phase_PREPARATION",
+    "phase_PRE_ARM",
+    "phase_IGNITION",
+    "phase_EXPANSION",
+    "phase_EXHAUSTION",
+    "phase_REVERSAL"
+  ],
+  "classes": [
+    "ARM_FIRST",
+    "STOP_FIRST",
+    "TIMEOUT"
+  ],
+  "sklearn": "1.3.2",
+  "order_authorized": false,
+  "production_ready": false,
+  "test_labels_used": false,
+  "sealed_test_rows": 0,
+  "files": 20,
+  "models": [
+    {
+      "direction": "LONG",
+      "regime": -1,
+      "profile": "M1",
+      "train_n": 904,
+      "cal_n": 1167,
+      "eval_n": 1167,
+      "raw": {
+        "n": 1167,
+        "log_loss": 0.8508464207451125,
+        "accuracy": 0.6392459297343616,
+        "brier": {
+          "ARM_FIRST": 0.19009510547634806,
+          "STOP_FIRST": 0.11559018391191744,
+          "TIMEOUT": 0.19453684193126317
+        }
+      },
+      "calibrated": {
+        "n": 1167,
+        "log_loss": 0.8508464207451125,
+        "accuracy": 0.6392459297343616,
+        "brier": {
+          "ARM_FIRST": 0.19009510547634806,
+          "STOP_FIRST": 0.11559018391191744,
+          "TIMEOUT": 0.19453684193126317
+        }
+      },
+      "baseline": {
+        "n": 1167,
+        "log_loss": 0.9283556806889047,
+        "accuracy": 0.6083976006855184,
+        "brier": {
+          "ARM_FIRST": 0.1876884415250141,
+          "STOP_FIRST": 0.12238233472736128,
+          "TIMEOUT": 0.2382610361691632
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "LONG_-1_M1.joblib",
+      "sha256": "79504347031a8e0b938c9d9c77271ecfd3ca1caf538bceb46782deaf2eb98c88"
+    },
+    {
+      "direction": "LONG",
+      "regime": -1,
+      "profile": "M2",
+      "train_n": 898,
+      "cal_n": 1163,
+      "eval_n": 1163,
+      "raw": {
+        "n": 1163,
+        "log_loss": 1.0751757026631712,
+        "accuracy": 0.44969905417024936,
+        "brier": {
+          "ARM_FIRST": 0.2797908376157156,
+          "STOP_FIRST": 0.16254471999887177,
+          "TIMEOUT": 0.22329543609531527
+        }
+      },
+      "calibrated": {
+        "n": 1163,
+        "log_loss": 1.0751757026631712,
+        "accuracy": 0.44969905417024936,
+        "brier": {
+          "ARM_FIRST": 0.2797908376157156,
+          "STOP_FIRST": 0.16254471999887177,
+          "TIMEOUT": 0.22329543609531527
+        }
+      },
+      "baseline": {
+        "n": 1163,
+        "log_loss": 1.0504195976363602,
+        "accuracy": 0.4651762682717111,
+        "brier": {
+          "ARM_FIRST": 0.2510513176501896,
+          "STOP_FIRST": 0.16191746633120188,
+          "TIMEOUT": 0.22293061988054758
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "LONG_-1_M2.joblib",
+      "sha256": "5cc097bbd52005ab74ed38d6a3dd6d5ac0ab07b444df4c6a64fba3599aa4063b"
+    },
+    {
+      "direction": "LONG",
+      "regime": -1,
+      "profile": "M3",
+      "train_n": 903,
+      "cal_n": 1166,
+      "eval_n": 1166,
+      "raw": {
+        "n": 1166,
+        "log_loss": 1.0176164104908378,
+        "accuracy": 0.4794168096054888,
+        "brier": {
+          "ARM_FIRST": 0.28354904427958927,
+          "STOP_FIRST": 0.15519729645709887,
+          "TIMEOUT": 0.19886843942377821
+        }
+      },
+      "calibrated": {
+        "n": 1166,
+        "log_loss": 1.0176164104908378,
+        "accuracy": 0.4794168096054888,
+        "brier": {
+          "ARM_FIRST": 0.28354904427958927,
+          "STOP_FIRST": 0.15519729645709887,
+          "TIMEOUT": 0.19886843942377821
+        }
+      },
+      "baseline": {
+        "n": 1166,
+        "log_loss": 0.9856923808946298,
+        "accuracy": 0.5634648370497427,
+        "brier": {
+          "ARM_FIRST": 0.2479157009856929,
+          "STOP_FIRST": 0.14945606215018253,
+          "TIMEOUT": 0.19014982341192035
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "LONG_-1_M3.joblib",
+      "sha256": "a907b76950cd09bd370e6a691fab230c3a2bf0413460d4689e039e12d3468b86"
+    },
+    {
+      "direction": "LONG",
+      "regime": -1,
+      "profile": "M4",
+      "train_n": 895,
+      "cal_n": 1170,
+      "eval_n": 1170,
+      "raw": {
+        "n": 1170,
+        "log_loss": 0.89171383649886,
+        "accuracy": 0.629059829059829,
+        "brier": {
+          "ARM_FIRST": 0.2498468480227363,
+          "STOP_FIRST": 0.11638464724949218,
+          "TIMEOUT": 0.162851667748677
+        }
+      },
+      "calibrated": {
+        "n": 1170,
+        "log_loss": 0.89171383649886,
+        "accuracy": 0.629059829059829,
+        "brier": {
+          "ARM_FIRST": 0.2498468480227363,
+          "STOP_FIRST": 0.11638464724949218,
+          "TIMEOUT": 0.162851667748677
+        }
+      },
+      "baseline": {
+        "n": 1170,
+        "log_loss": 0.8387861445971425,
+        "accuracy": 0.6846153846153846,
+        "brier": {
+          "ARM_FIRST": 0.21674369137619348,
+          "STOP_FIRST": 0.11223149186258953,
+          "TIMEOUT": 0.1521956563665624
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "LONG_-1_M4.joblib",
+      "sha256": "bf396daa56f02efc48e0ed0c529d782a84fac337c1c1fd02803e6d946898b3f7"
+    },
+    {
+      "direction": "LONG",
+      "regime": -1,
+      "profile": "M5",
+      "train_n": 912,
+      "cal_n": 1162,
+      "eval_n": 1162,
+      "raw": {
+        "n": 1162,
+        "log_loss": 0.842207509668041,
+        "accuracy": 0.6824440619621343,
+        "brier": {
+          "ARM_FIRST": 0.22859990738862793,
+          "STOP_FIRST": 0.14190677275856609,
+          "TIMEOUT": 0.10819768416989532
+        }
+      },
+      "calibrated": {
+        "n": 1162,
+        "log_loss": 0.842207509668041,
+        "accuracy": 0.6824440619621343,
+        "brier": {
+          "ARM_FIRST": 0.22859990738862793,
+          "STOP_FIRST": 0.14190677275856609,
+          "TIMEOUT": 0.10819768416989532
+        }
+      },
+      "baseline": {
+        "n": 1162,
+        "log_loss": 0.7868823228443244,
+        "accuracy": 0.7203098106712564,
+        "brier": {
+          "ARM_FIRST": 0.20240097749194907,
+          "STOP_FIRST": 0.1322442934248536,
+          "TIMEOUT": 0.10825697303459982
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "LONG_-1_M5.joblib",
+      "sha256": "76d9672c5629701005d0e623873215b1cec325d3e1c06a8252771ffa8086c6a4"
+    },
+    {
+      "direction": "LONG",
+      "regime": 1,
+      "profile": "M1",
+      "train_n": 982,
+      "cal_n": 1398,
+      "eval_n": 1398,
+      "raw": {
+        "n": 1398,
+        "log_loss": 0.9099591970407909,
+        "accuracy": 0.5994277539341917,
+        "brier": {
+          "ARM_FIRST": 0.20011471662938815,
+          "STOP_FIRST": 0.12983038523508658,
+          "TIMEOUT": 0.20497068700874346
+        }
+      },
+      "calibrated": {
+        "n": 1398,
+        "log_loss": 0.9099591970407909,
+        "accuracy": 0.5994277539341917,
+        "brier": {
+          "ARM_FIRST": 0.20011471662938815,
+          "STOP_FIRST": 0.12983038523508658,
+          "TIMEOUT": 0.20497068700874346
+        }
+      },
+      "baseline": {
+        "n": 1398,
+        "log_loss": 0.9770097642939394,
+        "accuracy": 0.5701001430615165,
+        "brier": {
+          "ARM_FIRST": 0.18873655117986424,
+          "STOP_FIRST": 0.14656056599714945,
+          "TIMEOUT": 0.24609294376445903
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "LONG_1_M1.joblib",
+      "sha256": "6002801b38b51ec893f8ca47eae268e5344a8907048e112a40cb1ea134755cda"
+    },
+    {
+      "direction": "LONG",
+      "regime": 1,
+      "profile": "M2",
+      "train_n": 982,
+      "cal_n": 1404,
+      "eval_n": 1404,
+      "raw": {
+        "n": 1404,
+        "log_loss": 1.0679895190897903,
+        "accuracy": 0.4537037037037037,
+        "brier": {
+          "ARM_FIRST": 0.2776351306925533,
+          "STOP_FIRST": 0.17674150251647247,
+          "TIMEOUT": 0.20291354583279775
+        }
+      },
+      "calibrated": {
+        "n": 1404,
+        "log_loss": 1.0679895190897903,
+        "accuracy": 0.4537037037037037,
+        "brier": {
+          "ARM_FIRST": 0.2776351306925533,
+          "STOP_FIRST": 0.17674150251647247,
+          "TIMEOUT": 0.20291354583279775
+        }
+      },
+      "baseline": {
+        "n": 1404,
+        "log_loss": 1.060685081453459,
+        "accuracy": 0.46438746438746437,
+        "brier": {
+          "ARM_FIRST": 0.24919030417493596,
+          "STOP_FIRST": 0.1772125187180708,
+          "TIMEOUT": 0.2143185026852756
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "LONG_1_M2.joblib",
+      "sha256": "a8df56cbe902355e93f9550c287478d3a1884c2d7789b4c3094dddd774c1d399"
+    },
+    {
+      "direction": "LONG",
+      "regime": 1,
+      "profile": "M3",
+      "train_n": 989,
+      "cal_n": 1406,
+      "eval_n": 1406,
+      "raw": {
+        "n": 1406,
+        "log_loss": 1.0140537198214696,
+        "accuracy": 0.4907539118065434,
+        "brier": {
+          "ARM_FIRST": 0.2833966084368563,
+          "STOP_FIRST": 0.18305620698702693,
+          "TIMEOUT": 0.16685150259758777
+        }
+      },
+      "calibrated": {
+        "n": 1406,
+        "log_loss": 1.0140537198214696,
+        "accuracy": 0.4907539118065434,
+        "brier": {
+          "ARM_FIRST": 0.2833966084368563,
+          "STOP_FIRST": 0.18305620698702693,
+          "TIMEOUT": 0.16685150259758777
+        }
+      },
+      "baseline": {
+        "n": 1406,
+        "log_loss": 1.0007140690004945,
+        "accuracy": 0.5547652916073968,
+        "brier": {
+          "ARM_FIRST": 0.2471398280591299,
+          "STOP_FIRST": 0.17654648995675093,
+          "TIMEOUT": 0.17180766409322193
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "LONG_1_M3.joblib",
+      "sha256": "7820b4f441c973b9c871d5503022e63253d586324699ae8df4c096b81acc46dc"
+    },
+    {
+      "direction": "LONG",
+      "regime": 1,
+      "profile": "M4",
+      "train_n": 989,
+      "cal_n": 1400,
+      "eval_n": 1400,
+      "raw": {
+        "n": 1400,
+        "log_loss": 0.8737424161039088,
+        "accuracy": 0.6414285714285715,
+        "brier": {
+          "ARM_FIRST": 0.24857604505183287,
+          "STOP_FIRST": 0.13340305468304803,
+          "TIMEOUT": 0.14037611667176986
+        }
+      },
+      "calibrated": {
+        "n": 1400,
+        "log_loss": 0.8737424161039088,
+        "accuracy": 0.6414285714285715,
+        "brier": {
+          "ARM_FIRST": 0.24857604505183287,
+          "STOP_FIRST": 0.13340305468304803,
+          "TIMEOUT": 0.14037611667176986
+        }
+      },
+      "baseline": {
+        "n": 1400,
+        "log_loss": 0.8494859523398767,
+        "accuracy": 0.68,
+        "brier": {
+          "ARM_FIRST": 0.21767421413097152,
+          "STOP_FIRST": 0.1276095186587344,
+          "TIMEOUT": 0.1414640417698833
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "LONG_1_M4.joblib",
+      "sha256": "77a4eb9be0ec7d500d38d8e9a4dde3d9a370da42e9c899348355e583db3908f6"
+    },
+    {
+      "direction": "LONG",
+      "regime": 1,
+      "profile": "M5",
+      "train_n": 982,
+      "cal_n": 1393,
+      "eval_n": 1393,
+      "raw": {
+        "n": 1393,
+        "log_loss": 0.8644429732117319,
+        "accuracy": 0.6590093323761665,
+        "brier": {
+          "ARM_FIRST": 0.23925507872078475,
+          "STOP_FIRST": 0.15835632652303855,
+          "TIMEOUT": 0.10272119969435567
+        }
+      },
+      "calibrated": {
+        "n": 1393,
+        "log_loss": 0.8644429732117319,
+        "accuracy": 0.6590093323761665,
+        "brier": {
+          "ARM_FIRST": 0.23925507872078475,
+          "STOP_FIRST": 0.15835632652303855,
+          "TIMEOUT": 0.10272119969435567
+        }
+      },
+      "baseline": {
+        "n": 1393,
+        "log_loss": 0.7952195256399924,
+        "accuracy": 0.7114142139267767,
+        "brier": {
+          "ARM_FIRST": 0.20543859114018787,
+          "STOP_FIRST": 0.1463371945242819,
+          "TIMEOUT": 0.09898770429015805
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "LONG_1_M5.joblib",
+      "sha256": "7445b7e4e22afcb82cd59b9b1238bcaec9ec443dc2460327e9f8110eeea25f24"
+    },
+    {
+      "direction": "SHORT",
+      "regime": -1,
+      "profile": "M1",
+      "train_n": 974,
+      "cal_n": 1274,
+      "eval_n": 1274,
+      "raw": {
+        "n": 1274,
+        "log_loss": 0.9274251009919002,
+        "accuracy": 0.6004709576138147,
+        "brier": {
+          "ARM_FIRST": 0.18213503706835255,
+          "STOP_FIRST": 0.14516589506196537,
+          "TIMEOUT": 0.20718693814692396
+        }
+      },
+      "calibrated": {
+        "n": 1274,
+        "log_loss": 0.9274251009919002,
+        "accuracy": 0.6004709576138147,
+        "brier": {
+          "ARM_FIRST": 0.18213503706835255,
+          "STOP_FIRST": 0.14516589506196537,
+          "TIMEOUT": 0.20718693814692396
+        }
+      },
+      "baseline": {
+        "n": 1274,
+        "log_loss": 0.9750649415480809,
+        "accuracy": 0.5777080062794349,
+        "brier": {
+          "ARM_FIRST": 0.17711792470011894,
+          "STOP_FIRST": 0.15605498124187323,
+          "TIMEOUT": 0.24499497615955257
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "SHORT_-1_M1.joblib",
+      "sha256": "c9f0466eaab460ff083698180cbbf9ec2278055a69ee75cffc42b32a448e124b"
+    },
+    {
+      "direction": "SHORT",
+      "regime": -1,
+      "profile": "M2",
+      "train_n": 961,
+      "cal_n": 1279,
+      "eval_n": 1279,
+      "raw": {
+        "n": 1279,
+        "log_loss": 1.103154602217725,
+        "accuracy": 0.436278342455043,
+        "brier": {
+          "ARM_FIRST": 0.2770694780887598,
+          "STOP_FIRST": 0.18677130738800407,
+          "TIMEOUT": 0.20813569797891637
+        }
+      },
+      "calibrated": {
+        "n": 1279,
+        "log_loss": 1.103154602217725,
+        "accuracy": 0.436278342455043,
+        "brier": {
+          "ARM_FIRST": 0.2770694780887598,
+          "STOP_FIRST": 0.18677130738800407,
+          "TIMEOUT": 0.20813569797891637
+        }
+      },
+      "baseline": {
+        "n": 1279,
+        "log_loss": 1.0737587707680583,
+        "accuracy": 0.45269741985926504,
+        "brier": {
+          "ARM_FIRST": 0.25047407055452764,
+          "STOP_FIRST": 0.18567762009928546,
+          "TIMEOUT": 0.21388950925780864
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "SHORT_-1_M2.joblib",
+      "sha256": "31b48ee21056b90495b514f019780bf87769312089049dc4d2f8f79200cf28dc"
+    },
+    {
+      "direction": "SHORT",
+      "regime": -1,
+      "profile": "M3",
+      "train_n": 954,
+      "cal_n": 1276,
+      "eval_n": 1276,
+      "raw": {
+        "n": 1276,
+        "log_loss": 1.031373314744161,
+        "accuracy": 0.45454545454545453,
+        "brier": {
+          "ARM_FIRST": 0.2819770052928881,
+          "STOP_FIRST": 0.187240024226179,
+          "TIMEOUT": 0.17087495724607982
+        }
+      },
+      "calibrated": {
+        "n": 1276,
+        "log_loss": 1.031373314744161,
+        "accuracy": 0.45454545454545453,
+        "brier": {
+          "ARM_FIRST": 0.2819770052928881,
+          "STOP_FIRST": 0.187240024226179,
+          "TIMEOUT": 0.17087495724607982
+        }
+      },
+      "baseline": {
+        "n": 1276,
+        "log_loss": 1.022811521051306,
+        "accuracy": 0.5360501567398119,
+        "brier": {
+          "ARM_FIRST": 0.2508656445888168,
+          "STOP_FIRST": 0.18796175432582224,
+          "TIMEOUT": 0.17280213796440377
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "SHORT_-1_M3.joblib",
+      "sha256": "446dd39d3b3f30eaede4f431d6d2b8641c576952864e3c3d6536b7c60daf1ebf"
+    },
+    {
+      "direction": "SHORT",
+      "regime": -1,
+      "profile": "M4",
+      "train_n": 964,
+      "cal_n": 1272,
+      "eval_n": 1272,
+      "raw": {
+        "n": 1272,
+        "log_loss": 0.9060195546133447,
+        "accuracy": 0.6147798742138365,
+        "brier": {
+          "ARM_FIRST": 0.2431671630332633,
+          "STOP_FIRST": 0.1571604241861536,
+          "TIMEOUT": 0.13341109192218154
+        }
+      },
+      "calibrated": {
+        "n": 1272,
+        "log_loss": 0.9060195546133447,
+        "accuracy": 0.6147798742138365,
+        "brier": {
+          "ARM_FIRST": 0.2431671630332633,
+          "STOP_FIRST": 0.1571604241861536,
+          "TIMEOUT": 0.13341109192218154
+        }
+      },
+      "baseline": {
+        "n": 1272,
+        "log_loss": 0.8949891066000267,
+        "accuracy": 0.6595911949685535,
+        "brier": {
+          "ARM_FIRST": 0.227204303380694,
+          "STOP_FIRST": 0.15733083779440962,
+          "TIMEOUT": 0.13139747824524825
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "SHORT_-1_M4.joblib",
+      "sha256": "14a633bedd2b825d38622683ebf2ed11c1e4fc021789b3ba4f4274364dce8b37"
+    },
+    {
+      "direction": "SHORT",
+      "regime": -1,
+      "profile": "M5",
+      "train_n": 956,
+      "cal_n": 1271,
+      "eval_n": 1271,
+      "raw": {
+        "n": 1271,
+        "log_loss": 0.8242164212872566,
+        "accuracy": 0.6624704956726987,
+        "brier": {
+          "ARM_FIRST": 0.22846340331811135,
+          "STOP_FIRST": 0.1772652263801456,
+          "TIMEOUT": 0.08442065963102509
+        }
+      },
+      "calibrated": {
+        "n": 1271,
+        "log_loss": 0.8242164212872566,
+        "accuracy": 0.6624704956726987,
+        "brier": {
+          "ARM_FIRST": 0.22846340331811135,
+          "STOP_FIRST": 0.1772652263801456,
+          "TIMEOUT": 0.08442065963102509
+        }
+      },
+      "baseline": {
+        "n": 1271,
+        "log_loss": 0.8207242530704699,
+        "accuracy": 0.6900078678206137,
+        "brier": {
+          "ARM_FIRST": 0.21492473046884572,
+          "STOP_FIRST": 0.17339105506440006,
+          "TIMEOUT": 0.08387931940713977
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "SHORT_-1_M5.joblib",
+      "sha256": "be02d03398f78975b2299d6646c01eb4b72c9d3e7f7cb556d9b7d6ffa695cfd4"
+    },
+    {
+      "direction": "SHORT",
+      "regime": 1,
+      "profile": "M1",
+      "train_n": 838,
+      "cal_n": 1087,
+      "eval_n": 1087,
+      "raw": {
+        "n": 1087,
+        "log_loss": 0.8969036858935897,
+        "accuracy": 0.6163753449862005,
+        "brier": {
+          "ARM_FIRST": 0.18685607306075336,
+          "STOP_FIRST": 0.13164262663566798,
+          "TIMEOUT": 0.19733125086607975
+        }
+      },
+      "calibrated": {
+        "n": 1087,
+        "log_loss": 0.8969036858935897,
+        "accuracy": 0.6163753449862005,
+        "brier": {
+          "ARM_FIRST": 0.18685607306075336,
+          "STOP_FIRST": 0.13164262663566798,
+          "TIMEOUT": 0.19733125086607975
+        }
+      },
+      "baseline": {
+        "n": 1087,
+        "log_loss": 0.9482031943094325,
+        "accuracy": 0.6016559337626495,
+        "brier": {
+          "ARM_FIRST": 0.17656924478143027,
+          "STOP_FIRST": 0.14229484875890594,
+          "TIMEOUT": 0.23978627625305268
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "SHORT_1_M1.joblib",
+      "sha256": "5b588c90f58cd7707545fd34f5016446539606c53b724c4c2a4cb06a43faa4bc"
+    },
+    {
+      "direction": "SHORT",
+      "regime": 1,
+      "profile": "M2",
+      "train_n": 841,
+      "cal_n": 1096,
+      "eval_n": 1096,
+      "raw": {
+        "n": 1096,
+        "log_loss": 1.0434290808131947,
+        "accuracy": 0.458029197080292,
+        "brier": {
+          "ARM_FIRST": 0.2672479651306953,
+          "STOP_FIRST": 0.16921782427327778,
+          "TIMEOUT": 0.20983848442718958
+        }
+      },
+      "calibrated": {
+        "n": 1096,
+        "log_loss": 1.0434290808131947,
+        "accuracy": 0.458029197080292,
+        "brier": {
+          "ARM_FIRST": 0.2672479651306953,
+          "STOP_FIRST": 0.16921782427327778,
+          "TIMEOUT": 0.20983848442718958
+        }
+      },
+      "baseline": {
+        "n": 1096,
+        "log_loss": 1.0681775894663668,
+        "accuracy": 0.4142335766423358,
+        "brier": {
+          "ARM_FIRST": 0.24264677600495707,
+          "STOP_FIRST": 0.17068144572403146,
+          "TIMEOUT": 0.23406682914626786
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "SHORT_1_M2.joblib",
+      "sha256": "9f2558efb6943885b33963c10013a5720494dd236a904276f34f23af9d7fb1ef"
+    },
+    {
+      "direction": "SHORT",
+      "regime": 1,
+      "profile": "M3",
+      "train_n": 840,
+      "cal_n": 1092,
+      "eval_n": 1092,
+      "raw": {
+        "n": 1092,
+        "log_loss": 1.0598783520915545,
+        "accuracy": 0.4652014652014652,
+        "brier": {
+          "ARM_FIRST": 0.27516476172031074,
+          "STOP_FIRST": 0.17811149039495613,
+          "TIMEOUT": 0.19253544665224123
+        }
+      },
+      "calibrated": {
+        "n": 1092,
+        "log_loss": 1.0598783520915545,
+        "accuracy": 0.4652014652014652,
+        "brier": {
+          "ARM_FIRST": 0.27516476172031074,
+          "STOP_FIRST": 0.17811149039495613,
+          "TIMEOUT": 0.19253544665224123
+        }
+      },
+      "baseline": {
+        "n": 1092,
+        "log_loss": 1.0359449152818816,
+        "accuracy": 0.5036630036630036,
+        "brier": {
+          "ARM_FIRST": 0.250010138670853,
+          "STOP_FIRST": 0.17025859061573348,
+          "TIMEOUT": 0.20228556166056166
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "SHORT_1_M3.joblib",
+      "sha256": "6338c4ee4e4d69f1e50a9d3225b2970621cc6efd9014443ae5b8f05cf345d77b"
+    },
+    {
+      "direction": "SHORT",
+      "regime": 1,
+      "profile": "M4",
+      "train_n": 834,
+      "cal_n": 1071,
+      "eval_n": 1071,
+      "raw": {
+        "n": 1071,
+        "log_loss": 0.9500057340476489,
+        "accuracy": 0.5854341736694678,
+        "brier": {
+          "ARM_FIRST": 0.2568713022714547,
+          "STOP_FIRST": 0.1503504519865246,
+          "TIMEOUT": 0.15617296051253218
+        }
+      },
+      "calibrated": {
+        "n": 1071,
+        "log_loss": 0.9500057340476489,
+        "accuracy": 0.5854341736694678,
+        "brier": {
+          "ARM_FIRST": 0.2568713022714547,
+          "STOP_FIRST": 0.1503504519865246,
+          "TIMEOUT": 0.15617296051253218
+        }
+      },
+      "baseline": {
+        "n": 1071,
+        "log_loss": 0.9134302363654345,
+        "accuracy": 0.6321195144724556,
+        "brier": {
+          "ARM_FIRST": 0.23255131461000114,
+          "STOP_FIRST": 0.14317743153481163,
+          "TIMEOUT": 0.15726177697988317
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "SHORT_1_M4.joblib",
+      "sha256": "dacee77fcbc085b0b270823d595690ba767bd409dbf772dde94bf1b5128aafbe"
+    },
+    {
+      "direction": "SHORT",
+      "regime": 1,
+      "profile": "M5",
+      "train_n": 838,
+      "cal_n": 1088,
+      "eval_n": 1088,
+      "raw": {
+        "n": 1088,
+        "log_loss": 0.9203807317948227,
+        "accuracy": 0.6148897058823529,
+        "brier": {
+          "ARM_FIRST": 0.24559801718911586,
+          "STOP_FIRST": 0.1711989917276769,
+          "TIMEOUT": 0.12118326786852934
+        }
+      },
+      "calibrated": {
+        "n": 1088,
+        "log_loss": 0.9203807317948227,
+        "accuracy": 0.6148897058823529,
+        "brier": {
+          "ARM_FIRST": 0.24559801718911586,
+          "STOP_FIRST": 0.1711989917276769,
+          "TIMEOUT": 0.12118326786852934
+        }
+      },
+      "baseline": {
+        "n": 1088,
+        "log_loss": 0.8654041909165523,
+        "accuracy": 0.6636029411764706,
+        "brier": {
+          "ARM_FIRST": 0.22330584693706257,
+          "STOP_FIRST": 0.1607861150238714,
+          "TIMEOUT": 0.1168758232013877
+        }
+      },
+      "calibrator_fitted": false,
+      "file": "SHORT_1_M5.joblib",
+      "sha256": "3fc89006bdf0e5e58ec5c25609bfc252c7733bd8103e0d2737619f77071d8a39"
+    }
+  ]
+}

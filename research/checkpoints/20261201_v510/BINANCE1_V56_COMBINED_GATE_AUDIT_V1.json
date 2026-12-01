@@ -1,0 +1,67 @@
+{
+  "scope": "late calibration admission audit; V1 candidate reference; not full V2 replay",
+  "model_manifest_sha256": "c7707d80ad22965e6dacee23993ee297942bc2bbdb545a616ac14e461b536cbc",
+  "counts": {
+    "candidates": 14834,
+    "profile_evaluations": 74170,
+    "EV_REJECT": 14834,
+    "LERG_BOOK_UNVERIFIED": 14834,
+    "downstream_not_reached": 14834,
+    "diagnostic_edge_above_floor": 1
+  },
+  "profile_rejection_reasons": {
+    "UNVALIDATED": 74170,
+    "INSUFFICIENT_CALIBRATION": 74170,
+    "NO_BASELINE_ADVANTAGE": 74170,
+    "TAIL_UNKNOWN": 33488,
+    "EDGE_TOO_LOW": 74169,
+    "TAIL_HIGH": 25899
+  },
+  "by_symbol": {
+    "PIEVERSEUSDT": {
+      "candidates": 2072,
+      "EV_REJECT": 2072
+    },
+    "ARIAUSDT": {
+      "candidates": 2367,
+      "EV_REJECT": 2367
+    },
+    "ELSAUSDT": {
+      "candidates": 876,
+      "EV_REJECT": 876
+    },
+    "PROMUSDT": {
+      "candidates": 936,
+      "EV_REJECT": 936
+    },
+    "VVVUSDT": {
+      "candidates": 1691,
+      "EV_REJECT": 1691
+    },
+    "INJUSDT": {
+      "candidates": 1806,
+      "EV_REJECT": 1806
+    },
+    "PHAROSUSDT": {
+      "candidates": 487,
+      "EV_REJECT": 487
+    },
+    "AKEUSDT": {
+      "candidates": 2159,
+      "EV_REJECT": 2159
+    },
+    "QNTUSDT": {
+      "candidates": 1306,
+      "EV_REJECT": 1306
+    },
+    "CAPUSDT": {
+      "candidates": 1134,
+      "EV_REJECT": 1134
+    }
+  },
+  "amgg_evaluated": false,
+  "portfolio_evaluated": false,
+  "exit_evaluated": false,
+  "order_authorized": false,
+  "test_used": false
+}

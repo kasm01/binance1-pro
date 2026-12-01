@@ -1,0 +1,341 @@
+{
+  "complete": true,
+  "source_summary_sha256": "ccd800bb410db486905a663244112eebc6467a58cb7d8980ac1a1a9ab8dd01cb",
+  "day": "2026-11-15",
+  "aggregate": {
+    "True": {
+      "n": 4070,
+      "measured": 3970,
+      "mean": -0.27401954058308,
+      "wins": 1937
+    },
+    "False": {
+      "n": 5464,
+      "measured": 4483,
+      "mean": -0.26331873317027754,
+      "wins": 2173
+    }
+  },
+  "by_cut": {
+    "1": {
+      "True": {
+        "n": 1437,
+        "measured": 1425,
+        "mean": -0.25874206625377094,
+        "wins": 725
+      },
+      "False": {
+        "n": 973,
+        "measured": 907,
+        "mean": -0.23917392020358397,
+        "wins": 462
+      }
+    },
+    "2": {
+      "True": {
+        "n": 752,
+        "measured": 744,
+        "mean": -0.2895664781570738,
+        "wins": 357
+      },
+      "False": {
+        "n": 743,
+        "measured": 688,
+        "mean": -0.24435465498198564,
+        "wins": 348
+      }
+    },
+    "3": {
+      "True": {
+        "n": 482,
+        "measured": 474,
+        "mean": -0.21719241241463444,
+        "wins": 252
+      },
+      "False": {
+        "n": 480,
+        "measured": 420,
+        "mean": -0.30717804040238744,
+        "wins": 201
+      }
+    },
+    "5": {
+      "True": {
+        "n": 408,
+        "measured": 396,
+        "mean": -0.29070190739230545,
+        "wins": 185
+      },
+      "False": {
+        "n": 713,
+        "measured": 607,
+        "mean": -0.2531402464688148,
+        "wins": 298
+      }
+    },
+    "10": {
+      "True": {
+        "n": 364,
+        "measured": 350,
+        "mean": -0.2716613696654712,
+        "wins": 164
+      },
+      "False": {
+        "n": 832,
+        "measured": 678,
+        "mean": -0.2675838731615341,
+        "wins": 330
+      }
+    },
+    "15": {
+      "True": {
+        "n": 228,
+        "measured": 218,
+        "mean": -0.3130808264539291,
+        "wins": 96
+      },
+      "False": {
+        "n": 594,
+        "measured": 436,
+        "mean": -0.2842322455267877,
+        "wins": 196
+      }
+    },
+    "20": {
+      "True": {
+        "n": 164,
+        "measured": 151,
+        "mean": -0.3372648379838878,
+        "wins": 67
+      },
+      "False": {
+        "n": 436,
+        "measured": 292,
+        "mean": -0.2879792146563617,
+        "wins": 130
+      }
+    },
+    "30": {
+      "True": {
+        "n": 141,
+        "measured": 130,
+        "mean": -0.3297571161473492,
+        "wins": 56
+      },
+      "False": {
+        "n": 407,
+        "measured": 284,
+        "mean": -0.24995696663274314,
+        "wins": 138
+      }
+    },
+    "36": {
+      "True": {
+        "n": 94,
+        "measured": 82,
+        "mean": -0.3477682677787562,
+        "wins": 35
+      },
+      "False": {
+        "n": 286,
+        "measured": 171,
+        "mean": -0.3059379632629703,
+        "wins": 70
+      }
+    }
+  },
+  "coins": [
+    {
+      "symbol": "PIEVERSEUSDT",
+      "rc": 0,
+      "sha256": "ec51c37b2021f0b0286265e17900ac3c643c1d347aea79c4790fa859bd1ad06c",
+      "coverage": {
+        "True": {
+          "n": 642,
+          "measured": 640,
+          "mean": -0.3179903571071681,
+          "wins": 296
+        },
+        "False": {
+          "n": 604,
+          "measured": 587,
+          "mean": -0.29194187712286523,
+          "wins": 289
+        }
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "rc": 0,
+      "sha256": "dd63b40cdc662d12ea5de3be8165a26f964f972fd2c4aca1256d44f99a830aae",
+      "coverage": {
+        "True": {
+          "n": 703,
+          "measured": 702,
+          "mean": -0.2676051873735562,
+          "wins": 338
+        },
+        "False": {
+          "n": 364,
+          "measured": 360,
+          "mean": -0.2564851930441839,
+          "wins": 174
+        }
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "rc": 0,
+      "sha256": "a7f7e70264be4db60ff1b7d916230ab706fe0fb686febc10d8eb51339f466000",
+      "coverage": {
+        "True": {
+          "n": 38,
+          "measured": 15,
+          "mean": -0.22901308910281248,
+          "wins": 7
+        },
+        "False": {
+          "n": 700,
+          "measured": 257,
+          "mean": -0.28891399518871613,
+          "wins": 121
+        }
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "rc": 0,
+      "sha256": "984067908d76f13d2b113f94be812caa49b055081e7185bcf07f38830f46c2e2",
+      "coverage": {
+        "True": {
+          "n": 113,
+          "measured": 80,
+          "mean": -0.4497409129727403,
+          "wins": 28
+        },
+        "False": {
+          "n": 697,
+          "measured": 441,
+          "mean": -0.29322822962496575,
+          "wins": 172
+        }
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "rc": 0,
+      "sha256": "277277885a082e025532eb33bcd008d792799040122efc58603683ce3a059afa",
+      "coverage": {
+        "True": {
+          "n": 599,
+          "measured": 596,
+          "mean": -0.2321196046806898,
+          "wins": 313
+        },
+        "False": {
+          "n": 576,
+          "measured": 568,
+          "mean": -0.2556690903554108,
+          "wins": 285
+        }
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "rc": 0,
+      "sha256": "2415bb7e1f54a98502c6c6aedbd85eda7ae7c2d46c258244b542326f1d6534d4",
+      "coverage": {
+        "True": {
+          "n": 480,
+          "measured": 478,
+          "mean": -0.26157453532910724,
+          "wins": 245
+        },
+        "False": {
+          "n": 775,
+          "measured": 766,
+          "mean": -0.2377700165878795,
+          "wins": 404
+        }
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "rc": 0,
+      "sha256": "211f5e652ac49580445fa3836b13286e6bac443f77a36730491abe67c81e7873",
+      "coverage": {
+        "True": {
+          "n": 2,
+          "measured": 0,
+          "mean": null,
+          "wins": 0
+        },
+        "False": {
+          "n": 106,
+          "measured": 13,
+          "mean": -0.3805786396163685,
+          "wins": 6
+        }
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "rc": 0,
+      "sha256": "80d79ea062d91dc92795c1d28238b68caa68b4d3dd622970d88c650c91f77a3e",
+      "coverage": {
+        "True": {
+          "n": 818,
+          "measured": 818,
+          "mean": -0.2831734619635998,
+          "wins": 390
+        },
+        "False": {
+          "n": 145,
+          "measured": 145,
+          "mean": -0.18235978705282144,
+          "wins": 78
+        }
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "rc": 0,
+      "sha256": "04e99dde3aacc7c1cda6b3c6e5873b0a67f127503eff9ad7be3c7852c766687d",
+      "coverage": {
+        "True": {
+          "n": 434,
+          "measured": 424,
+          "mean": -0.254754497332275,
+          "wins": 213
+        },
+        "False": {
+          "n": 716,
+          "measured": 688,
+          "mean": -0.2636435123300222,
+          "wins": 346
+        }
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "rc": 0,
+      "sha256": "bd45215b01bd34f989f9fe4a2fabb905c474ef97d8c18954a54a43d898b5fd80",
+      "coverage": {
+        "True": {
+          "n": 241,
+          "measured": 217,
+          "mean": -0.2490448185416107,
+          "wins": 107
+        },
+        "False": {
+          "n": 781,
+          "measured": 658,
+          "mean": -0.26300984720106296,
+          "wins": 298
+        }
+      }
+    }
+  ],
+  "order_authorized": false,
+  "test_used": false
+}

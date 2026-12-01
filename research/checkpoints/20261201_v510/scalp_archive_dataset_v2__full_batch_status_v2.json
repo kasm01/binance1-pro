@@ -1,0 +1,2807 @@
+{
+  "expected": 310,
+  "start": 1792870800000,
+  "end": 1795462800000,
+  "code_hashes": {
+    "research/build_scalp_archive_dataset_v2.py": "4607753e717eeca1efbf29905e5429e9f5db98f7a2155322f7c97ee21a247a53",
+    "scanner/movement_lifecycle_shadow_v2.py": "04c8c2f96c8f936a67e0c76e153d888dff799c8171182a3a9f044496dfff3993",
+    "scanner/scalp_barrier_label_v1.py": "9bcc8730402dabeb9bebda10efbde58ca751fa2c188afb64cceb934d1f1f1a39",
+    "scanner/pilot_runtime_features_v1.py": "7669fce690aa60c4bcab5c4cdcb807997f7e68e3eae8522346c3a5c52d0ef1df",
+    "scanner/micro_sniper_signal_shadow_v1.py": "0c39c9cee6b6ba174b163f6ef7476d4364caf96718216eec8042262a0a17f9d1",
+    "scanner/pilot_tick_profit_shadow_v2.py": "6c3172e447364c7be873327e34faac1a3b73b09fda591481feaa817ec393529d"
+  },
+  "completed": 310,
+  "results": [
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "reused": false,
+      "rows": 8,
+      "archive_sha256": "1421a11572a834a94e115b496eb7352fe54e1efb1b204f9ef574e0014efdec57",
+      "dataset_sha256": "2716c286e1fb3844b0329852baae6f5bc5062666f30874cba5a9a5db07f04ad0"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "reused": false,
+      "rows": 113,
+      "archive_sha256": "2e1f0aa2554df198d95a7f3f0a051a8dbab23c1b2b0d1ca428152fe7672eb133",
+      "dataset_sha256": "20024fe4d0746527bcbe2ec06e891168e2b83110dbd33f38f93ca11f26887ef9"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "reused": false,
+      "rows": 34,
+      "archive_sha256": "abbb4b499c842661ca7fb45399ce6dee082c32608a72eb28dc9f9138bdf487f2",
+      "dataset_sha256": "e97830dff38f2f6989a5da424fc23dc94d4dc60f7fddc5af209fb5a71cd52fb2"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "reused": false,
+      "rows": 6,
+      "archive_sha256": "41f7e17d512e7c9cce4ded53917dbb61ad58e8863a63ec407f0f7a65a56fd361",
+      "dataset_sha256": "8338132f6786d9967f609bdf747846cf1e611eeb9f10d6793d1386c92666d7cf"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "reused": false,
+      "rows": 9,
+      "archive_sha256": "d478c599a000d73221f2acc105d4dc89d1ac80db07064e633b7ce87d5a17f932",
+      "dataset_sha256": "e47b6421510a6c5664a5b18f70f560b49cbbf13366197db5d388fa74ec9bf16d"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "reused": false,
+      "rows": 18,
+      "archive_sha256": "93a9699b00e93b0d0ab51e7e78af5c048601f1736acae5fd86aa881697480838",
+      "dataset_sha256": "601cb42251d7e92502281380130a732327cea51b471f36bdae0d9f9beece636a"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "reused": false,
+      "rows": 20,
+      "archive_sha256": "5aefbfbb1fb741676e7e0752ce76aef087bb41a7f799095bae4ea9456d71644a",
+      "dataset_sha256": "2d76ff87777a4ec2f45ad441bc1cfe90b01af92d66470d4ddd23b422670ff8e3"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "reused": false,
+      "rows": 73,
+      "archive_sha256": "948204e8775ba61c6f51102426b712166d2a0699902e4de778cd156be9010d94",
+      "dataset_sha256": "76929dcf263f3dbcccc7ad03f560698432baff4ed86ef6a1fb1ea13886a03445"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "reused": false,
+      "rows": 30,
+      "archive_sha256": "2fa5a66689104b549070f42238f6fa879037b5f2a83707df407ba4d62335aca3",
+      "dataset_sha256": "573118d30cd2300ec5722e70aa5e03c2a9cd0243f6202e0e72d7bea1ae15dbee"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "reused": false,
+      "rows": 95,
+      "archive_sha256": "f0a0f474d0fb36629a196c5ce1aadb7ae50038a83813271ad31f036b3d903728",
+      "dataset_sha256": "d843651241117358ff40de47adb8fbb7498d5d5c2ef25918161da5dadbaf0472"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "reused": false,
+      "rows": 82,
+      "archive_sha256": "9f479432ba46f0013841af090e4f2a384b4f892da3aeefdc9386c8b431e7fef0",
+      "dataset_sha256": "3d9be5617ed1d5f4b2e0c39ce884dccf76d52e2e2e0b88a816c85dd7e16d2227"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "reused": false,
+      "rows": 922,
+      "archive_sha256": "6c1ead4e6a5dca5ea6ecfc82d5e053ed9af9f9973a5f46e61b257ff1c3d6aae6",
+      "dataset_sha256": "c1986bbcf39b2ff082c1bb4069a44ebf7504ade5a7daba736d2879ae4245a91a"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "reused": false,
+      "rows": 612,
+      "archive_sha256": "ae217a8024649d08ecaf88fe210be690a184a7a277d7d0c9e99a18f5848d050a",
+      "dataset_sha256": "5554ffaef75604e1aafd7ecda0347f78ebe5a1eb38fa3c58ae08fdd31ee35aa8"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "reused": false,
+      "rows": 195,
+      "archive_sha256": "1c7bc3d179a34dc5020486b7a5e2753507c94fcda0f189e899197d8d5e4f7943",
+      "dataset_sha256": "48103689ff2eb8c5ffe4ae1bdcae342a0a0d79e0232cd953be7d39a445e15090"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "reused": false,
+      "rows": 308,
+      "archive_sha256": "cebf7aa10420b262e7ec0965fc864b88745458084da83f86f2e664b6e2e5e158",
+      "dataset_sha256": "052455d32ac11a6fdd57522d03dc9fc526bc81465aed9054fdae117e32db730f"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "reused": false,
+      "rows": 377,
+      "archive_sha256": "8c689cfb32fd468d260c5b75e986062707943a97b1894de8b070d44c582e211a",
+      "dataset_sha256": "f6a9facfd64ade2517a622cd29f0d06699b9254168116cff8a89ae0c53165635"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "reused": false,
+      "rows": 135,
+      "archive_sha256": "cc29882b7cf71d4c645ed0e3b22c2eaf143a43741237be6bda49bf2fa896dd09",
+      "dataset_sha256": "e9f73ec5bbfa4c344df1ce2de5d0df505c6efe6ab6be3122f33371788fcedde0"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "reused": false,
+      "rows": 626,
+      "archive_sha256": "06594705aa29d84edf8129e5c3009d27c50c5fac389474002f2bbcaf29ddfafa",
+      "dataset_sha256": "b1ae07ec948491d1ada82559cddf832e1bd68a0a150f1b233c8c8ae76b9b324c"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "reused": false,
+      "rows": 441,
+      "archive_sha256": "1527a47bda236a88a5751d8c5c1a35bcf05993d4bbeeeaba3d4ab0986e9f3016",
+      "dataset_sha256": "9a51e02549a57a5f496307cfe85208342701b19aace9cf9dd3aab9888e350a26"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "reused": false,
+      "rows": 773,
+      "archive_sha256": "8a6efa80c75e3aa6f78aca2e3d8d72b52ce84baaece3e5c86bdbbb0407544ef3",
+      "dataset_sha256": "42690f417cc56b9ddab2a9f3024a41b6e9098b8ae06315f429e0bfbc67c4b3e5"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "reused": false,
+      "rows": 142,
+      "archive_sha256": "b0ddb9d9f095e7c61164b977dc205d699a49d8d35a21a256063c859f622580a9",
+      "dataset_sha256": "d1770dfd4f94ff1168522450f631473d24df3fd6cda05d8fa18cd825ec35e33d"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "reused": false,
+      "rows": 915,
+      "archive_sha256": "61746724a4068ef1cecddeaa42c5db77dcd59b205d4539d63381a8962649cb90",
+      "dataset_sha256": "c570603c880a03bada91afa78e6bf38e006a8706e2c1a68a8a4666a1668c9d3b"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "reused": false,
+      "rows": 585,
+      "archive_sha256": "b1f2034d9576b5e7c1131c8390ac58844a6a8879b120844677dcb26a43a265bb",
+      "dataset_sha256": "3f56f71aea329f1f7ebedad9ae0fbd3fa8d61fa5d75aa0ba00552fcbbe082562"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "reused": false,
+      "rows": 217,
+      "archive_sha256": "754d70c8844f67d6999e88ba106113daf547ba55dc8afbe6ee2f0f2b8abde27c",
+      "dataset_sha256": "21ceb2a764743bf85439cc7d90cec1e686320c73fa77d742d6eeea21a733b90e"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "reused": false,
+      "rows": 460,
+      "archive_sha256": "b51a08af997741be7d8b7cd2614705d0721d948c7e9db70e5e55585f3c6da296",
+      "dataset_sha256": "52e95f9247e007d74540e7279d492dc6692992042131b5b34e6e6fa0cef83b8a"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "reused": false,
+      "rows": 456,
+      "archive_sha256": "9bf3e616cc1018a0a6ec3d7c88bb3c708312a594ef134713d32fd24b2fe83c21",
+      "dataset_sha256": "0076fae029c004fa881abe9bc50d63ca7bd9b51c18bc348f94a92f58a9d5ec58"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "reused": false,
+      "rows": 154,
+      "archive_sha256": "a06943f3cc739ffbc1aec45d214096a35225bdc593e86a03b186d6dc2a538caf",
+      "dataset_sha256": "63e9aac25ff72cd33058c84019fe4d01fcc6a5f78085e18fde55ff88c233b7cd"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "reused": false,
+      "rows": 549,
+      "archive_sha256": "1b536724554ef011f82789e7427037d5e7bbfc3e06591b9fa63c75b7c00371b4",
+      "dataset_sha256": "2914636e279e9b24f5931344a8be09a26d3fb8b3a7fdc4f055aa2103f0bec900"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "reused": false,
+      "rows": 641,
+      "archive_sha256": "d4feb468c25c8b60fbdec381d297786724879bb1e2717c43dafb36aa11a5e393",
+      "dataset_sha256": "4c3d6b9f0c8a520f8e58b902310508102ba2582db2f2f5924f6506ab836530a0"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "reused": false,
+      "rows": 666,
+      "archive_sha256": "e154e5788f86b913cf1c4f327a5480a4f159b9c1dedb50f2e12e83a8de658139",
+      "dataset_sha256": "88936c27c52f59e815c49c01cfeeaa60ee284732044ff6c7f6811047f674c829"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "reused": false,
+      "rows": 109,
+      "archive_sha256": "8d8c186ab4fb6db186d32e330e7bbc305b5d14a20f0bc41f4248ec00ce402650",
+      "dataset_sha256": "5633ab840c5e081487639b49043ff7b0771310d23f8fa26a162535ddc6340e5b"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "reused": false,
+      "rows": 842,
+      "archive_sha256": "de4ee4144d1b6d1ac6c1f624bcfce22e8468f007dc5fee001f75b712e77f5ad2",
+      "dataset_sha256": "da7de4b8bfd51d3138bc69b311e535027cafbb046fca42f31c0a2313d63c8a2c"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "reused": false,
+      "rows": 415,
+      "archive_sha256": "3d6a41212bcceb65a7aefe6e72c022751916f81a6f5eb99ef21d609cf4ec4a02",
+      "dataset_sha256": "e61c343aa96deac207c4e3c6db3f70d91d411d6f02701232531e27460b967fad"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "reused": false,
+      "rows": 344,
+      "archive_sha256": "f1eb9ec9bd2dcc2ca8e02a3522c09bb647f6a7f5ecb535778bd9a83bd87344a8",
+      "dataset_sha256": "363e28ad2c036ef46f14390507d4bc1ed9b6461b57fdc508b8b176b7d6b6a0f2"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "reused": false,
+      "rows": 350,
+      "archive_sha256": "c6b2bf8eec0b3bb9882f3006664abccf0413108bbcc86d44b1f64badb85088f2",
+      "dataset_sha256": "77b570f0084c8e25e1ada769cf87e66efe4587740b70e54f802d7ba71507b80a"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "reused": false,
+      "rows": 398,
+      "archive_sha256": "9c11ad7f54a100f54ed10b126b85b1cd645dae6307e8791de7d6ea2a50a47d90",
+      "dataset_sha256": "e2a5399fdbc2736ee177394b6e5cd87620a9a9f344c5de9b62709a6a4df731fd"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "reused": false,
+      "rows": 127,
+      "archive_sha256": "df4af41050e7ad7ee04898641c7477ecfed2f7e2fb6239040506767fada9ade3",
+      "dataset_sha256": "ac26fbd0282f4b5223e3cae1c85a43d91abc6917877aa81bfe04f66cddc0ae0b"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "reused": false,
+      "rows": 561,
+      "archive_sha256": "5907ad95dbfc6cec80f706d1aa17c57387f4705fe1c57509f69ab3820926b1de",
+      "dataset_sha256": "6409dbaceb0bb889d2a05d3e67dfcae793f2f3c526976876f845095d6be85bc8"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "reused": false,
+      "rows": 510,
+      "archive_sha256": "78d6dfd04853b111d30d351778f199c8a9b9126e320ccb813f224e6ee387be06",
+      "dataset_sha256": "762c3fdf928aec1122a3ebf4c91734c8be5e07bde8d31435d7d1ec001195cfb3"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "reused": false,
+      "rows": 685,
+      "archive_sha256": "1cba95f2554d217ff60f8a2f71f8c45c40985f90886855cf05dc31d20cdc030d",
+      "dataset_sha256": "72742a2f0d0c91847e2aa6a7af2ee8ddcf3ee57e2989cccf54cf7a3f65ae6f8b"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "reused": false,
+      "rows": 136,
+      "archive_sha256": "1269fa5cd93ea55b9a630c9d18642e71a3216cfbd318ed44bb8fb6d76d56857b",
+      "dataset_sha256": "568b599999e10324c0bcd9a2efba344844b60a331669591a16833bfd93a4434e"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "reused": false,
+      "rows": 862,
+      "archive_sha256": "81f955418d74553aef785bf56900d8b98d005e4fdd228066ae79a30fcd6551c3",
+      "dataset_sha256": "5c1c32386c687d4c7c08f3786efea8eebf7bf698ae441dd5077cfb65c7728308"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "reused": false,
+      "rows": 296,
+      "archive_sha256": "1da0a0dd536201d4674373fe05895608c0c5e7fa1b572bdc14443dbe91090f0e",
+      "dataset_sha256": "a5ae125e07009eb14cf343dcf0733a35619faf30bf6d770fcfb2e78fdc5356ba"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "reused": false,
+      "rows": 179,
+      "archive_sha256": "0cf93be2e61e6a979f1c8b7208084967c95c82872b343ebe78400cc39af2324e",
+      "dataset_sha256": "5e5751ad57dfd5cedec6eb8d8759e705373461a797879149c16fca1b58ad6477"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "reused": false,
+      "rows": 433,
+      "archive_sha256": "310d9b39fc92796d7784508fed3e5b07b8e866c56470311d9ecf3bd66a917a9c",
+      "dataset_sha256": "b029652ddc94c23bf962a57f743c1c2a9972c3db0a1ae0f9cadc21e04a47fa05"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "reused": false,
+      "rows": 346,
+      "archive_sha256": "08c3dc8689842d23451af1ce020b5e4aa615daabba5f891ad5e89de4c009d330",
+      "dataset_sha256": "0e726f98d09f3cf1120865775dd44cd7c32aae2b092ac8285bdee13300f5c813"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "reused": false,
+      "rows": 125,
+      "archive_sha256": "135a034a73383b935ca10d91d1356ab69f11a23963427d86241ca55dd8438e6b",
+      "dataset_sha256": "f9ebed6aa57eef91397dad9ab30069c44096ef057d4822d7349f86debb183728"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "reused": false,
+      "rows": 761,
+      "archive_sha256": "57ca09949be47c4ab4a24bd1de96a7816e9fd425ee369998837db2edb5f24f27",
+      "dataset_sha256": "3aadd1e3472a672276cee13b2391ec5ae032bca64c11f082cd8bd1bf8b7ebba0"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "reused": false,
+      "rows": 382,
+      "archive_sha256": "30e62447de3ceed0382007878d17ff75327a4b07960ef0d0cbb9835a674fb4d7",
+      "dataset_sha256": "e123dd37626f22c2931df094d693d2f5d6d479acbfabd7dba2180c0444f5d7d9"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "reused": false,
+      "rows": 685,
+      "archive_sha256": "13cbb7a5e13bd24193513b7020ac1c839f77a91e5638e12b9711e938d8f34f83",
+      "dataset_sha256": "7d2ca68a891ea0ad71a5a75d0034384cc6b521a15e116a468d3ea88a2009ee54"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "reused": false,
+      "rows": 303,
+      "archive_sha256": "e1a523498effc3d27b22df16ad632546604d707e4e37c91bea84cd95c2e1a08c",
+      "dataset_sha256": "26becc26ed02e636e88a884d37bc8bef2aff49f189e31cda2ef6abc634f8162e"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "reused": false,
+      "rows": 778,
+      "archive_sha256": "d0f5dca4055dfddada37fb3ae5ad294b824d8599894fc679d7f7b8a73cdda8f6",
+      "dataset_sha256": "1614b7f5b19acb2325d0f55d1616a723034516caf9b5d1bc5f5c0618de6ae116"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "reused": false,
+      "rows": 286,
+      "archive_sha256": "a221eb10c6f7aff73bb8fa48a2db4b5c6b20abfc73b8ec13404976e84f5c7762",
+      "dataset_sha256": "9fc2f058bcdde285d692082978a579080cea56944941f7e68eb5a4320b1127e8"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "reused": false,
+      "rows": 274,
+      "archive_sha256": "046ce6a41f9cf0efd66db6c176015a001201c3a8fee9fbcccb57693043bfe4a4",
+      "dataset_sha256": "1ba69160fe15c336ec51d64d47763dca46824ae21e06e9335a1e6388c7fc98f3"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "reused": false,
+      "rows": 480,
+      "archive_sha256": "211ca064a687c47594c9bf25c6df4428067bc4cb408764520d0fb9582df1b987",
+      "dataset_sha256": "ea4705255ad865cfcc2a79ae776ea0b3e8facfc65e325ce7216a10297af16d52"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "reused": false,
+      "rows": 530,
+      "archive_sha256": "bb7f110870089d05978fa2d0dc85c28854f1a00213fcef77bc86c2497b6f5338",
+      "dataset_sha256": "1b1f024ed4f593b01691e16dc10da77d82b3007dd013fdc5f315ba9a133bacc3"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "reused": false,
+      "rows": 128,
+      "archive_sha256": "5fbbe259153a3a1f37a3e3ca0583094b5c6de130f019938c4063e5940825cfe4",
+      "dataset_sha256": "e2fb0ea7e4dd2e791881c8d38f5cff1801ab271bb5f221dfecd114b15b8bfaec"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "reused": false,
+      "rows": 712,
+      "archive_sha256": "cf0f66ff28968d9c40528ab04e2802dc53ffe194bf0c1a4f6b644a29e2a3cb3a",
+      "dataset_sha256": "53f6f2ec44e2a77054eba64e04eede9298057b03b9b101124e4c784ab83cb121"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "reused": false,
+      "rows": 447,
+      "archive_sha256": "0e8b1a0d8f473dd8e5ce64dd002f09c8660ea4162f0993f3326da1d6b0b8071a",
+      "dataset_sha256": "2e8804341b8c0a9cee5464083a31058606fe0c716b8e8e64359175b325a28a9b"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "reused": false,
+      "rows": 709,
+      "archive_sha256": "0019b53b6d5fe9a011c0d02c2f871d6266498753c06a37f5335a23cd678174cc",
+      "dataset_sha256": "b820c6b9b30e0a16888773ae95948c22e5aa29676e6bf78dec05d0e2065abb85"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "reused": false,
+      "rows": 245,
+      "archive_sha256": "8d3c9180d2df4709aae856c38fe10eb07530f9fef14a63cf88df34244e4dc54b",
+      "dataset_sha256": "1607c797779ccc6b00327ea3c4fba3452588c501ddd34eb1ffe409a5cbe9c871"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "reused": false,
+      "rows": 683,
+      "archive_sha256": "3fd326cad5408460b608b049f3ab5f474587848e190ce8f96af5e710d88c6aba",
+      "dataset_sha256": "ff96d7e3ca6a74f6390f46ecb843f373639ee11d466ab0059f0942a4f48152e8"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "reused": false,
+      "rows": 366,
+      "archive_sha256": "7d98b5eb619bb01163d277098d8d77bbfb6e5356284960ac29781b08c1f29cca",
+      "dataset_sha256": "c53730c46351b153fdb7494f6a494b3f0c97fb034bacbdc8f8d56fcef265f232"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "reused": false,
+      "rows": 402,
+      "archive_sha256": "6ffc5148506d58e846cd3b658d0fd84318e31a0e1eb3bd0a2e5cdb96cb18a489",
+      "dataset_sha256": "c8109a6054291b440097743fa6ebec307dc66ad17ab3f91db6f24eac8f7a39d0"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "reused": false,
+      "rows": 412,
+      "archive_sha256": "161d67258902bafab7c03e2c8945eaf734c1ff53b8282475568ba84b3969536f",
+      "dataset_sha256": "4d27b6648c5136614349a15f21f4c8c81f4885967cc0b07adf759e757a84005f"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "reused": false,
+      "rows": 484,
+      "archive_sha256": "db8586f0973b6a84348372ebe2045abf578c08a0e7ba827016d0c5dd583555bd",
+      "dataset_sha256": "e9f991c768a4797ea845a1eb884aed5b6fcc1207c594e6ec0deba22fa8e98b6d"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "reused": false,
+      "rows": 160,
+      "archive_sha256": "0348affdee8b281d614f2bbe224fb76611717b09981b7d86c15cf740a725ffb6",
+      "dataset_sha256": "a5043a97fc37e9b4998729409f843d1395701214b4d11906b7a4764e581e5639"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "reused": false,
+      "rows": 758,
+      "archive_sha256": "d86cb44899626faed78ba1c1da719ee098d87b70ee21e691018552360f231fb7",
+      "dataset_sha256": "4500c10a8f3fbd7f52c4ae8c658c5131fdcdedd5f10c000ca35e5f54d72aa1f3"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "reused": false,
+      "rows": 547,
+      "archive_sha256": "a219d3f0fb5895d1bc65764229440c6097b3847ceef7e42cc89d857584e9865e",
+      "dataset_sha256": "e1891eae37f7f2fdc8b4344c1967a9e3609c2721bf6a57fb504564ac8d37d7f0"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "reused": false,
+      "rows": 779,
+      "archive_sha256": "67e69da41e1ee1a5ca00b9dd886f2888c0181df90a918d5815c49cf2e654772c",
+      "dataset_sha256": "2ffba2dd04743c138476d006616f6b6eac14f0d37169c317b5e9ebcac513d58a"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "reused": false,
+      "rows": 72,
+      "archive_sha256": "92ff7f8bcb3fc67dc4f5ed1bf812b443c5ceae27c0a3d75b6fcac6d0d8f04068",
+      "dataset_sha256": "849a6d8b4de3708e188ba6f934771000937a9c30f7c486d7e1538e5e638482e3"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "reused": false,
+      "rows": 497,
+      "archive_sha256": "b56803255777c720dc15bd4da2f6609d24d4798fcedc9a15c31924b640c3ea91",
+      "dataset_sha256": "8f611e13420518bff0a55a5d91ea12e6a0e36a213ddad019b31d9b413cf10089"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "reused": false,
+      "rows": 234,
+      "archive_sha256": "176c60867051a8a11a408cca8fe05d6559f23d21d59913ef2c91caa4d83ff003",
+      "dataset_sha256": "20d7e02aa18510f995b22545fe7125e638053c9467a01e9d2f9762c0202a895b"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "reused": false,
+      "rows": 446,
+      "archive_sha256": "725673ef3eb247447ab7d0bbc94e602e455334d1ea961ab43a2f442d875c1156",
+      "dataset_sha256": "1ba9ceafb59c5fa5423fd1536916055b6118a44e72b171790c00e1b92692bb5d"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "reused": false,
+      "rows": 249,
+      "archive_sha256": "0471b089ae617629f47611c0b590c70a5ca70f2d0b98099800586010e8e14220",
+      "dataset_sha256": "da5938b5ccca7be62dcff1c6e5dfde72c19153c3e5fd74142a05d2cf0b4f8966"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "reused": false,
+      "rows": 243,
+      "archive_sha256": "d9906d58e1f74cdec1a91653467c563af8a29aea5fd6beea9414f2ec230dae53",
+      "dataset_sha256": "d2bb2dae3dd4a38c24ce9c33ed097ec2c0ca79809d6d11099e3c14f94485ba8e"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "reused": false,
+      "rows": 60,
+      "archive_sha256": "c192552171e28f71b0f4c0e7c4b4a1be5e04772868795ec76fbc6f1f98def9b0",
+      "dataset_sha256": "01b655067a60e6f1e75bbcae514b5483fb22d434dc3d9f758500f85ab9545379"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "reused": false,
+      "rows": 866,
+      "archive_sha256": "96175f145a082e6266d2ec352868514acefc3b461f6240ac3236d42d306ab160",
+      "dataset_sha256": "154a6d1871cdaba529c6d15ae5b78636f04a4bd5dbcb8bb17905ff1effb8d9c1"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "reused": false,
+      "rows": 405,
+      "archive_sha256": "8df1c0cf07aafa7e79f7bdad2338006df85ce28227dbaf53b672f01c0bb433d9",
+      "dataset_sha256": "401fad161fa66ebcd838c8647d807452f9949767c1d92fa28fc7d5ac5ba9a55c"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "reused": false,
+      "rows": 587,
+      "archive_sha256": "050f7d31115a54bc1508a4d2bcf9b553f41900e28dd5eba69711ac72a19487d1",
+      "dataset_sha256": "6bade47069b87266255eb4bf4a2faee831fe64386d552d5404b8b5857ab9e7e0"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "reused": false,
+      "rows": 175,
+      "archive_sha256": "8931716dfaea4c7634c3a316a940a4d4b7e093c6bd164f770768aaaac84d6a66",
+      "dataset_sha256": "4d9e932f6c3c81a0b4b71c1fc4ed375a80e8792de3dd629b26f15ab7596e3952"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "reused": false,
+      "rows": 445,
+      "archive_sha256": "72bc40a65a796190969dedf88377c65524f62e2fb922e659d0c1c8428f198ec0",
+      "dataset_sha256": "3155433b7f02809543da3e7ef2eb055402541dd235f8d5eed889e09f52212717"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "reused": false,
+      "rows": 168,
+      "archive_sha256": "32ccf12bdafd28a36b38c1d0338c180d69873a58e396f36a2817d4c8a105f829",
+      "dataset_sha256": "cdb30c2d90b8ee896c59074918579f3bb3249366724f8c148d0ec8bcad74b825"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "reused": false,
+      "rows": 483,
+      "archive_sha256": "5cb7f5b7acf5301533c97b0cfa4efd19c601a31d09793f39a64fa43a19c7f942",
+      "dataset_sha256": "92d0eff5f0db5d6754eebce352d9c0ebc1141c5b3469248f6db20d80174b4d2c"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "reused": false,
+      "rows": 176,
+      "archive_sha256": "477599426cfd57413c56fe02e74bb5d6eddd2a3cd365d3fb3e5d4a3a27d6375b",
+      "dataset_sha256": "2b3f1d5525faad16446bba221d99e190d425068f3a18b1186f42fcedc306994f"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "reused": false,
+      "rows": 165,
+      "archive_sha256": "57ef7996bb31d985d278a565e86f384e8261321e8cbbe3c1a3b4244f5f28cc03",
+      "dataset_sha256": "6f504e0e085ce9c061c2b330c5170f30bf5e31a5fadf42289ecd6dcc9cb0fb22"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "reused": false,
+      "rows": 68,
+      "archive_sha256": "1cbcca099e011576de2162c11af7e7529327d8ac6dac03bd863dbfe51c18dac4",
+      "dataset_sha256": "6fab8bb075f728fab9bd0c877ded6f10ac447067a1f3ba3952356fdece182094"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "reused": false,
+      "rows": 749,
+      "archive_sha256": "fef163b649f060b50d3a9a229a7f3ada8e17ec6c4b3f6e7674f4a92fd44a7ca9",
+      "dataset_sha256": "9098baab36e781f96aaa5f0415cd395f59585ce08b566a7f73c74748dc0be396"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "reused": false,
+      "rows": 253,
+      "archive_sha256": "a35ce149cb8acccbb1a788d0e8cc101ad0f4c1abc6646b455e091fef320c2197",
+      "dataset_sha256": "9dea36a059ba3c7dfe197c8c07c9386cdee0e50269bf2f6b9f094dfe36307f35"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "reused": false,
+      "rows": 493,
+      "archive_sha256": "5555a4dc3f62d14a15daebdbc0f6f7b4fe4bf5eb8afae79013433a7c2d5e9d93",
+      "dataset_sha256": "c7f4a3d806407c6efeeb92adf68c5fc0cfeef805b1c20eb8f97e06e82b188d55"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "reused": false,
+      "rows": 190,
+      "archive_sha256": "6a7c4c1f43d106ff9fc5ae1b261a3b54651365b1b021b4c8eb8eb85518be8c88",
+      "dataset_sha256": "35a08bf861c8df7fd20202e21919c9571e9dd2ecf7548d879f01b1df9fbad94b"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "reused": false,
+      "rows": 613,
+      "archive_sha256": "cf8b514da0785191a470b282b688fa196b62e7d58708f9060797ec4d20849b63",
+      "dataset_sha256": "0a5040fbb53bdf7ceb52f31f7e803b1cfb4fb72770cea9815d8d1c5dab93837d"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "reused": false,
+      "rows": 207,
+      "archive_sha256": "779ff5c06c7971448e808881ffff8fe416cf91e9ec4a1e6f0e29ce87d7cb19be",
+      "dataset_sha256": "42fb94e6e3c1b9ae4a785de6cb28c584425b67c38dc5288c7043c52f8c1752b1"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "reused": false,
+      "rows": 233,
+      "archive_sha256": "497f92dedf3fc297a6232c42d9f6afdc6ef4cf2db2ca4a00b2ffbf5cf98901ce",
+      "dataset_sha256": "a8ff34bdb237748162e17f6cd5b7f13be6678cbff464f7441ef9b81ce4c32e33"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "reused": false,
+      "rows": 300,
+      "archive_sha256": "04606016b4f0264a669ab3121923658defde2b984ff412220bc4d82ed19f341d",
+      "dataset_sha256": "cf960952b02dd03de8065d3967116c5d1cfea44c9eefd3ec2e676e6676890e0a"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "reused": false,
+      "rows": 332,
+      "archive_sha256": "4074f605de2daaa3683546fd00790f202c088844e059106dee33b478d1e6a271",
+      "dataset_sha256": "b6b96d7154a4311fde5ceb946408a82edf8bc4b8ec2992e87e59b0ebdad63a70"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "reused": false,
+      "rows": 152,
+      "archive_sha256": "bd5f69319e17c6d3b2e7cc84224e2c0e9a30b4e61954aaa69f67dfd4dbde5773",
+      "dataset_sha256": "6a49362d8fca95bb42697c5b164912065847c53c6e92c2e4e3f700d59d171a15"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "reused": false,
+      "rows": 870,
+      "archive_sha256": "638d4068ae197475b32160e21d3c13ac8b6b9f7fb6acd57f3857a2e687f2f9b9",
+      "dataset_sha256": "855d11b8c08cc77855ec879b96bb6273a21729c592f56841f38b3fce615ca41c"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "reused": false,
+      "rows": 338,
+      "archive_sha256": "70b1946b1852fc8ceb28e83df0e87019de2fcd298f663a70b150e1e6506c6f54",
+      "dataset_sha256": "41eabfdb7b3ea551a28780574e2fd459c96f40fdbac3c34e7c64d799947c8e39"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "reused": false,
+      "rows": 483,
+      "archive_sha256": "453cbd8ef06fbab61c2199d85b0542791123dc040e0afc9674e8d56b84a26518",
+      "dataset_sha256": "3c9133aa812fed255283c14d49864dc1efb094529882b0484d79ffcfca1a7836"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "reused": true,
+      "rows": 577,
+      "archive_sha256": "7dc0cd0c4ae4f163c487eeb47ec11284f01d94a04c48596566b18a30ded758ec",
+      "dataset_sha256": "e0cdc5f8c83682af2c94593dbe5700828579ea1e8d1d5cb2e772065661029b47"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "reused": true,
+      "rows": 781,
+      "archive_sha256": "69325bd33aef9fd1f37aa0caaa627aa217090f75caeb40e767b5c1c576a9881f",
+      "dataset_sha256": "f431091f0639ec73691d372f9efb30b15990447af5eea0f74935f03d9e728aee"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "reused": true,
+      "rows": 121,
+      "archive_sha256": "2fa48768bf61138f24b69a224340c84a6a4bae60a5013d5cb9598d790f112197",
+      "dataset_sha256": "fa08da85c4a16f46c8269f8c41705b243f57846cb3c715173b269143f7023983"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "reused": true,
+      "rows": 221,
+      "archive_sha256": "52253ccbbb12f00db769a83b83c52c36f2419c80feed34e8a715a00a90263e7d",
+      "dataset_sha256": "22ca8408ea7226e1fbb62ec9b91af317f3ea3066a9b5ad133eddc70798ae8b42"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "reused": true,
+      "rows": 392,
+      "archive_sha256": "119b93f1fe09b8ef82268cb2cca65bf9dbf3bb0608c06c32c6c0ea804134dafb",
+      "dataset_sha256": "ed0dac74cd5440ea4ab3f69ebb2f94bffef80944e272bbf09162651ad659c03d"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "reused": true,
+      "rows": 316,
+      "archive_sha256": "8de41d7f2ca9a5e31f637bdd2d5075784f2c3ede12366fc48b45485dca1d4136",
+      "dataset_sha256": "f08a9c6ada0ee7f94f1df053eb8e03ded93268f35b25a0525ad87081866fa60b"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "reused": true,
+      "rows": 165,
+      "archive_sha256": "3cf6af8feb5843ca72316dc30e8274f085bfa1d03a5a5646e6b733c4bbdd3f64",
+      "dataset_sha256": "bfca395ed063180f1bd211fe92ac2ee09dd46247033ed17a844a92698f46bdd9"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "reused": true,
+      "rows": 763,
+      "archive_sha256": "4ff5dae62b36e90b39607e5a118b7b785c88f03b67c81834bbd9e1c1c7561fe3",
+      "dataset_sha256": "c94b28312b470d62659910313a0a3df4b35e5b5d025eb3865e455afe2259751e"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "reused": true,
+      "rows": 271,
+      "archive_sha256": "6766d91ba6cb14506b08a1ab65cddb27b89e013f656ce7da0f8118ee25a05f7a",
+      "dataset_sha256": "4c40517171132827f2d7c1354d2ad17d629e1707085f56718551d263a862e429"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "reused": true,
+      "rows": 462,
+      "archive_sha256": "0fca31b9832b778f168be678a80e8753806466ea7c3361fddf8c9ac4e7a65b26",
+      "dataset_sha256": "83f5a132c6244bb23044cf20b53f991a735fbe9567765fb18d90f3f81f54823a"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "reused": false,
+      "rows": 340,
+      "archive_sha256": "e4dffd4033e23f72b307b5300812a36b2a126078723aa5143b9282f05e69bfbd",
+      "dataset_sha256": "78398a30de4ff4bb0dd9120e00654d77ee5e3c82b66a32885b89939e6f3b7f9c"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "reused": false,
+      "rows": 723,
+      "archive_sha256": "a2fc957795da60fbad051384d3249d67347167a3eca1337312ecaf052372cea2",
+      "dataset_sha256": "ad429d8e7a8aa66554d498623c8ca8b53fd45dff9fac34b708245d866d9d56ed"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "reused": false,
+      "rows": 765,
+      "archive_sha256": "5a24def39e201bb0775b041f8367a8fcf53a5b98e3a06b4113eb176e366fcb80",
+      "dataset_sha256": "7156a287df53ffa58551cd8ea6d38028f620bc6981e939e2249f9b8757fb1499"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "reused": false,
+      "rows": 249,
+      "archive_sha256": "122682a74b15f99a12d27dd8e8eba6ee977ef4af2cbcb329ff012cce1e4c1f51",
+      "dataset_sha256": "67aced3bb48ea306d7d1bc92c70aa5005796e8d543996540b01fe66cd0afb31d"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "reused": false,
+      "rows": 556,
+      "archive_sha256": "dc22cc162f0bf0a3ad26c8160d3f66456b5800ed5609190a4cbd754101896c88",
+      "dataset_sha256": "ba03db6e1a03b819d2fcdfc3d52b9f945926878a059129ac7745221f0277969b"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "reused": false,
+      "rows": 465,
+      "archive_sha256": "9a20b5ea4192e9bddfa8c2e012df5dfbf4623dbe5d1590323752f7d91a0bcf9f",
+      "dataset_sha256": "c5e106f00def3ea23b1b617dfe807dd3f013c2499503581782555c1e8de16937"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "reused": false,
+      "rows": 101,
+      "archive_sha256": "f3afc2a3c4096a7fe8d8db16c1195de6df88aff706c592bc6428ca6a3b94803b",
+      "dataset_sha256": "7337e3b97705684f850e3de3f27a26fd951b8c54c2da8fc94185327eed940ac5"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "reused": false,
+      "rows": 961,
+      "archive_sha256": "cb19032257c3c8a3e9f43f6228d20aa89305318344a45ed28e4b92481762649d",
+      "dataset_sha256": "68f5a35462d824e0f5ac8c9e5262dbcd8272876fec62af9d52acf451249f8104"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "reused": false,
+      "rows": 453,
+      "archive_sha256": "1b6a162c43114565df223ebe08ccf449c795e867d34217b05f6eb468e31d40a4",
+      "dataset_sha256": "53da7187846ae544dfc242c9d4cb84c787ff1f2c37f78c738a419e7a2eff7b59"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "reused": false,
+      "rows": 603,
+      "archive_sha256": "9f495b5dd6315b66d9893f9d48f1db7a896aa68cb04d0cc09f4a2a68e3e7af6a",
+      "dataset_sha256": "e3b18d15f4a9df8604eac9a9b0e2c6554adc012ab3ba1df63575ef2d1bbb1eac"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "reused": false,
+      "rows": 534,
+      "archive_sha256": "63f0fc8127ed7949ac4f55375068318355dee34b4003012d782ff17922b798cb",
+      "dataset_sha256": "028868ad0a653e86afcb63445d46b87cf3701900c6da71e5dabf2722fe641a87"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "reused": false,
+      "rows": 781,
+      "archive_sha256": "1ca8791b55ec43552f84567247110f561ba999ff025327c8287592336100982a",
+      "dataset_sha256": "0fcc752394a87f688497af94ee6c0f8d153b8e83b0b16e5f934a3f4af6a6afc4"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "reused": false,
+      "rows": 810,
+      "archive_sha256": "16598265a0c4a16e058722247092118bfca8ae1ad73d29a51d6d1d5e24accd11",
+      "dataset_sha256": "0a4fa2c2aa4b505569bbaa2f184ca6db6f951c3d9ae3820969fa08c4eea3eb0e"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "reused": false,
+      "rows": 261,
+      "archive_sha256": "7d343235d61e079e6ac7715af53ecd09a2d2896455439277b88a11e9fb1b2c4d",
+      "dataset_sha256": "e22fdfbb0eb397fb63b352a1f365f20da80d38ba35695469196eff2ff850416c"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "reused": false,
+      "rows": 558,
+      "archive_sha256": "bf59b43846a6ce61fd779d1be45ca003b291568a8d502d7ae0e041070b45c1d7",
+      "dataset_sha256": "6a350f3beb70c4b9055e7a2be24fc81b4902c9e8e3e479a140d8fdd1a3fd443b"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "reused": false,
+      "rows": 533,
+      "archive_sha256": "b3f71f3d17fdb1e4e31a4fb1abe3d5afd298c2ff0496df2be0c8dff652556e44",
+      "dataset_sha256": "27eacaec67c6d0ed3dfde4e253d0b119bf0a469c1450f1e02d72f823fa60e7f9"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "reused": false,
+      "rows": 97,
+      "archive_sha256": "6d0b568b533c04d0af7ed721d073bcacc2b146eecd87eaa327225f4c3cc1754b",
+      "dataset_sha256": "e0d73383114959630fe5ecfeace5ee3a00fad7d656e588102a586f4d2a528ccb"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "reused": false,
+      "rows": 928,
+      "archive_sha256": "678b2187658cccb88208098668c88fc9dc1067052e0c2a682b63c68715b6be04",
+      "dataset_sha256": "207df3f79e0d393bfd777dc53c007623045c90b82eef4141d1576db2331e00aa"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "reused": false,
+      "rows": 449,
+      "archive_sha256": "0034bee0ddf699817b5bfce9ad999d968d6a1a788e1edc342fd042504fffb6b5",
+      "dataset_sha256": "7198739890981e41d47a1c768cec58443f25f98901af6b2adc5c823c0513b4c0"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "reused": false,
+      "rows": 702,
+      "archive_sha256": "9d0e098ffed48989f0252b066f85e5d2cea1856bd51716fb32b7390e1d1d8a67",
+      "dataset_sha256": "e118906dd1334ee98e25634849d105feb314e267280603ab1a48f8ee8e5ac6fa"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "reused": false,
+      "rows": 502,
+      "archive_sha256": "912eee386a8dc389b3361120e93735f3db30cf22bbd7d5327df2c6adf67b99c8",
+      "dataset_sha256": "130e33e4c71b47d4a281c37a9bc805f8fe97c9ba378b6d6678d18eb67f95cf86"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "reused": false,
+      "rows": 888,
+      "archive_sha256": "7251d90ebef966c2e39876b3632cbde91de8221d6421314f8b4c70ea7b675236",
+      "dataset_sha256": "129b381ccbbed196950665640db695db69aae338ddb5fc0bc4528f0a777fa829"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "reused": false,
+      "rows": 633,
+      "archive_sha256": "e8e103ade986887207a252e169247daf764d5fd916c9d35c78914426919d7070",
+      "dataset_sha256": "55a68398eb47a6c298d5d92a145516fe712bb765448529c31ebfae6a0d5082c2"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "reused": false,
+      "rows": 138,
+      "archive_sha256": "4d245fb8f2dcad8c3a1e839292e017fa00ca5fa8a68a982b399f7622c4a92967",
+      "dataset_sha256": "796e6dd9f8cc7feb5b6a2fbee9e01dfcf7c5a26f1cf552fa5676b2a16f5d1953"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "reused": false,
+      "rows": 395,
+      "archive_sha256": "5665706ac803bb78cf0cc49171fc14cda99db1fa422986eb64f9fddc9de9239f",
+      "dataset_sha256": "b67fb08386406994e5175ad1c189b6f1ff1817d80da0f1d8125cfec994c631a0"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "reused": false,
+      "rows": 516,
+      "archive_sha256": "1f708028317cdd651129e23a9ef0808e6ae5585bdef7ee827ab2321dc6e333a3",
+      "dataset_sha256": "38b35db228c4a36e24a9ca907c5862e3a8b850cdb854ca3dfbe2c7c35ccc43da"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "reused": false,
+      "rows": 80,
+      "archive_sha256": "ad633d0376858a231a5a902201d162222de3b70fda5b5f90b7fe3b233e4e6d2c",
+      "dataset_sha256": "df31eea320aa671241c4afa67724afa1cc52d66d25484e88ba5aff0c0b9169e7"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "reused": false,
+      "rows": 811,
+      "archive_sha256": "4c444fb952e65c116927ff22c2c89b5d766693a15c967df198a9311380fb2832",
+      "dataset_sha256": "dcfaee294e05105aac5bad899a4bee5f34f9fb399a5c66bd7b1db4e6cae3fbca"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "reused": false,
+      "rows": 326,
+      "archive_sha256": "a163e20d8191ea1498caac702ac3d6334ffe4de8305236eca0bbe24a32848ede",
+      "dataset_sha256": "f0cc250d885771dd8b9197edeeef65d193946dcebb3a7227389699557e2a10dd"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "reused": false,
+      "rows": 587,
+      "archive_sha256": "837b6d5a069a1877eb372c34c549d6b582a820d9ea18ee12b553ec2c50115f9a",
+      "dataset_sha256": "64b7a58d607eceb2b72a11c1672149d42e6d8f08efcc1b9c0f68d5fd4a887299"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "reused": false,
+      "rows": 466,
+      "archive_sha256": "613e3d257154459020f025194b8cced75f8b22cb689b3fe92b837989fd592921",
+      "dataset_sha256": "46c55b86b747fbf55e25016a912ba52ff2601453e7b4e08f173ef77bde80a802"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "reused": false,
+      "rows": 774,
+      "archive_sha256": "adc38a50e6e0abb1a6f17687a5e60c1a427f47eacb26de8d787a3ed2c439ac3e",
+      "dataset_sha256": "0ce3438cda11a32b6b4750ce31de630712104c10601786edcec89dc085798c48"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "reused": false,
+      "rows": 451,
+      "archive_sha256": "8f574d7601b07572ba8aaa2a2d8838224383c583a8f7b8798ad6b57b9c4698be",
+      "dataset_sha256": "8ed9b5fecf22c3bb80c8927a4af6abb51093156d53b23f2af3df7f10c4c2e2e2"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "reused": false,
+      "rows": 73,
+      "archive_sha256": "75ba4ca7b4b274228c62cfb15076a531e23d535f647a77cb0239b4ba1823a468",
+      "dataset_sha256": "27d6baad937f9a9bd3d83614f59d55e4c7415d33be9d8e793198f615779b7542"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "reused": false,
+      "rows": 174,
+      "archive_sha256": "2975c4625ab69f33304fa2799b0933b507c4f0d1c7f1af9c09040094a174b255",
+      "dataset_sha256": "6db9af98f2f844d28177a9a20ae3e4828d7eae9ae8e811781f9e19d568440f91"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "reused": false,
+      "rows": 245,
+      "archive_sha256": "a6fbe4ec82a372204d1aaa056a3ef80362f9c3c755b3a4a7485581ea4d7d8853",
+      "dataset_sha256": "1db76262655a456b939c1c9d262c4d83c2e4c55a694cf3775936cb2eecfea3c8"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "reused": false,
+      "rows": 16,
+      "archive_sha256": "1287530cee745c440c551acd06902a4519b7239c196e6ed8f0effaca5a03290b",
+      "dataset_sha256": "bb8e5bcb8a67c5f797fcda5e46257575400b08591340d9f620db55d9829d7830"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "reused": false,
+      "rows": 699,
+      "archive_sha256": "f3a5131b68a0a496de51fc53deb34906e257c16c2aea027e894059243ac53782",
+      "dataset_sha256": "0b7653f830345d3be7668992d73ee542c6687688c4bfa8cf2d3f97f926d122ac"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "reused": false,
+      "rows": 279,
+      "archive_sha256": "e872afb6b0ad7b45620938301d4f355dedc4815ab9c904bd1c3fad961a899f67",
+      "dataset_sha256": "2531443d35efe1805506b253b5b66b9f8d1326637e5bb9b069eb21a7eba2cfdb"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "reused": false,
+      "rows": 627,
+      "archive_sha256": "22af6e1e5d35a25489e4704b1236e5552c5180be157bc697e1d24ee30b837efd",
+      "dataset_sha256": "70a6f0c1506682a81f1a09c7a26b291b9cd609b30eadd702561deceda1c498e9"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "reused": false,
+      "rows": 440,
+      "archive_sha256": "9a770755ae39a5ea183e7afa2cffdcecbf9e2024da0f206e20b24bdb148501bc",
+      "dataset_sha256": "c32179e38dd7c98e90beca8ef4a1911df222f2d2272015c52be8224a842861dd"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "reused": false,
+      "rows": 723,
+      "archive_sha256": "52ad99e48b9a13806aa4af65906390f7745d601cf0766039e4852e5bbbbf293b",
+      "dataset_sha256": "1a94df7a1a4045038555149e3c3cfddfcb1962cdb973629839e807bc9567fae9"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "reused": false,
+      "rows": 511,
+      "archive_sha256": "052819d0f91682d8fa926e2898d07e213402564ffda1dbd8e668a35b4079340d",
+      "dataset_sha256": "10a08ce44122f764fbd3669ef5c1ba7f563981258a0e7582144cb1b50765cb27"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "reused": false,
+      "rows": 123,
+      "archive_sha256": "bd540a651a69a998b2bcc50d357fd6b3cd705f29be9cc0e3e5361efc243cb4bd",
+      "dataset_sha256": "1bf853672bb67dcee22240c57273115cbd52994710bc890657a023e010e5276c"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "reused": false,
+      "rows": 203,
+      "archive_sha256": "3a01ac76f368a37296a92b2156269b18278e3ae7c7efdf65f04c3c2bcaee299c",
+      "dataset_sha256": "b6631b8114e1976911d86d1d9af81777d59207420393cdcc74312444c15a85d8"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "reused": false,
+      "rows": 215,
+      "archive_sha256": "55e239460a3d3b0836f043b25d79368dcb57911ff8cf430901e73f5156bf26d9",
+      "dataset_sha256": "3a391e8dc299eba105387d8c549e57cbb039829500e01e3409fa7a0065d31813"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "reused": false,
+      "rows": 29,
+      "archive_sha256": "b9d9858083eff93d504f6bfbd83771e86ff4ab54a203acddc13ba4848f0b2794",
+      "dataset_sha256": "1418dbcdfb1567b8f166a90281c3bf5e795742f5e58b6df4c8f1b7ebeedaf241"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "reused": false,
+      "rows": 812,
+      "archive_sha256": "18abbd49066c022df9cd5f968089267fdc14eb172af313ec17635637e11a7630",
+      "dataset_sha256": "df45ba9b1985645d958b25adcce82d732608021943409476aae5ffed9c9af097"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "reused": false,
+      "rows": 243,
+      "archive_sha256": "95c8a2ff66a4acd44338ba22bc4e9af8b8288dd83e29e6e6a38496b5cd4f886e",
+      "dataset_sha256": "3f8d98218a955168c6be6e857d28947ce3e88f5cff6b0aed02268e448834ceb2"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "reused": false,
+      "rows": 495,
+      "archive_sha256": "9abd3a548caee2bbe728c552d285b29a32ba8273516ed4272c45711e503ff4cc",
+      "dataset_sha256": "14fd4c0b491018213cc2cbf0d8ad4242ab8e8b6dc55b83cf03b27c467887defe"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "reused": false,
+      "rows": 661,
+      "archive_sha256": "9c470f66c3c99cf5a0afe5ed9f00884c4507feea7be6d283b7f7af159e7b9a8b",
+      "dataset_sha256": "744472743e639ee646bacd29f5c37ac13f392f12ea67f2c9755a8b11a5e24f4f"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "reused": false,
+      "rows": 721,
+      "archive_sha256": "eda1f5aa9a07367b017a3225e85e212a6e0b5ad750ae1333a27869b63a974bcc",
+      "dataset_sha256": "0ea5f021878530be8d0b9cecb7aa736dc45e177c48c0595ea86bc5a2d950af60"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "reused": false,
+      "rows": 396,
+      "archive_sha256": "fa37b95966c45feb7818ddcfd6e627aff89bfa10afbad6cf71ab04a5b2d63695",
+      "dataset_sha256": "6fca42cf1f8632c68790d649ea0cb77fe6fa4968ae354c58b86015cf427088f5"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "reused": false,
+      "rows": 356,
+      "archive_sha256": "7567e0978e7b30ed369db56cf59be3102f77fa3179f532cf2106174308326b50",
+      "dataset_sha256": "65aaaaceba0a2f73cc8103aa4658256c8f239d97dfef0841e61ce099bf64dc00"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "reused": false,
+      "rows": 454,
+      "archive_sha256": "695c67f5bd5bb558b259a21c8be6282b87ccb3c720b8c7512ced3199a18bf217",
+      "dataset_sha256": "bfa917feffc5d0709dd314bca7c1128900b07deeeb81bd4c5be2887526d410f4"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "reused": false,
+      "rows": 468,
+      "archive_sha256": "c1e2a6a24217fef0253ed442b81f3b0c115ef68f71b284e42450324e9e311760",
+      "dataset_sha256": "77c0649fe702e0c722d107c610c74d31d3ca8d1412112ede83691d660b51c41b"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "reused": false,
+      "rows": 174,
+      "archive_sha256": "4be7f9a448977505aa90378d3b8440818376fb71d56319ff84b6185fd67f34a4",
+      "dataset_sha256": "d6627443c35a255d28f4755e8a6a0d6fa1754e89fb8617bbe622cd7ab349229e"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "reused": false,
+      "rows": 759,
+      "archive_sha256": "1cd2420b29d878c1c45b189b17124c4d4b59d5f1c92c696c5a63ef4989c16188",
+      "dataset_sha256": "6a9c6033679260cd511d1c7417ea9660e7311e16b799789ba1b0353c1f768a35"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "reused": false,
+      "rows": 415,
+      "archive_sha256": "2c35bc5303cf0b113c2537b50c049221124fed55f837347cdbfa66547492bdd5",
+      "dataset_sha256": "35abef82deff6c130f75bbe6827ef32e00766a9e4fb35a7482fe626b9d863ecc"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "reused": false,
+      "rows": 451,
+      "archive_sha256": "cf610d475bfb4cd936e9d2b0f54103386c3f39b51fce5cd0f3d93da7935be60d",
+      "dataset_sha256": "79768347a8d7dab40404d3824836b31f0011ecd3ebc2ddcb1bca5852f45c9b44"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "reused": false,
+      "rows": 772,
+      "archive_sha256": "e6742a9e6afd8cc9661a8212ddcbca0c344c9b933fa5c6bbba86ecff00c401ea",
+      "dataset_sha256": "ef044616580cceb9dcc2701e81fe639967561ced5a9c6763ab58413264c4634a"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "reused": false,
+      "rows": 804,
+      "archive_sha256": "bc0392e68f685f4bca7117baf9f35f747c2957bdb59491ad3d81dd0d6abfb4c5",
+      "dataset_sha256": "b89ea0906391c10d4775abc58cbecfb312f321fbae3d7e84baebcfddad528ff6"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "reused": false,
+      "rows": 546,
+      "archive_sha256": "51b2b00150abcfe635b3ec498b9a6179a25903592ba99d54508e654c0c3b1ff3",
+      "dataset_sha256": "afdd44ac38eedd89b40ff59397402bdac236ca09d2796d3c4b6e50d56bcd57b3"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "reused": false,
+      "rows": 456,
+      "archive_sha256": "97c7422885c5c176dd604b29e666fce79405c37b88332ebe9ffe6ce8b316d021",
+      "dataset_sha256": "442b8ce5118142df1b8ede5faf7c80e543889e0f4cf2d8d91d2d85ed8f798b29"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "reused": false,
+      "rows": 354,
+      "archive_sha256": "153d3330ccd9bbb51f69a3cd4cbf023e0c79d1b4e7be5805c24718b06edf37a0",
+      "dataset_sha256": "eb976d9b8fd457b44236a9b61d28dfae784641853d7f7abab7b8fa7225584807"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "reused": false,
+      "rows": 479,
+      "archive_sha256": "74f4b4c290be27c01bba1d48786949a5304e0bfc121777d9ffc77f283fe60302",
+      "dataset_sha256": "ce871dd6a172fb330ab328b2a9fe4cb7206088b0b3832353738b1e1bdd7479c8"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "reused": false,
+      "rows": 171,
+      "archive_sha256": "c0b5aa4621d423c8ffcbfa63af11867e307964c21956a5c87a5228ba09db2cc0",
+      "dataset_sha256": "acc2f7fa96ee5c871d1bd1c983af53f5adb72686042e0e47c8aca4e87e9307a0"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "reused": false,
+      "rows": 819,
+      "archive_sha256": "7cc10bc65716ba4c4203eff1b61b898f06570a6593663e3ad386ca65de1e5d81",
+      "dataset_sha256": "5a0fe2ccff251f8f55175d9a842ae9b88033f1a76d2f61ef12dc2f28f2c46ee5"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "reused": true,
+      "rows": 308,
+      "archive_sha256": "ba761432ee54f07a75f378d9852852dcdeeedcaadc109c2eb62f8fb7de65d515",
+      "dataset_sha256": "ececaeafd6a1c450eaf09fad0eaa287f73bd86cd9497abd17bfa21fa4c76c41c"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "reused": false,
+      "rows": 603,
+      "archive_sha256": "e317647aaeaf125c65c230e705cdad37b544b4e1be52e1132617425adad6016a",
+      "dataset_sha256": "1048cae2933b2ecefe1cb5fe01b7b385a67dcf8013730d702c3d16bb1e3dc513"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "reused": false,
+      "rows": 686,
+      "archive_sha256": "0b4db5a391ebd252973bda415bd6d871f5e3e6745be06f50b15b3bcafb21b6d9",
+      "dataset_sha256": "03218584454070ac7fbc803039bc1bafa9b4005ae6aefed5d2fbf78545561f53"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "reused": false,
+      "rows": 753,
+      "archive_sha256": "0111e9d16c810173d1353ed4d9aae309ed0e75cd80c8c23b718e5f95932f0478",
+      "dataset_sha256": "9cbf971672610524d828f3721b2505fb5c8830ec13d4a2dd15b7d0af6f377eb5"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "reused": false,
+      "rows": 414,
+      "archive_sha256": "7b72462de425292477086a2985747554f6a063a68af03ccc2fbf4f63ea2b6d3b",
+      "dataset_sha256": "0df9c6d337ade2918732caf59ecebab9b0660a13484e69f59f9012112121d809"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "reused": false,
+      "rows": 424,
+      "archive_sha256": "35e4deee46b73b1eac5de484aa809c939828e2887880ebd7d60ec6a01ce09ab9",
+      "dataset_sha256": "3c9a246412fabebb6d5659e46c1702af965fae36aec34511e03b0e0c5c2b7fa3"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "reused": false,
+      "rows": 425,
+      "archive_sha256": "484bd13626b29e1bc815744be9f9bb55eef1020815d3382a7da32800cde886b2",
+      "dataset_sha256": "d53748ae61bbb5b5a28c19b6fa5ab2b86923fac240de3c6e48930aa7b77dafc3"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "reused": false,
+      "rows": 444,
+      "archive_sha256": "76c7961e1625efe9656fc9f5d5718cd04722013ebae4e799d1813da4c89e5009",
+      "dataset_sha256": "24f185acfd6ec586f677530bdb8bb8eef165fd4444e9978a58ddfa744295be5f"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "reused": false,
+      "rows": 36,
+      "archive_sha256": "fb6c2120a17f1f47479dd43a9d8f4d19bbe4f2fc4d625fd302c9e806e96ec3c1",
+      "dataset_sha256": "5313a97283938c89b9a11a1abd6963907dab1301ff15c1b3cbee8b1e4d45aaea"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "reused": false,
+      "rows": 876,
+      "archive_sha256": "287dafe4acd5bb745c183a93784a35afa8268124a0b38ba5ed803c3f16854bff",
+      "dataset_sha256": "16ee53850a4f553ea2120542ce83a2939e02628a97cd94ebf95ac3a56474f018"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "reused": false,
+      "rows": 305,
+      "archive_sha256": "a9d1ef64aae555907b79849c251eebc39b778526ad223aa45c895c6626b86ed2",
+      "dataset_sha256": "1f2a4f32d732b527b3420db5aa34768f3f7b1b80ad882d50efdecbe1e94772df"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "reused": false,
+      "rows": 507,
+      "archive_sha256": "73e930a145b202c26855bb562cf8c322c472519c9105737b709e30b1648f3ffb",
+      "dataset_sha256": "fe1ef7f59192cb9d33ace193232b6c803c6f481e835689bb7d93592c9b893124"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "reused": false,
+      "rows": 532,
+      "archive_sha256": "41328502a0b3e0c7f1ea7e1e2f9afc663cc69289179df13a908a60379662ce89",
+      "dataset_sha256": "f36bd09c5d7337cc40507406b791a7a8dba05b4cbbe2ef83da1f1becabbc6f31"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "reused": false,
+      "rows": 874,
+      "archive_sha256": "6c21c9c0b235803cedda71457cd2fe01ab8625e5ff1107908272e0c143cae406",
+      "dataset_sha256": "dfc5fdf26c258ab4c2ef9aff317612aa968a69b51901d489c84bb206a8e21244"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "reused": false,
+      "rows": 364,
+      "archive_sha256": "9021d5fdbe92578a778b92630a620bcf668606abf019bf7082eaf6dedbe692f7",
+      "dataset_sha256": "9d5459366d3e53af813e4b95e420e33168fc6fb6d70d52bfb002e098da5cd03b"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "reused": false,
+      "rows": 560,
+      "archive_sha256": "1a3d7a6863e12888818e8803e2a73bcc222246252adfaed49cd313589d7ce00e",
+      "dataset_sha256": "002fdf0cdaaeec72f84cb2a47890800e6773bc92db8df79f733004cf75739c72"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "reused": false,
+      "rows": 335,
+      "archive_sha256": "351c6e491f4b00264684a0f940cba158422cc83044f4d172af2261fa96537927",
+      "dataset_sha256": "0e6d06bb80144447aa032a19f1c9acfe6f216aa01ddeea911fdfebadd7088099"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "reused": false,
+      "rows": 393,
+      "archive_sha256": "55eef3260964a9613f5622b4e1eb84c6ac63a883d188a15f17d66d9416b7c2ea",
+      "dataset_sha256": "86c06e0e8acce9c14455a1d298b54cd81cd71bd207aabe3d200a4cd706d6aeec"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "reused": false,
+      "rows": 45,
+      "archive_sha256": "ec8ab64f7915ba4d05c3af01966d358a7282359a9ef0d5bb60f9b95260e6c27f",
+      "dataset_sha256": "fb6976a1a9ef9476b927747f6fa9a9ddfaf392e18e1b63fe3a88c29acd817ccc"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "reused": false,
+      "rows": 846,
+      "archive_sha256": "c8546fea8aa5b6c66bc26b85c68a4303c333301fcc250c69d9a8a566f3f17606",
+      "dataset_sha256": "eb7193272ce814f661240687b94da2914f580f0ffc1719e8bc9accdc44c1ab91"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "reused": false,
+      "rows": 359,
+      "archive_sha256": "7ee119627c67f758deb35e4048cb241b67e1b14367e38516ebff2be3ec168e05",
+      "dataset_sha256": "180edd61e254532156ae720ba3908ee5e5daa03d2f1e6ac32244dcff3cc00cfc"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "reused": false,
+      "rows": 414,
+      "archive_sha256": "2b3f8db8628016b99b9bc4bcdcb764721a342751858034a695b2fcc0f650fa93",
+      "dataset_sha256": "e4ce4da0a221e01119d8af4776f5ebdd432a8f32f0825a42ab9bb27a4f18c245"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "reused": false,
+      "rows": 554,
+      "archive_sha256": "97287771291d0baf2e5b8478775f9e969ae181bcf21aee02fed9b699e1d71131",
+      "dataset_sha256": "fc8d8c08c7d12f1cd4057bd9e5f522db57c49ac28d0fac14e55e71ee52066468"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "reused": false,
+      "rows": 870,
+      "archive_sha256": "e9e1a9e1df1108e3faef2e3b994a6a0803a3e6b7f6357645c2171f2ccb97ff6b",
+      "dataset_sha256": "6686c45a3f3e15c9e5a32158cc098809cba00dc0e28fbbe10bb5f2623bc30fb8"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "reused": false,
+      "rows": 378,
+      "archive_sha256": "70544be6aa0bcf8fabcb78231648df15d75cc1855f3022840fc23f32331ef179",
+      "dataset_sha256": "680872dc0389637b00fa33d90061f262586550067d0309da980973c631157b98"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "reused": false,
+      "rows": 371,
+      "archive_sha256": "448f69d6b68d75a44ab204b1cd82b2f9929434ab72b291cb014c8bc254e06f6c",
+      "dataset_sha256": "f6a6bb263a2ac0a29d2103c4937826771381591f29b8e3077027ebe0ff04fd7d"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "reused": false,
+      "rows": 505,
+      "archive_sha256": "f63641c1b2f777c190b5b7609a85513f8e1cdbf2620eabd54cdf1eaf09d15fac",
+      "dataset_sha256": "75349d129f5f7d11389653d7689b865c09224663b1a781d51705b9848a8c9f85"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "reused": false,
+      "rows": 583,
+      "archive_sha256": "5ea51faac47ca1bab57f2ae7b89098c1f43ce2d673820fe5d003f0080404a0dc",
+      "dataset_sha256": "38acad6abfc99845cbdd40b2933fa280503ad189a7dbd9dc1924a4993cb2360d"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "reused": false,
+      "rows": 165,
+      "archive_sha256": "31c19e117b30b87da20599be61019092cfd8254a3af0f0b5cbdb9e8ac0f5b758",
+      "dataset_sha256": "460a43886661e5b45a723357a3579594f44e0c8ef36cb9457a26eb1aa43815d7"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "reused": false,
+      "rows": 642,
+      "archive_sha256": "67895f5f13addf5b43d1d387677c483a173da2e57a8307c075bb207e982ae9c9",
+      "dataset_sha256": "dde5e264c32c097e296bf5011eec90ddf8b95fc61c56ec50b04445cadbaecf1c"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "reused": false,
+      "rows": 463,
+      "archive_sha256": "f78425c8581fb63a48ca100e3489cc555cdafe92ffac1f3498505c58ece32f00",
+      "dataset_sha256": "fd737460c398dc21d9360ac02183c742db8d0c83c16ebc884b10a7658ffd1a13"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "reused": false,
+      "rows": 556,
+      "archive_sha256": "9ab5a18f40bbd6ea3c167cc3704b7802e6a530ead20642a0d5df3ad23ce67792",
+      "dataset_sha256": "de219164e6b77feedc274a5575ef044c43f93504b4057bca97f0bb6a77d2bad0"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "reused": false,
+      "rows": 729,
+      "archive_sha256": "e97bd7359d59a257721797c01fb3576b266440657bff83237ebfc1b7d0b9851f",
+      "dataset_sha256": "06d3e64d025904bc39c532b0093f07c3082cc0644fe4fb2f34aad4ff3b205032"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "reused": false,
+      "rows": 801,
+      "archive_sha256": "bc5af8aa14fd780ca232fb6e829ae12f050e06cdb98eec5faa88a88fbfea675a",
+      "dataset_sha256": "82286b93c0b8fb625eaf7614ef58c8d9545b9eae70cf0dafcf18f9b8c88b6e87"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "reused": false,
+      "rows": 406,
+      "archive_sha256": "e56a92e78912f455eb37651a52e2012dbacf6508240a4ccce3ab2ed6a1260ce3",
+      "dataset_sha256": "356346d81cf12cbe05839b7eb9da54581aa8724279f28e5e938cfa82e7450e76"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "reused": false,
+      "rows": 311,
+      "archive_sha256": "25a162e2ab20ee5ab515a6def15a7894cd7197bddd556ae2730516553a353472",
+      "dataset_sha256": "c1b1432b00d243bfc1a1c1f83ac726a2ca8aa27e72461462b00678fdd99d6b30"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "reused": false,
+      "rows": 530,
+      "archive_sha256": "8c76ab7f2510080c1f44d0b30680a196bfd4cd493accb099764fb9fb853049bd",
+      "dataset_sha256": "d81976bb267b97b3621b45b06bfb61674db1094c3540f6e0ba6a0ca2745366c5"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "reused": false,
+      "rows": 626,
+      "archive_sha256": "0d5826eafa96dfbcd92fb5f5b0fe9d57f85777cf0374f64bdfd8a0fc7b5bfd9c",
+      "dataset_sha256": "a1acd95053438da37ba8bc8b267b1a4a986e7c2dcaf895f4213c58bf35661121"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "reused": false,
+      "rows": 129,
+      "archive_sha256": "616ab8c394eae3dc2f38e965eab6fd879871243fa3229a8f484f0c70be11a6ec",
+      "dataset_sha256": "2d8db47b1922ba64f79cd969c15446470864e06d3d4b302156fd377fd61018ad"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "reused": false,
+      "rows": 681,
+      "archive_sha256": "0e7fb02207148b18946b188c193e35c8dd26ada6c7c5d3ee8f784edbb39f19c3",
+      "dataset_sha256": "c74cba4832eb437e8e0c851cbe44a5899f5400ec2ce76bb84c375256b3b5680b"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "reused": false,
+      "rows": 473,
+      "archive_sha256": "8f52adf45fdc435e91c54472b9e57a96f59a8fbb779fad5c6b42d39bca15d194",
+      "dataset_sha256": "48a38a71852851b16685135ca2f45cab377d8e96b82e0beb1e567955a201810c"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "reused": false,
+      "rows": 523,
+      "archive_sha256": "a6b770f52b345a65ea92be800a230923a19a781a23d8694db914d789d772a546",
+      "dataset_sha256": "99c797024bd23ff1662c79b1c0fdba8f843b5a844f7b645a2d155410be1da7ee"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "reused": true,
+      "rows": 827,
+      "archive_sha256": "e15f8ee03b82c678ed3a72027b741bbfd128258855ac641c231f10ab13d5953d",
+      "dataset_sha256": "b9acf3e2f28c217a188d14a81fdffe4e0d21a895b4880dd5aaaf1ffb196e3006"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "reused": true,
+      "rows": 772,
+      "archive_sha256": "74aa12cef7c725a686e0e1acc8c2af450247d5f1d39b4be04a8217666f5e749c",
+      "dataset_sha256": "a3f3283935148cde656782800aed4477edab61f45d76c64e7144ad80ad189583"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "reused": true,
+      "rows": 363,
+      "archive_sha256": "bcdca130c78969e9e7af63346efd938fbde2d2e3cd65d58bcf83bfc974093731",
+      "dataset_sha256": "c5155820260f87d5adbc5a833c3e4fcdac46d4f5c64de9294712da51f5163fac"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "reused": true,
+      "rows": 300,
+      "archive_sha256": "184bcb62be2b6a0e264f8e0f4f2c02ab7b6f312a159ca2e45df2a3dec532b5f0",
+      "dataset_sha256": "ae2152690d8f0ce90411b6fec917227a40be9fb16560614d5f31ff309f95416b"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "reused": true,
+      "rows": 647,
+      "archive_sha256": "c6730d7178a87f68ca5e3f5ad8b30874b4e7df1cdab2a259edd8b2716810ce74",
+      "dataset_sha256": "3c8494f17db3e7a93b557b4ae7244762bb05cfde676ab4efd4722c0d39932b8b"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "reused": true,
+      "rows": 663,
+      "archive_sha256": "786aa2ba352e59d6fc908c98a4567f0f2e09300ab98871754b02bdc844c6d75c",
+      "dataset_sha256": "8095503e341da0d94bdd633d7961fe734759992eff84902a1cbe12583795dcaa"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "reused": true,
+      "rows": 45,
+      "archive_sha256": "1914a39054c33142acc3d7379c853ab5f61abec55c63773b3d6a12863fb94fd5",
+      "dataset_sha256": "6ea5f86ca532aa33d985830f19a83ded97c5311ba9c8fcdfa546ee6395eb9b24"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "reused": true,
+      "rows": 692,
+      "archive_sha256": "ca631c14c56449bee0286509bc277782a55a55c2e0d488fc757ad0a6df47d878",
+      "dataset_sha256": "181c29604ed7787987729f72f7b8e9cc4bf1f2561810fcad0cb05901a9c1afdf"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "reused": true,
+      "rows": 516,
+      "archive_sha256": "d97056eae8636dc4cb8e81ddd049b1b7734c2471eb735845d25a164f03e58ecc",
+      "dataset_sha256": "6214e2ade7292f069333f437fce7c42d0686d336abe08f312cab04cc6fe92d55"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "reused": true,
+      "rows": 447,
+      "archive_sha256": "ce766e73dd26732717a6348cd6e4a0036ff47b0d061ae1743c32adee34c8fb05",
+      "dataset_sha256": "6e47d8d4047cf43f1855af9a9a65c211e4a6a10a7b9b298a465366e84716f271"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "reused": false,
+      "rows": 679,
+      "archive_sha256": "7e94ab9eab47f9cebf62b1397096fa14b876ccfd8d270139530483d29451fe63",
+      "dataset_sha256": "868793f9a0bd038324d4b30df78d84d0a7b198334e068466b4d144ee08d70281"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "reused": false,
+      "rows": 876,
+      "archive_sha256": "0747bdae9033c184edf27977975ee658fa34d65af9824a158e01300f32f8eac7",
+      "dataset_sha256": "e3420aa90607f52a247d60616c4a8bf6518b3e47c659f188e0243b108eb29fce"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "reused": false,
+      "rows": 305,
+      "archive_sha256": "9fd3b1df73c25eef14c9d303861bf9c3c433a4c14985b3ec74687cc55000c20f",
+      "dataset_sha256": "42b431735e651224106ffda1a91042581650a7f4ec76dd70eff9976ad85cfe83"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "reused": false,
+      "rows": 227,
+      "archive_sha256": "ba966de684feb38ce7ebfa972a0e977c78e970b71537da9a4a3b8bf6465ead3c",
+      "dataset_sha256": "ba79aeb230e24d46d10f6cd4ed1c2dc70e097118b97097042b60a61ef87bf11e"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "reused": false,
+      "rows": 492,
+      "archive_sha256": "91e306401e29a3a2a82b6c80d7b508b61c7bacaea4396451ec2f7f87fb728dae",
+      "dataset_sha256": "4a86fb1dde9331bbb02f152124b95aa16faa46dd00cee13eaaa6c33099e00cd1"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "reused": false,
+      "rows": 586,
+      "archive_sha256": "0df4173f4ae8d2b9985e2d20e5aacb018a791becac3e38ca71d4ca464d240126",
+      "dataset_sha256": "dd2bda20bbafbb530817ac996cd9e50ede3985f856181d2ed82889e7ffbbb0cd"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "reused": false,
+      "rows": 70,
+      "archive_sha256": "8f0fbab9739afbfab7385a4be81993b8c385fb99925acbc215d6024483ab693f",
+      "dataset_sha256": "d84b09ae2bd402bcbd49a9cd3e30ec375981a4e139790b90223f82bcfd50b63f"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "reused": false,
+      "rows": 743,
+      "archive_sha256": "42ea363b48d48270865408956ffb75978c4d523dae2a3b3744badf7e4bb2a653",
+      "dataset_sha256": "9d9220a645fffb4f29c95132cb526fb787d12ce9299dd3f84691809839213507"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "reused": false,
+      "rows": 447,
+      "archive_sha256": "947100e12cd58ffe918dbd42b91a9145653736b93af1920b2f95eb4baa8cc896",
+      "dataset_sha256": "22b103f75a1691123e8a428410aeddc6634754c2639e2ccfa18a4a6d83caf0c1"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "reused": false,
+      "rows": 372,
+      "archive_sha256": "4a6f963978feb73a840597830982086086ee6b9a04a0da51d444a3ce6a993445",
+      "dataset_sha256": "93a3129464da4500ab3ae7d97ff50f28021801b910052ff5765a94c43081caaa"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "reused": false,
+      "rows": 568,
+      "archive_sha256": "10ad39aa7869d6751be39c87c5e4e0b43a4b93c19b12fa7ae5cd3277ebebfe3d",
+      "dataset_sha256": "1e92ae27f6fb83a6082ae80f3a79822d47305ec491aa707c8cf593d65bf3f220"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "reused": false,
+      "rows": 710,
+      "archive_sha256": "0ea743fe625591382312952e17ae4ade8808565b718f06d52df766992bcbd95b",
+      "dataset_sha256": "dc3544c7cfb9a47793ffc6e87ad30b00fb5eaaa41b966909640bc91761b33ad7"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "reused": false,
+      "rows": 163,
+      "archive_sha256": "7751e155bcd1b1e781f32ba891de6ccd29b47104ef003db7ed5635f2fd024465",
+      "dataset_sha256": "58b25d39b20fee553203f6449caea286d1c931f01368225efe2c1c1c28f4daf3"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "reused": false,
+      "rows": 389,
+      "archive_sha256": "c2ead0d6c650992e6175fa1cf843e91f5a2ffa6be859636001e3bb318d2bdd07",
+      "dataset_sha256": "6247ca73a060596d11f36a748f81a289ba31641d72ba0db8e83d6c1405669257"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "reused": false,
+      "rows": 571,
+      "archive_sha256": "ec7b82cc275b1df6e145f3c2924da7b811c71aa11c1227db15cf56e4df6e02ca",
+      "dataset_sha256": "0304b3f412e3a7c99baad53baaf43b65fe33644551d1923409b49fcc761ef42b"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "reused": false,
+      "rows": 545,
+      "archive_sha256": "6f6d4e32246950a5370bd4f9fa4ff293302ba4778dc65c5bbaf2d13be28e49d0",
+      "dataset_sha256": "e14975be25f1d9256f4e68aaa27e90e2d5e73a314023967b17d146c04b9b7fa2"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "reused": false,
+      "rows": 427,
+      "archive_sha256": "1c59b382085f76d9bda39e7287671e0424ab8ad52e41d407420dbf9bb7232552",
+      "dataset_sha256": "e9d35f850833f41c4b15f2c82f1eb11f48a6610de43f6ab28365d48eca734670"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "reused": false,
+      "rows": 713,
+      "archive_sha256": "70df780b29e620d3a3efdc19b2bed873a9cf810d654beff17f7a814b28474386",
+      "dataset_sha256": "9c2af89dee462d00d2caa919cf04f394c61a00e7c59a404d33b63fa089922791"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "reused": false,
+      "rows": 314,
+      "archive_sha256": "475f91b4ea425e6959e105909b2e7d7219fab9eff9bd2781f04135bf50efdf00",
+      "dataset_sha256": "1e8cd8f5d69aa8482b91c957172f0f0a86b7cd204dcbbdc77b9b9460c795ee1f"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "reused": false,
+      "rows": 283,
+      "archive_sha256": "59abcef254aa5ab922a56449450227f3cf85192bd1779de59920788ec3791914",
+      "dataset_sha256": "6add5048df2c21dfacc5e3c1887e9bc6d7e2f4f67daacf713ff641a96b5c485a"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-18",
+      "rc": 0,
+      "reused": false,
+      "rows": 670,
+      "archive_sha256": "fce0b18589ce6b14e5dd65fcdd3047a97b97fbd11b253e0bcd19b8d01c11f1a4",
+      "dataset_sha256": "5adf487f46e075e4dfa8b95d32d4e00b586816e3495ed4a7cfe1dd8f3d3800bd"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-18",
+      "rc": 0,
+      "reused": false,
+      "rows": 783,
+      "archive_sha256": "5cf87ce628b992005abc4c744aa8fe0e1c1266c02a868620193786360ff88acd",
+      "dataset_sha256": "5c276ec9fa295dbf052a22d618df2a3ffad05e419579b256a0191ccb85daa914"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-18",
+      "rc": 0,
+      "reused": false,
+      "rows": 191,
+      "archive_sha256": "5c791c4044c4295d331ce00ed7824c48c3857f0b35cded533a043677331b1a28",
+      "dataset_sha256": "40bb0de7d7b9dece47e97f1cad12065d640439f88c1d648d2b26a21cd895b631"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-18",
+      "rc": 0,
+      "reused": false,
+      "rows": 179,
+      "archive_sha256": "35a13e9a67c5fd80e25710018dc9c53424c3a542d10a1b7ec7e8667b5424410f",
+      "dataset_sha256": "3e7f687a6f5e7d4be3c60708b0ab70ba7ebb4ac9d8db8043dd40da2eb5111eb1"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-18",
+      "rc": 0,
+      "reused": false,
+      "rows": 454,
+      "archive_sha256": "b34f3ca79fc48b862b61c10867972553efd1d9d099b17cca6dc93f26190d4769",
+      "dataset_sha256": "9e42d4c9b85aead6ca80232501218f100688f666cb3f10ba969a981f14b52e2b"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-18",
+      "rc": 0,
+      "reused": false,
+      "rows": 449,
+      "archive_sha256": "8c3d9e7ab3abf87f21a7c0eae751eb98c63642a03ebd5a21010a7d7cc6f8d3e5",
+      "dataset_sha256": "5f8544e68c87b5a3b56753d9d477ff5e8cb4e56568de20c7795b3c9bd582eefc"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-18",
+      "rc": 0,
+      "reused": false,
+      "rows": 797,
+      "archive_sha256": "fce981480e8aaf91c0445dbc9cf1c1f28277a86a7e8b8904efd4fa9bf2e87cd9",
+      "dataset_sha256": "ceef1943efc639a1671b71cc44a1a037fd5014b345b5e1bcf52849175bf03eb7"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-18",
+      "rc": 0,
+      "reused": false,
+      "rows": 698,
+      "archive_sha256": "b65bb03a4d2f8f4f57ee7e0785fd4e8082a7dfa991d0a6dc8476a3bb1d1a043c",
+      "dataset_sha256": "62e2d3ccd6f81f28974d71d2ae1547859c1fbc824d56acccde02fb780eb88fc7"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-18",
+      "rc": 0,
+      "reused": false,
+      "rows": 315,
+      "archive_sha256": "f89275742f99deb2a049533b1aba6bf52ea0fc4203e1cca5cde90ff69b81d166",
+      "dataset_sha256": "a698e24545081817941a4f70146faded1cc75689b4d9335e5c81128e23b9870a"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-18",
+      "rc": 0,
+      "reused": false,
+      "rows": 319,
+      "archive_sha256": "2b1169fbe250ae37671b05747f2adcec80a313affc5309c2b96b46b62c23d456",
+      "dataset_sha256": "f4bf34ada1007e933d828b1c44b21f637d540e02930825bb650d4f0dcb2f97eb"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-19",
+      "rc": 0,
+      "retried": true,
+      "rows": 699,
+      "archive_sha256": "ceb0fbfe5611685d088404a61237737fb8fbd9485abda459ca653d0ee41625bd",
+      "dataset_sha256": "5906a6db9324c73ff71434356f42cf421d688d2f672a080ebd3b6fa5c675816b"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-19",
+      "rc": 0,
+      "reused": false,
+      "rows": 725,
+      "archive_sha256": "0f48b26948690112f8cd5e19e7b1b735ceb5319ed6520237f4efad78edd26bc1",
+      "dataset_sha256": "eff8d0dd0597bca9f759c19bfc390d70e9e23658e094220ac58fc823a9e4456b"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-19",
+      "rc": 0,
+      "reused": false,
+      "rows": 301,
+      "archive_sha256": "c37736a496be09925490833d608d8af69dda5bf570be1e70caea1c1d1edde290",
+      "dataset_sha256": "6e714a8b5a771a0ab4468f15967b062b217be67efe210e63807544244b092b28"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-19",
+      "rc": 0,
+      "reused": false,
+      "rows": 186,
+      "archive_sha256": "2bce367897ab8c35a92ef69c017999f5105236fa933583d31d478e4dcd639d84",
+      "dataset_sha256": "a320b092026b070388d54c802754d7011d1fd32c728625ad2bb18e0da70ab7c6"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-19",
+      "rc": 0,
+      "reused": false,
+      "rows": 575,
+      "archive_sha256": "73a4f91985eae84f2877dec0d352889532c387e8818ec2c98bbf4b959e107531",
+      "dataset_sha256": "e0d23d3cb82cdf2498d7b6c8653d7d4f07317a5fd2b527978041db62b47ba384"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-19",
+      "rc": 0,
+      "reused": false,
+      "rows": 517,
+      "archive_sha256": "7a362a3abac3a37a8acc92877743c61f2703ba8ddb301475c5aef29ba411f593",
+      "dataset_sha256": "db86417bc6cbbcdd542257eedc286259aaff89fe43fdd23f135ec0e69b24fd80"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-19",
+      "rc": 0,
+      "reused": false,
+      "rows": 763,
+      "archive_sha256": "1af48dc95c6a7dc7922698c5e92a66eb21109d32d46eb193cfcd26ffc750c9c8",
+      "dataset_sha256": "9d4f1f37a5e7dd9b1e6c3daaf4f6f5454eb48aa8d8c484ae9512ddf908667df3"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-19",
+      "rc": 0,
+      "reused": false,
+      "rows": 718,
+      "archive_sha256": "4d73712062f887be7886f5760f1a1f8a1719e14c82fd220e7cb7e0aedd4d8e4c",
+      "dataset_sha256": "ddb59b4632d74fd701666d2685611f2ecb028ed0e5444b0f517a226de352bf44"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-19",
+      "rc": 0,
+      "reused": false,
+      "rows": 378,
+      "archive_sha256": "7872a529af3d2967d79c22cbd95e6ef79df662a4da52a3c9f6b1adc5d0300254",
+      "dataset_sha256": "7137e587cca0efe3a1ef16e6ada056d6008c9771f2cf11da831d6fb28d01a3b5"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-19",
+      "rc": 0,
+      "reused": false,
+      "rows": 662,
+      "archive_sha256": "f6bc09ec3d81f8ca3b65e5c2ba3b2115d9fceac58f583c67818016f3b7b62740",
+      "dataset_sha256": "806202946536c454a333357572dc4d40d9895c70080c8d2bae45ff7e1e4de056"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-20",
+      "rc": 0,
+      "reused": false,
+      "rows": 754,
+      "archive_sha256": "e7a722375bec25646af96388a426d2b71ef116cd379688a6cb6f144daff17b42",
+      "dataset_sha256": "deb8bfc89ee5f858a9e261c15df12255ebfbaec2fda989a6fb6cb40a2f2f487e"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-20",
+      "rc": 0,
+      "reused": false,
+      "rows": 611,
+      "archive_sha256": "9c6740ea57a25f84fedc575fffc02822af5c5cff3e0f48739fe85c124c026bb8",
+      "dataset_sha256": "7e2434c4436fed0b5531b7c7669bce24a28a98b8baa4d45eef9e955ad2a58214"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-20",
+      "rc": 0,
+      "reused": false,
+      "rows": 689,
+      "archive_sha256": "0ef77d521bd1619fc56a1f418d3ab14c91b5176286de06570be9e32c2ff79828",
+      "dataset_sha256": "ba3926c229310522131bf785626b9c6c684c27973bae5f4472fdadc4f46feec5"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-20",
+      "rc": 0,
+      "reused": false,
+      "rows": 508,
+      "archive_sha256": "440aa1352e3bab02dff1423573a1d64bdb91de756cb053b83c7e4fac576d4648",
+      "dataset_sha256": "76837d74d63fe1f76a1f73ed6d1c194d88f7d9b39b64171cbe9497039ab98f03"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-20",
+      "rc": 0,
+      "reused": false,
+      "rows": 586,
+      "archive_sha256": "7630a87682fc41eb77f792323d2ff82df0f28354db0b83a036a3b3642019fa8e",
+      "dataset_sha256": "1150b368250c2d5582da0f799ba56422a44a0f2927838c008f7e65e14ad99657"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-20",
+      "rc": 0,
+      "reused": false,
+      "rows": 617,
+      "archive_sha256": "e50a8804fd20dd42b003e3a547a500878dd749994b993ac2a6fd096f54d99d4d",
+      "dataset_sha256": "2f823a27c5be05bf1012e78c69b4cdbbcfc66cc04db8fc2f8e8aaadde31a11cb"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-20",
+      "rc": 0,
+      "reused": false,
+      "rows": 774,
+      "archive_sha256": "a7d38d19b5fce882cd101520e135d047e69d8b3b4a764738c9843c336e40a669",
+      "dataset_sha256": "26bb631ef9d5792c205f399c0a2f66eae5b233bc1e9a3767b1ce8e78787a2597"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-20",
+      "rc": 0,
+      "retried": true,
+      "rows": 691,
+      "archive_sha256": "44cfd5c06dd1c0e3f3302ec4275430d04f728c3a6717fc85196d2a4ebe5bb9d1",
+      "dataset_sha256": "f032c2a911539a2d6093e072f22b5f846b198fd5100f07ae6062bfb4747e30d1"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-20",
+      "rc": 0,
+      "reused": false,
+      "rows": 496,
+      "archive_sha256": "d0798f6316ada6e06502d70c1407dc61a97cdbf4fc074b423c0203e0ff3a530d",
+      "dataset_sha256": "199df8fb0b0c1634fc2ae0f788cf57ab63fb1478236f8fb90e01e8059c03c05a"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-20",
+      "rc": 0,
+      "reused": false,
+      "rows": 407,
+      "archive_sha256": "8e91a4bee1bd36a00d2b2ae895a42a24fe8a37de8dd08ce9fe661010260853ee",
+      "dataset_sha256": "585bdfd3741ea760c52eba185db91b10e6344daeeb6a62d52b6bb955e97d8d28"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-21",
+      "rc": 0,
+      "reused": true,
+      "rows": 693,
+      "archive_sha256": "03f0ce8d49717a7309a89d86e7462231f71a29cb059742491a5bef1cbd5b9617",
+      "dataset_sha256": "c281317fc576790dc035cb588f7a910784b6c96e87c086790762f22d4743f281"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-21",
+      "rc": 0,
+      "reused": true,
+      "rows": 726,
+      "archive_sha256": "63165bf1434b8140234ad8054aa567c90239c0e5545192b7378272acb3b9e3be",
+      "dataset_sha256": "7d7f50b301a0b2ed1be9221b2ad794c0d41486416ceb8a0b9c109f0f65de9019"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-21",
+      "rc": 0,
+      "reused": true,
+      "rows": 746,
+      "archive_sha256": "c37d711440d024b63362f6abf4e4af79fa12e602345d5c1c9f900a436d8f4aee",
+      "dataset_sha256": "9b3e5014abc83b0f03b71d90af657c265bae6dff32f3df76341bc3af00a62989"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-21",
+      "rc": 0,
+      "reused": true,
+      "rows": 547,
+      "archive_sha256": "50bea1d9a924d9a3e440381b500d3564d83782da1975a60036464b784930b45f",
+      "dataset_sha256": "6c176ab1f7bac34fa4ca13be9a3d2fd99df2991aa73a8dd4a887fcfc5f152da3"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-21",
+      "rc": 0,
+      "reused": true,
+      "rows": 711,
+      "archive_sha256": "d0b842570ff7e6416c48c84a1e41fae06ebb7737be51d11c5865c27900654860",
+      "dataset_sha256": "09267c3c32374c75c543f614a3ec1f1a8bd47f583aae163d0b6b333d21de8aaa"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-21",
+      "rc": 0,
+      "reused": true,
+      "rows": 520,
+      "archive_sha256": "0348e88ec809d45f5740c91299f1a23b2f7e62a00e1c2766ef9170102069acff",
+      "dataset_sha256": "14188bb776c479859eb9a37dee67eeb6b8eba14908f44d040739be1681afc24d"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-21",
+      "rc": 0,
+      "reused": true,
+      "rows": 408,
+      "archive_sha256": "0db75fe25a52f5966150328800063c85c610d3d6b57e6892e242ec8580787dee",
+      "dataset_sha256": "5dafb7c6c41140e52a1f06787b758ca790577238ab9bdba74bab4754d5587026"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-21",
+      "rc": 0,
+      "reused": true,
+      "rows": 798,
+      "archive_sha256": "d2b74d5176a4d93805b5a9fb5d1d004f0c7a669a399c9c596a6dd428832f85e4",
+      "dataset_sha256": "ffbafd3eb295477cf4f49e85ecb24213ac8979d226c6dd5d869d12065c1ebc8e"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-21",
+      "rc": 0,
+      "reused": true,
+      "rows": 505,
+      "archive_sha256": "26c09277ce6171d803d4dcd2590ee9e89d0cad103ebf17a4ef46ff1d051b9ffd",
+      "dataset_sha256": "1d85efa9bf1a6fb595dc71c1f6248e954c7245fe6f984ed66628255053584d93"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-21",
+      "rc": 0,
+      "reused": true,
+      "rows": 464,
+      "archive_sha256": "9f39670f10ae1be6d995fe4acb1ab0d4c19578f5310ef953229f973764fd0f33",
+      "dataset_sha256": "7c6407a5fbd8c5417e3acb8020513b8b300312a6c3d2862acea3f18293a952de"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-22",
+      "rc": 0,
+      "retried": true,
+      "rows": 561,
+      "archive_sha256": "ce4c2f247e84608eb20537533ab1ded6a6582cade9b15d5558f3eb9123140a05",
+      "dataset_sha256": "ab738f12b4bdf342d7f4dd4b9e21a1bd235307f8e894ee6b38ae5c66d0644c81"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-22",
+      "rc": 0,
+      "reused": false,
+      "rows": 793,
+      "archive_sha256": "7b29861fcfa989bcc9573a71a0d659ad0fdff94292cfcc590e183b07467b151f",
+      "dataset_sha256": "398079392b4c76ff6a9b2bc8946865b7c0536cd0135742f951e8e59604b0cca8"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-22",
+      "rc": 0,
+      "reused": false,
+      "rows": 836,
+      "archive_sha256": "ced742fef716d02ff06ed6025f77ae3a4e74791068cc89bfb2cdb296c208af2c",
+      "dataset_sha256": "954604c80583de38daf5477a7233f6ade75584fa2488906b7019bfd88a1b0a15"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-22",
+      "rc": 0,
+      "reused": false,
+      "rows": 606,
+      "archive_sha256": "5904334e39f03d97afc63496fc772ff6e3c5df137cf96b9476db8984f969b154",
+      "dataset_sha256": "208bf32b8e39add4327885605cdb7a3a32b7256b911537f9edbd14c7b2bd7483"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-22",
+      "rc": 0,
+      "reused": false,
+      "rows": 509,
+      "archive_sha256": "09b6970019c9a62c5b029e9063f8b4c2e6b352777f1f228c1fe7461573a1ef83",
+      "dataset_sha256": "fc160f4054ee9071bc2682c09b4b0b813c4f897d7d75390593c999e2aa476518"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-22",
+      "rc": 0,
+      "reused": false,
+      "rows": 353,
+      "archive_sha256": "bcfef7e6803908e2ce9ac2d8ea4614cbdb2f05fbd182cc74bf02b3a9d1b183d0",
+      "dataset_sha256": "c811dda50e7dd7e46c047b1db7cf197acf2b10f32cb9d4cdf2b7b936e6fe2412"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-22",
+      "rc": 0,
+      "reused": false,
+      "rows": 388,
+      "archive_sha256": "ede8ad381120b1fe1f4c5bf9c9fcce9c425c460158b7618699b9acd6704a6be2",
+      "dataset_sha256": "4fd42f3e868106b21b55b65601899ede4a4078a38302857c8bd37a125a74e8f8"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-22",
+      "rc": 0,
+      "reused": false,
+      "rows": 753,
+      "archive_sha256": "75ddbc82236e6d64474226514854333fd4ed45c2ea57d1392f85d97480cf23ca",
+      "dataset_sha256": "b200234b91957660098d18627c2dec4fa511aa672baf5ab12496bf86fa48989a"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-22",
+      "rc": 0,
+      "reused": false,
+      "rows": 279,
+      "archive_sha256": "dd90b670e48a907311e4cfb7134b9a779f78762893007965264e5353a4cd21bf",
+      "dataset_sha256": "8e0b8d1f85cf0d3ca9f8bcac26d30c42c7550c269f878b5b2bd3620b80c33771"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-22",
+      "rc": 0,
+      "reused": false,
+      "rows": 412,
+      "archive_sha256": "2f6b25a9e6d0eb689f689c6415b64cbfbb5933fec6416e89972f6f46ad6fd7df",
+      "dataset_sha256": "b7f44b2e43fec1346314a57009059bfb02f5a6a08dc355ee5db8ee07489113dd"
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-23",
+      "rc": 0,
+      "reused": false,
+      "rows": 676,
+      "archive_sha256": "7840e2d2dd466d3ffdc30412686758a79b246aaec4ed8cf143ff88de1d22da26",
+      "dataset_sha256": "bd3490712fe3f53853e04179ce4bf017f43342fa77bff15c7188318abd05ae6f"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-23",
+      "rc": 0,
+      "reused": false,
+      "rows": 659,
+      "archive_sha256": "ad12bbaaed30f607710fd2fd1cc45c75e343103583fc29333cebacef1f0baa62",
+      "dataset_sha256": "1745ee3d6fe17200c7dac3996936367332a8851dfe0b4af9e3c63fa57b3c1790"
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-23",
+      "rc": 0,
+      "reused": false,
+      "rows": 599,
+      "archive_sha256": "fcb175173e33e62fe3df1689fd51272b13af76065d72322ef3583c1574cc5338",
+      "dataset_sha256": "08a107f21e273a894a22d45da56349d81a089adf58f524391941a496c543c02e"
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-23",
+      "rc": 0,
+      "reused": false,
+      "rows": 576,
+      "archive_sha256": "1c5a29f5fe359ef64a48269745463432e6551a5fa0265cb7ae08da98bd9dd150",
+      "dataset_sha256": "ba85c7c911a6141016b0a4536abaca96d45065fed9c0fb00f5de1869bdacff97"
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-23",
+      "rc": 0,
+      "reused": false,
+      "rows": 440,
+      "archive_sha256": "395b43397fcebf749adb5195521618bea58d615889a1089dec07cc59c7a6259c",
+      "dataset_sha256": "814dbef247a0fbf3f9225f3e88b6bcf0fddbfe4e8390bb3caff08ac9bffe1e0a"
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-23",
+      "rc": 0,
+      "reused": false,
+      "rows": 429,
+      "archive_sha256": "d54b71b1f83b33ba0e272a05198d54589c46d5b95ffd62183f0d2517cf68960c",
+      "dataset_sha256": "e8f7998129ed7abd7af4179235d68708e349ba3b9b60275f0caad4c3829884e3"
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-23",
+      "rc": 0,
+      "reused": false,
+      "rows": 294,
+      "archive_sha256": "6160bea5fa527ab31ca845e64dba2205badcbe0e4bb18dae033fbf872bd8c2d0",
+      "dataset_sha256": "938f09bd0dbc1dc31b136063a69dfdc622feb0f330dfdfe2868dccd31777fd8b"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-23",
+      "rc": 0,
+      "reused": false,
+      "rows": 559,
+      "archive_sha256": "24300e313d686c8c77f27abeb2dc7a215fe862c2f3861989f18a2796207264db",
+      "dataset_sha256": "eca1b88f905fc51fcba95c5e5e15d2c65531be70072cbf8876d6fb8a4d130ee6"
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-23",
+      "rc": 0,
+      "reused": false,
+      "rows": 479,
+      "archive_sha256": "737223c5fe70f11b6b26d0355f1beaf8c69b9844fda506756d1e59b8595b6a0c",
+      "dataset_sha256": "dbfe07cbe0d3a1486a83a6d1a9b64ca5a1c78ed1c4d095c15d7b67d1cd71d46e"
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-23",
+      "rc": 0,
+      "reused": false,
+      "rows": 427,
+      "archive_sha256": "9aab625c118fab1d1bf81b33f84d4dd88375fbec6bfca45efc66fae0f4bf0b02",
+      "dataset_sha256": "e27c3eb7f634722e7fbce03041a205c5de81eabeeef52c3c6167f3398493ccd5"
+    }
+  ],
+  "order_authorized": false
+}

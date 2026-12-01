@@ -88,3 +88,7 @@ binance1-pro/
     ├── trades.log
     ├── errors.log
     └── system.log
+
+## Research checkpoint — 2026-12-01 (V5.10)
+
+Live trading is paused. See [research checkpoint](research/checkpoints/20261201_v510/README.md) and [research configuration](config/research_checkpoint_v1.json). The unified stack launcher refuses startup while the research pause marker exists.

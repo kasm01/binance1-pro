@@ -1,0 +1,282 @@
+{
+  "scope": "single development day chronological split, 16m purge and 61m embargo; later BASE label uses future only as target; no independent validation",
+  "mid": 1794743520000,
+  "features": [
+    "ret1",
+    "ret3",
+    "ret5",
+    "ret15",
+    "ret30",
+    "ret45",
+    "flow1",
+    "flow3",
+    "flow5",
+    "flow15",
+    "flow30",
+    "flow45",
+    "prep_score",
+    "volume5",
+    "break_noise",
+    "prior5_noise",
+    "flow_delta",
+    "volume1",
+    "noise",
+    "seconds",
+    "micro_ret",
+    "micro_flow",
+    "ret_noise",
+    "elapsed_observed"
+  ],
+  "models": [
+    {
+      "direction": "LONG",
+      "regime": -1,
+      "train": 1211,
+      "eval": 1031,
+      "auc": 0.738294938070291,
+      "logloss": 0.5419157537209556,
+      "baseline_logloss": 0.6272987206242345,
+      "base_rate": 0.3181377303588749,
+      "all_roi": {
+        "n": 911,
+        "mean": -0.21248237399430786,
+        "stress": -0.37248237399430784,
+        "wins": 474
+      },
+      "thresholds": [
+        {
+          "q": 0.8,
+          "cut": 0.5572676597637685,
+          "candidates": 152,
+          "later_rate": 0.5328947368421053,
+          "roi": {
+            "n": 147,
+            "mean": -0.13562573970380432,
+            "stress": -0.29562573970380435,
+            "wins": 83
+          }
+        },
+        {
+          "q": 0.9,
+          "cut": 0.6400365583413653,
+          "candidates": 68,
+          "later_rate": 0.5441176470588235,
+          "roi": {
+            "n": 66,
+            "mean": -0.12750616332683967,
+            "stress": -0.28750616332683965,
+            "wins": 39
+          }
+        },
+        {
+          "q": 0.95,
+          "cut": 0.6980780558938698,
+          "candidates": 30,
+          "later_rate": 0.6333333333333333,
+          "roi": {
+            "n": 28,
+            "mean": 0.053635165377308225,
+            "stress": -0.10636483462269178,
+            "wins": 20
+          }
+        }
+      ],
+      "roi_rmse": 0.6506941015333462,
+      "roi_baseline_rmse": 0.6263340140595598,
+      "pred_positive": {
+        "n": 6,
+        "mean": -0.295735015600978,
+        "stress": -0.45573501560097796,
+        "wins": 3
+      }
+    },
+    {
+      "direction": "LONG",
+      "regime": 1,
+      "train": 1284,
+      "eval": 1177,
+      "auc": 0.7677594097319511,
+      "logloss": 0.5403253158502375,
+      "baseline_logloss": 0.657902510525919,
+      "base_rate": 0.3653355989804588,
+      "all_roi": {
+        "n": 1056,
+        "mean": -0.27286257921395307,
+        "stress": -0.4328625792139531,
+        "wins": 515
+      },
+      "thresholds": [
+        {
+          "q": 0.8,
+          "cut": 0.5844730322398997,
+          "candidates": 162,
+          "later_rate": 0.6419753086419753,
+          "roi": {
+            "n": 156,
+            "mean": -0.3399431576462483,
+            "stress": -0.4999431576462483,
+            "wins": 69
+          }
+        },
+        {
+          "q": 0.9,
+          "cut": 0.654330004697499,
+          "candidates": 65,
+          "later_rate": 0.6461538461538462,
+          "roi": {
+            "n": 63,
+            "mean": -0.38512232359303317,
+            "stress": -0.5451223235930331,
+            "wins": 28
+          }
+        },
+        {
+          "q": 0.95,
+          "cut": 0.6900349496290846,
+          "candidates": 36,
+          "later_rate": 0.6388888888888888,
+          "roi": {
+            "n": 34,
+            "mean": -0.3536454628449257,
+            "stress": -0.5136454628449257,
+            "wins": 17
+          }
+        }
+      ],
+      "roi_rmse": 0.6962270645889509,
+      "roi_baseline_rmse": 0.6861207498989038,
+      "pred_positive": {
+        "n": 0,
+        "mean": null,
+        "stress": null,
+        "wins": 0
+      }
+    },
+    {
+      "direction": "SHORT",
+      "regime": -1,
+      "train": 1218,
+      "eval": 1090,
+      "auc": 0.7585336578908992,
+      "logloss": 0.5380472308964367,
+      "baseline_logloss": 0.6484021359311237,
+      "base_rate": 0.3422018348623853,
+      "all_roi": {
+        "n": 961,
+        "mean": -0.27677066780168097,
+        "stress": -0.43677066780168095,
+        "wins": 469
+      },
+      "thresholds": [
+        {
+          "q": 0.8,
+          "cut": 0.6252632027618892,
+          "candidates": 93,
+          "later_rate": 0.6129032258064516,
+          "roi": {
+            "n": 91,
+            "mean": -0.1806907685069217,
+            "stress": -0.3406907685069217,
+            "wins": 53
+          }
+        },
+        {
+          "q": 0.9,
+          "cut": 0.6823601593282271,
+          "candidates": 46,
+          "later_rate": 0.5652173913043478,
+          "roi": {
+            "n": 46,
+            "mean": -0.2906484273110277,
+            "stress": -0.4506484273110277,
+            "wins": 24
+          }
+        },
+        {
+          "q": 0.95,
+          "cut": 0.7138702510099476,
+          "candidates": 23,
+          "later_rate": 0.5652173913043478,
+          "roi": {
+            "n": 23,
+            "mean": -0.28424804414624033,
+            "stress": -0.4442480441462403,
+            "wins": 12
+          }
+        }
+      ],
+      "roi_rmse": 0.6916544578105563,
+      "roi_baseline_rmse": 0.6746301414807043,
+      "pred_positive": {
+        "n": 0,
+        "mean": null,
+        "stress": null,
+        "wins": 0
+      }
+    },
+    {
+      "direction": "SHORT",
+      "regime": 1,
+      "train": 1087,
+      "eval": 974,
+      "auc": 0.7419147163523442,
+      "logloss": 0.5471339370474769,
+      "baseline_logloss": 0.6387325512617196,
+      "base_rate": 0.3347022587268994,
+      "all_roi": {
+        "n": 848,
+        "mean": -0.3233262376439871,
+        "stress": -0.4833262376439871,
+        "wins": 357
+      },
+      "thresholds": [
+        {
+          "q": 0.8,
+          "cut": 0.5500809535945334,
+          "candidates": 153,
+          "later_rate": 0.5359477124183006,
+          "roi": {
+            "n": 147,
+            "mean": -0.3525682028453213,
+            "stress": -0.5125682028453213,
+            "wins": 63
+          }
+        },
+        {
+          "q": 0.9,
+          "cut": 0.6252330477950049,
+          "candidates": 47,
+          "later_rate": 0.574468085106383,
+          "roi": {
+            "n": 47,
+            "mean": -0.26038969817531166,
+            "stress": -0.4203896981753117,
+            "wins": 24
+          }
+        },
+        {
+          "q": 0.95,
+          "cut": 0.6704396097230629,
+          "candidates": 15,
+          "later_rate": 0.4666666666666667,
+          "roi": {
+            "n": 15,
+            "mean": -0.18720086501776453,
+            "stress": -0.34720086501776454,
+            "wins": 9
+          }
+        }
+      ],
+      "roi_rmse": 0.6638097857737405,
+      "roi_baseline_rmse": 0.6544561005227906,
+      "pred_positive": {
+        "n": 3,
+        "mean": -0.32296188605382353,
+        "stress": -0.4829618860538235,
+        "wins": 1
+      }
+    }
+  ],
+  "test_used": false,
+  "order_authorized": false
+}

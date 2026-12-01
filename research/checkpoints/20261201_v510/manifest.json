@@ -1,0 +1,166 @@
+{
+  "scope": "public-market synthetic research outputs; raw datasets and private account/operational records remain local",
+  "reports": [
+    {
+      "original": "research/results/BINANCE1_V5_NINE_RESEARCH_CLOSURE_V1.json",
+      "original_sha256": "f53b9bb6a439d44068d22ad33458418462a55d0431178ee96c59aacd83d1a36a",
+      "archived": "BINANCE1_V5_NINE_RESEARCH_CLOSURE_V1.json",
+      "archived_sha256": "c89b9981d8f527b4886e7b0fc1fcbad4af445fcd8ca669fe8d09e9e7f5edbe30",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/BINANCE1_V56_COMBINED_GATE_AUDIT_V1.json",
+      "original_sha256": "18e69dfaa1df806c6742812649f2daa35f999eabcd7038f530a6cfac380577b2",
+      "archived": "BINANCE1_V56_COMBINED_GATE_AUDIT_V1.json",
+      "archived_sha256": "952bf58d4ca93cc0fef7a4aeec46f7bde7dad30f189f94fd194b050ead934c8e",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/BINANCE1_V561_BARRIER_EV_V1.json",
+      "original_sha256": "ac0e81ea26ca0242e8134adcb76aceeee72f604be77100628f466c37ab0ceaec",
+      "archived": "BINANCE1_V561_BARRIER_EV_V1.json",
+      "archived_sha256": "7cb52e172ad7cf9cb587c722f0457b7c775d24dfdbea64ada745424cb6ef41ed",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/BINANCE1_V562_PREPARATION_V1.json",
+      "original_sha256": "9f159d34f506e5aec4eb768a686c24838c56d1bedda4daab9490c53f35371573",
+      "archived": "BINANCE1_V562_PREPARATION_V1.json",
+      "archived_sha256": "731b55ddd01a50cc2ae391706455c930790da88aede0a6151648ecd36f2fa542",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/BINANCE1_V572_PROGRESSION_V1.json",
+      "original_sha256": "bb03295abb717e19ac46f5a0a60463670dde4399c5da81d160e27fb3d7771618",
+      "archived": "BINANCE1_V572_PROGRESSION_V1.json",
+      "archived_sha256": "cd887e20f79db5185877d51281120fa5bb60ca4d9068a217efba65f255db45c8",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/BINANCE1_V572_EARLY_SELECTION_V1.json",
+      "original_sha256": "c73820b99a39312127236545cf0ca0370aa444e8f500bacaaac9b31b1dd1ad40",
+      "archived": "BINANCE1_V572_EARLY_SELECTION_V1.json",
+      "archived_sha256": "deabecd4e1d8db99feefc901ee16dbdc08ee1c8eee43609c9409987f8f2e2cc6",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/BINANCE1_V574_FLOW_MODELS_V1.json",
+      "original_sha256": "1aa6b15f993e4fa4ec32a66bfa7ce39bf32d6adf0135e9720c5086277942580c",
+      "archived": "BINANCE1_V574_FLOW_MODELS_V1.json",
+      "archived_sha256": "82762d16c302f04de85d0693ff34af32f16362a36a1532947d584d896ed11c67",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/BINANCE1_FINAL_SCALP_PORTFOLIO_V1.json",
+      "original_sha256": "93507bbb4cc28e62a94acc7f68e0611b42ecb5e709d7f80e5792557055544d38",
+      "archived": "BINANCE1_FINAL_SCALP_PORTFOLIO_V1.json",
+      "archived_sha256": "f6631aca6c7176f6a8763095469fda8ab3bd809490052221baa3e2bd71337231",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/BINANCE1_STRICT_SNIPER_PORTFOLIO_V1.json",
+      "original_sha256": "c0067038f64b3cecdc275688dceecba04be1432bece1022926a1ba0521d2ed51",
+      "archived": "BINANCE1_STRICT_SNIPER_PORTFOLIO_V1.json",
+      "archived_sha256": "4cd2413b1c64389c7e1401120fe1305db757a3929403e5e31ee5ac6e25eea2bf",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/BINANCE1_STRICT_SELECTED_EXITS_V1.json",
+      "original_sha256": "5eb2e1a395b8f564ab206cc38d01d090443db22dcd7a0bb5913199114eea5a5a",
+      "archived": "BINANCE1_STRICT_SELECTED_EXITS_V1.json",
+      "archived_sha256": "5eb2e1a395b8f564ab206cc38d01d090443db22dcd7a0bb5913199114eea5a5a",
+      "full_copy": true
+    },
+    {
+      "original": "research/results/BINANCE1_STRICT_FIXED_TP035_V1.json",
+      "original_sha256": "08b605a54491e00a56e90e3cd897f6565cf2677acffe0c259df4f2b9050f7f36",
+      "archived": "BINANCE1_STRICT_FIXED_TP035_V1.json",
+      "archived_sha256": "08b605a54491e00a56e90e3cd897f6565cf2677acffe0c259df4f2b9050f7f36",
+      "full_copy": true
+    },
+    {
+      "original": "research/results/fixed_tp035_sixday_v1/summary.json",
+      "original_sha256": "f7fb244f2f1ac5747f9f9ea0fbe6f7fa4b40b9c5d7c45a869404475bfd2522c8",
+      "archived": "fixed_tp035_sixday_v1__summary.json",
+      "archived_sha256": "f7fb244f2f1ac5747f9f9ea0fbe6f7fa4b40b9c5d7c45a869404475bfd2522c8",
+      "full_copy": true
+    },
+    {
+      "original": "research/results/balanced_protection_v1/summary.json",
+      "original_sha256": "5316811fa6a005529865318a2b2e99c9f8d46ac270082c08cb2f898ed659319d",
+      "archived": "balanced_protection_v1__summary.json",
+      "archived_sha256": "5316811fa6a005529865318a2b2e99c9f8d46ac270082c08cb2f898ed659319d",
+      "full_copy": true
+    },
+    {
+      "original": "research/results/micro_sniper_early_v3/summary_v3.json",
+      "original_sha256": "ccd800bb410db486905a663244112eebc6467a58cb7d8980ac1a1a9ab8dd01cb",
+      "archived": "micro_sniper_early_v3__summary_v3.json",
+      "archived_sha256": "c14d54671e61f6ef8afe9b376099b8030fcc372ce00e612a52fb75605d32be49",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/micro_sniper_flow_dynamics_v1/summary_v1.json",
+      "original_sha256": "37fea70972bbe68e6cbab9483686f9b5189b1199f617be7daa7168471d91591e",
+      "archived": "micro_sniper_flow_dynamics_v1__summary_v1.json",
+      "archived_sha256": "0f5e86a375cc226647b671a6bceaeb154755b29254d7ae3495f1dc7659795c69",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/scalp_dynamic_profit_v3/summary_v3.json",
+      "original_sha256": "1ac71296673d72f5fd9aa075dbfd8030fc06a0579264d4dfc5a0c6a40cd1413c",
+      "archived": "scalp_dynamic_profit_v3__summary_v3.json",
+      "archived_sha256": "85595983ce6f97dc90c1aa92e255fc729e9f051f486597fbe40a8cded54a0fc9",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/micro_sniper_v2_compare/summary_v1.json",
+      "original_sha256": "1e9a649e85f78ef3c8e7af0cc73a79015fbebe4fbfec6ae6707e6577b94ee7ec",
+      "archived": "micro_sniper_v2_compare__summary_v1.json",
+      "archived_sha256": "8b6cc8d798b4659418579e52ffc8c2a6224263eb36dfd422dfe4b31f614ae7e7",
+      "full_copy": false
+    },
+    {
+      "original": "research/results/fixed_tp035_sixday_v1/frozen_config.json",
+      "original_sha256": "7e03d6df7c8de694e71b741bad89de75d643af32376bdd7a263b7debfb42fb68",
+      "archived": "fixed_tp035_sixday_v1__frozen_config.json",
+      "archived_sha256": "7e03d6df7c8de694e71b741bad89de75d643af32376bdd7a263b7debfb42fb68",
+      "full_copy": true
+    },
+    {
+      "original": "research/results/fixed_tp035_sixday_v1/batch_status.json",
+      "original_sha256": "7df8db4548525997eea27322772188a209ebf24a852e65609b0c1d3158c93629",
+      "archived": "fixed_tp035_sixday_v1__batch_status.json",
+      "archived_sha256": "7df8db4548525997eea27322772188a209ebf24a852e65609b0c1d3158c93629",
+      "full_copy": true
+    },
+    {
+      "original": "research/results/balanced_protection_v1/config.json",
+      "original_sha256": "8eb42e2382eb94469272ea601ee47559ea90367c2e11d04ae7933eaff43196cf",
+      "archived": "balanced_protection_v1__config.json",
+      "archived_sha256": "8eb42e2382eb94469272ea601ee47559ea90367c2e11d04ae7933eaff43196cf",
+      "full_copy": true
+    },
+    {
+      "original": "research/results/balanced_protection_v1/status.json",
+      "original_sha256": "6903ad26c2d43d7babc23ab33705aaccd810c839f4d731c9f0e1da68d3e11b7e",
+      "archived": "balanced_protection_v1__status.json",
+      "archived_sha256": "6903ad26c2d43d7babc23ab33705aaccd810c839f4d731c9f0e1da68d3e11b7e",
+      "full_copy": true
+    },
+    {
+      "original": "research/results/scalp_archive_dataset_v2/full_batch_status_v2.json",
+      "original_sha256": "5811fb9784bd1b98e44d082a9cf509e9ab55bbb8e34b02d67b1270d234caaad6",
+      "archived": "scalp_archive_dataset_v2__full_batch_status_v2.json",
+      "archived_sha256": "5811fb9784bd1b98e44d082a9cf509e9ab55bbb8e34b02d67b1270d234caaad6",
+      "full_copy": true
+    },
+    {
+      "original": "research/results/scalp_net_roi_dataset_v1/batch_status.json",
+      "original_sha256": "3d8b79f3466c72901b6b21cfd6c54631a113327c5192c52a7e8924cebe02497d",
+      "archived": "scalp_net_roi_dataset_v1__batch_status.json",
+      "archived_sha256": "3d8b79f3466c72901b6b21cfd6c54631a113327c5192c52a7e8924cebe02497d",
+      "full_copy": true
+    }
+  ]
+}

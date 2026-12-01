@@ -1,0 +1,4690 @@
+{
+  "expected": 250,
+  "source_snapshot": 310,
+  "completed": 250,
+  "results": [
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "rows": 8,
+      "payoff_sha256": "e34c41296f563ad37c58b4db7fe7dfd1c5188975055d76b7bb4c7fdc304a2a88",
+      "counts": {
+        "P1:UNAVAILABLE": 8,
+        "P2:UNAVAILABLE": 7,
+        "P3:UNAVAILABLE": 7,
+        "P4:UNAVAILABLE": 4,
+        "P5:UNAVAILABLE": 4,
+        "P2:MEASURED": 1,
+        "P3:MEASURED": 1,
+        "P4:MEASURED": 4,
+        "P5:MEASURED": 4
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "rows": 113,
+      "payoff_sha256": "5abb29c0e829348e7f0b81b941c6fb1a31bb3585954e60cf360c8e375f095bfd",
+      "counts": {
+        "P1:MEASURED": 104,
+        "P2:MEASURED": 101,
+        "P3:MEASURED": 100,
+        "P4:MEASURED": 104,
+        "P5:MEASURED": 102,
+        "P2:UNAVAILABLE": 12,
+        "P3:UNAVAILABLE": 13,
+        "P4:UNAVAILABLE": 9,
+        "P5:UNAVAILABLE": 11,
+        "P1:UNAVAILABLE": 9
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "rows": 34,
+      "payoff_sha256": "6460d20b591524c49f533135a22007fc4c6c94fab4b4ea2e361f78c86da2b31d",
+      "counts": {
+        "P1:UNAVAILABLE": 21,
+        "P2:MEASURED": 14,
+        "P3:MEASURED": 13,
+        "P4:MEASURED": 17,
+        "P5:MEASURED": 23,
+        "P2:UNAVAILABLE": 20,
+        "P3:UNAVAILABLE": 21,
+        "P4:UNAVAILABLE": 17,
+        "P5:UNAVAILABLE": 11,
+        "P1:MEASURED": 13
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "rows": 6,
+      "payoff_sha256": "90b55159e64fde3f8af29f5ae4082ad81e3a8162948222fb6f0e8d0841f45684",
+      "counts": {
+        "P1:MEASURED": 5,
+        "P2:MEASURED": 5,
+        "P3:MEASURED": 5,
+        "P4:UNAVAILABLE": 3,
+        "P5:MEASURED": 4,
+        "P5:UNAVAILABLE": 2,
+        "P4:MEASURED": 3,
+        "P1:UNAVAILABLE": 1,
+        "P2:UNAVAILABLE": 1,
+        "P3:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "rows": 9,
+      "payoff_sha256": "a51683cfe8e2ccfae60113a230b611372ab203e1ab345ec5b99739158894eccc",
+      "counts": {
+        "P1:MEASURED": 8,
+        "P2:MEASURED": 7,
+        "P3:MEASURED": 7,
+        "P4:MEASURED": 6,
+        "P5:MEASURED": 7,
+        "P4:UNAVAILABLE": 3,
+        "P1:UNAVAILABLE": 1,
+        "P5:UNAVAILABLE": 2,
+        "P2:UNAVAILABLE": 2,
+        "P3:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "rows": 18,
+      "payoff_sha256": "19287644b155668c49dbf424caf1f496244fbf90662ef7cf82ba606488b6e832",
+      "counts": {
+        "P1:MEASURED": 17,
+        "P2:UNAVAILABLE": 4,
+        "P3:UNAVAILABLE": 4,
+        "P4:MEASURED": 15,
+        "P5:UNAVAILABLE": 1,
+        "P2:MEASURED": 14,
+        "P3:MEASURED": 14,
+        "P5:MEASURED": 17,
+        "P4:UNAVAILABLE": 3,
+        "P1:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "rows": 20,
+      "payoff_sha256": "23b6351bb44e17fd783b86a5a5afab91ed83f70d18a77712164a45efff704efd",
+      "counts": {
+        "P1:UNAVAILABLE": 17,
+        "P2:UNAVAILABLE": 18,
+        "P3:UNAVAILABLE": 18,
+        "P4:UNAVAILABLE": 15,
+        "P5:UNAVAILABLE": 18,
+        "P1:MEASURED": 3,
+        "P4:MEASURED": 5,
+        "P5:MEASURED": 2,
+        "P2:MEASURED": 2,
+        "P3:MEASURED": 2
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "rows": 73,
+      "payoff_sha256": "85e06f75d9719378556cd3a845ed5f26591816791560ec82cc80669357b4d776",
+      "counts": {
+        "P1:MEASURED": 72,
+        "P2:MEASURED": 71,
+        "P3:MEASURED": 71,
+        "P4:MEASURED": 71,
+        "P5:MEASURED": 71,
+        "P4:UNAVAILABLE": 2,
+        "P2:UNAVAILABLE": 2,
+        "P3:UNAVAILABLE": 2,
+        "P1:UNAVAILABLE": 1,
+        "P5:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "rows": 30,
+      "payoff_sha256": "2856c1cd97868d1e2b60b7f58b4c37621820b788b2b60f9c201300cd33e81247",
+      "counts": {
+        "P1:MEASURED": 21,
+        "P2:MEASURED": 22,
+        "P3:MEASURED": 22,
+        "P4:MEASURED": 22,
+        "P5:MEASURED": 21,
+        "P2:UNAVAILABLE": 8,
+        "P3:UNAVAILABLE": 8,
+        "P5:UNAVAILABLE": 9,
+        "P4:UNAVAILABLE": 8,
+        "P1:UNAVAILABLE": 9
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-24",
+      "rc": 0,
+      "rows": 95,
+      "payoff_sha256": "1ff67c095fd645a869671bb83cb752be62a45a533eb517f77798e42121cc7a68",
+      "counts": {
+        "P1:MEASURED": 89,
+        "P2:MEASURED": 88,
+        "P3:MEASURED": 87,
+        "P4:MEASURED": 87,
+        "P5:MEASURED": 89,
+        "P3:UNAVAILABLE": 8,
+        "P2:UNAVAILABLE": 7,
+        "P1:UNAVAILABLE": 6,
+        "P4:UNAVAILABLE": 8,
+        "P5:UNAVAILABLE": 6
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "rows": 82,
+      "payoff_sha256": "cee33e5d91a9db748a41902e307298b513b66b6689e727a164070c2dc68a3c1e",
+      "counts": {
+        "P1:UNAVAILABLE": 49,
+        "P2:UNAVAILABLE": 51,
+        "P3:UNAVAILABLE": 54,
+        "P4:UNAVAILABLE": 59,
+        "P5:UNAVAILABLE": 52,
+        "P1:MEASURED": 33,
+        "P5:MEASURED": 30,
+        "P4:MEASURED": 23,
+        "P2:MEASURED": 31,
+        "P3:MEASURED": 28
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "rows": 922,
+      "payoff_sha256": "3b178c21d415df43d1afb232c6eca617c4ba5f2f2e1dd48834f471fa79331418",
+      "counts": {
+        "P1:MEASURED": 860,
+        "P2:MEASURED": 859,
+        "P3:MEASURED": 861,
+        "P4:MEASURED": 870,
+        "P5:MEASURED": 869,
+        "P1:UNAVAILABLE": 62,
+        "P5:UNAVAILABLE": 53,
+        "P4:UNAVAILABLE": 52,
+        "P2:UNAVAILABLE": 63,
+        "P3:UNAVAILABLE": 61
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "rows": 612,
+      "payoff_sha256": "d0dbcf6cd194309bc9df6b40587f451f51c7ceb579a800c7b3bfc11946bdfcc5",
+      "counts": {
+        "P1:MEASURED": 424,
+        "P2:MEASURED": 440,
+        "P3:MEASURED": 436,
+        "P4:UNAVAILABLE": 178,
+        "P5:MEASURED": 435,
+        "P4:MEASURED": 434,
+        "P2:UNAVAILABLE": 172,
+        "P3:UNAVAILABLE": 176,
+        "P1:UNAVAILABLE": 188,
+        "P5:UNAVAILABLE": 177
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "rows": 195,
+      "payoff_sha256": "540b5287ac8bf48110eb8d895723467c348d70631499ac493d182ea70f0a5856",
+      "counts": {
+        "P1:UNAVAILABLE": 92,
+        "P2:MEASURED": 97,
+        "P3:MEASURED": 98,
+        "P4:MEASURED": 111,
+        "P5:MEASURED": 104,
+        "P5:UNAVAILABLE": 91,
+        "P1:MEASURED": 103,
+        "P2:UNAVAILABLE": 98,
+        "P3:UNAVAILABLE": 97,
+        "P4:UNAVAILABLE": 84
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "rows": 308,
+      "payoff_sha256": "5f176a1d877753720eef82edf338219555df74e60f2d2680f63226c536c7f588",
+      "counts": {
+        "P1:MEASURED": 277,
+        "P2:MEASURED": 270,
+        "P3:MEASURED": 272,
+        "P4:MEASURED": 271,
+        "P5:MEASURED": 279,
+        "P5:UNAVAILABLE": 29,
+        "P2:UNAVAILABLE": 38,
+        "P3:UNAVAILABLE": 36,
+        "P4:UNAVAILABLE": 37,
+        "P1:UNAVAILABLE": 31
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "rows": 377,
+      "payoff_sha256": "f096fda721b3ac3c0ca345f847a81055875af2e6fe8e2f228938e652c7985067",
+      "counts": {
+        "P1:MEASURED": 355,
+        "P2:MEASURED": 355,
+        "P3:MEASURED": 356,
+        "P4:MEASURED": 354,
+        "P5:MEASURED": 358,
+        "P1:UNAVAILABLE": 22,
+        "P2:UNAVAILABLE": 22,
+        "P3:UNAVAILABLE": 21,
+        "P4:UNAVAILABLE": 23,
+        "P5:UNAVAILABLE": 19
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "rows": 135,
+      "payoff_sha256": "67695739bc27f39f2e7bd4906d1e6bb288d2f585f5df2aac3ebadae7ae879473",
+      "counts": {
+        "P1:MEASURED": 48,
+        "P2:UNAVAILABLE": 86,
+        "P3:UNAVAILABLE": 87,
+        "P4:MEASURED": 48,
+        "P5:MEASURED": 47,
+        "P1:UNAVAILABLE": 87,
+        "P2:MEASURED": 49,
+        "P3:MEASURED": 48,
+        "P4:UNAVAILABLE": 87,
+        "P5:UNAVAILABLE": 88
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "rows": 626,
+      "payoff_sha256": "e1752bb6dcacd7e3aba6eced8c954847c46d2490ac94796a5d753b4a88d1d8ca",
+      "counts": {
+        "P1:MEASURED": 609,
+        "P2:MEASURED": 612,
+        "P3:MEASURED": 611,
+        "P4:MEASURED": 611,
+        "P5:MEASURED": 609,
+        "P1:UNAVAILABLE": 17,
+        "P5:UNAVAILABLE": 17,
+        "P2:UNAVAILABLE": 14,
+        "P3:UNAVAILABLE": 15,
+        "P4:UNAVAILABLE": 15
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "rows": 441,
+      "payoff_sha256": "4adb4bbfe6aa092709e4f1c7ee63cfb1bad7d513787c040030837f2a0dfb27b6",
+      "counts": {
+        "P1:MEASURED": 427,
+        "P2:MEASURED": 422,
+        "P3:MEASURED": 422,
+        "P4:MEASURED": 423,
+        "P5:MEASURED": 422,
+        "P4:UNAVAILABLE": 18,
+        "P1:UNAVAILABLE": 14,
+        "P2:UNAVAILABLE": 19,
+        "P3:UNAVAILABLE": 19,
+        "P5:UNAVAILABLE": 19
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-25",
+      "rc": 0,
+      "rows": 773,
+      "payoff_sha256": "579594af9b7a810efe091cf8a860cb810bf409b1f584da76235c6577f101c4a7",
+      "counts": {
+        "P1:MEASURED": 773,
+        "P2:MEASURED": 771,
+        "P3:MEASURED": 771,
+        "P4:MEASURED": 769,
+        "P5:MEASURED": 771,
+        "P4:UNAVAILABLE": 4,
+        "P2:UNAVAILABLE": 2,
+        "P3:UNAVAILABLE": 2,
+        "P5:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "rows": 142,
+      "payoff_sha256": "8369dddf74aed7af8dcecfec02a29c3b4940dfe31f83699347485e442f65eded",
+      "counts": {
+        "P1:UNAVAILABLE": 100,
+        "P2:UNAVAILABLE": 94,
+        "P3:UNAVAILABLE": 94,
+        "P4:UNAVAILABLE": 99,
+        "P5:MEASURED": 42,
+        "P1:MEASURED": 42,
+        "P2:MEASURED": 48,
+        "P4:MEASURED": 43,
+        "P5:UNAVAILABLE": 100,
+        "P3:MEASURED": 48
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "rows": 915,
+      "payoff_sha256": "3a4eaff77d1e4c13f8aa4b82d620ec6e0ec265a44679656abc3e179b61da0c24",
+      "counts": {
+        "P1:MEASURED": 897,
+        "P2:MEASURED": 899,
+        "P3:MEASURED": 898,
+        "P4:MEASURED": 903,
+        "P5:MEASURED": 902,
+        "P1:UNAVAILABLE": 18,
+        "P2:UNAVAILABLE": 16,
+        "P3:UNAVAILABLE": 17,
+        "P4:UNAVAILABLE": 12,
+        "P5:UNAVAILABLE": 13
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "rows": 585,
+      "payoff_sha256": "746b2f92df551f80f6619093e38e9aadc2dac99decb2e392336be99f80d72d8f",
+      "counts": {
+        "P1:UNAVAILABLE": 176,
+        "P2:MEASURED": 409,
+        "P3:MEASURED": 402,
+        "P4:MEASURED": 390,
+        "P5:MEASURED": 413,
+        "P1:MEASURED": 409,
+        "P4:UNAVAILABLE": 195,
+        "P2:UNAVAILABLE": 176,
+        "P3:UNAVAILABLE": 183,
+        "P5:UNAVAILABLE": 172
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "rows": 217,
+      "payoff_sha256": "b87fbfc32279f6813d6c035b04534761a0a1042ecb1dc76982dcb9f31f616d5f",
+      "counts": {
+        "P1:MEASURED": 109,
+        "P2:MEASURED": 115,
+        "P3:MEASURED": 110,
+        "P4:MEASURED": 118,
+        "P5:MEASURED": 108,
+        "P1:UNAVAILABLE": 108,
+        "P4:UNAVAILABLE": 99,
+        "P5:UNAVAILABLE": 109,
+        "P2:UNAVAILABLE": 102,
+        "P3:UNAVAILABLE": 107
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "rows": 460,
+      "payoff_sha256": "94f2ced7b09b6517c5da1178b7656098a99ecb302cc1571f66a7b4f82e51fbfb",
+      "counts": {
+        "P1:MEASURED": 437,
+        "P2:MEASURED": 435,
+        "P3:MEASURED": 434,
+        "P4:MEASURED": 436,
+        "P5:MEASURED": 435,
+        "P4:UNAVAILABLE": 24,
+        "P5:UNAVAILABLE": 25,
+        "P1:UNAVAILABLE": 23,
+        "P2:UNAVAILABLE": 25,
+        "P3:UNAVAILABLE": 26
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "rows": 456,
+      "payoff_sha256": "b5995287478341e7cfb0edf78de0e5eaf635218fc02d3d345c5ebb291e7f0fbd",
+      "counts": {
+        "P1:MEASURED": 447,
+        "P2:MEASURED": 448,
+        "P3:MEASURED": 446,
+        "P4:MEASURED": 447,
+        "P5:MEASURED": 447,
+        "P5:UNAVAILABLE": 9,
+        "P2:UNAVAILABLE": 8,
+        "P3:UNAVAILABLE": 10,
+        "P1:UNAVAILABLE": 9,
+        "P4:UNAVAILABLE": 9
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "rows": 154,
+      "payoff_sha256": "2ebe1d05cfd993c1e7a131ecc0d5255bc6b9b7fb76fcc9155f794f624fa35b4e",
+      "counts": {
+        "P1:UNAVAILABLE": 92,
+        "P2:UNAVAILABLE": 101,
+        "P3:UNAVAILABLE": 99,
+        "P4:UNAVAILABLE": 94,
+        "P5:UNAVAILABLE": 102,
+        "P2:MEASURED": 53,
+        "P3:MEASURED": 55,
+        "P4:MEASURED": 60,
+        "P5:MEASURED": 52,
+        "P1:MEASURED": 62
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "rows": 549,
+      "payoff_sha256": "6e30896f106ce8073aec52ebf389c76b0fbab489f8b1cf123b8627f03536e6b0",
+      "counts": {
+        "P1:MEASURED": 524,
+        "P2:MEASURED": 533,
+        "P3:MEASURED": 531,
+        "P4:MEASURED": 521,
+        "P5:MEASURED": 528,
+        "P2:UNAVAILABLE": 16,
+        "P3:UNAVAILABLE": 18,
+        "P1:UNAVAILABLE": 25,
+        "P4:UNAVAILABLE": 28,
+        "P5:UNAVAILABLE": 21
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "rows": 641,
+      "payoff_sha256": "7a7c386352c62a1f009b7aedaeb2e1015872b3ea07552907ce8e011ee0ae1c6f",
+      "counts": {
+        "P1:MEASURED": 639,
+        "P2:MEASURED": 637,
+        "P3:MEASURED": 637,
+        "P4:MEASURED": 635,
+        "P5:MEASURED": 639,
+        "P4:UNAVAILABLE": 6,
+        "P1:UNAVAILABLE": 2,
+        "P2:UNAVAILABLE": 4,
+        "P3:UNAVAILABLE": 4,
+        "P5:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-26",
+      "rc": 0,
+      "rows": 666,
+      "payoff_sha256": "090c3fa8e3dd55d4e3f400a750d8f25f32cdc3eaf0b3874d244a0d9bbec08e7d",
+      "counts": {
+        "P1:MEASURED": 666,
+        "P2:MEASURED": 664,
+        "P3:MEASURED": 664,
+        "P4:MEASURED": 666,
+        "P5:MEASURED": 665,
+        "P2:UNAVAILABLE": 2,
+        "P3:UNAVAILABLE": 2,
+        "P5:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "rows": 109,
+      "payoff_sha256": "2ff2b3912d89bcfde4acfc1741af4d8f9e77bb167915134cb53c833b989613bf",
+      "counts": {
+        "P1:UNAVAILABLE": 78,
+        "P2:MEASURED": 29,
+        "P3:MEASURED": 30,
+        "P4:UNAVAILABLE": 73,
+        "P5:MEASURED": 33,
+        "P2:UNAVAILABLE": 80,
+        "P3:UNAVAILABLE": 79,
+        "P5:UNAVAILABLE": 76,
+        "P1:MEASURED": 31,
+        "P4:MEASURED": 36
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "rows": 842,
+      "payoff_sha256": "f1c46d97a7253c571453769e8dee0db92f9b80a807419b0951f9b5af22b09391",
+      "counts": {
+        "P1:MEASURED": 801,
+        "P2:UNAVAILABLE": 36,
+        "P3:UNAVAILABLE": 40,
+        "P4:UNAVAILABLE": 33,
+        "P5:UNAVAILABLE": 40,
+        "P1:UNAVAILABLE": 41,
+        "P2:MEASURED": 806,
+        "P3:MEASURED": 802,
+        "P4:MEASURED": 809,
+        "P5:MEASURED": 802
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "rows": 415,
+      "payoff_sha256": "dfcc158437064b4f93a3376028ff4388d893534dafbe5101d78c4283e9c38d0a",
+      "counts": {
+        "P1:MEASURED": 244,
+        "P2:UNAVAILABLE": 177,
+        "P3:UNAVAILABLE": 179,
+        "P4:UNAVAILABLE": 188,
+        "P5:UNAVAILABLE": 179,
+        "P2:MEASURED": 238,
+        "P3:MEASURED": 236,
+        "P4:MEASURED": 227,
+        "P5:MEASURED": 236,
+        "P1:UNAVAILABLE": 171
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "rows": 344,
+      "payoff_sha256": "9e1b2dd87ac0a12d4b4f12b6a575b302fb4c328c3c457a43e14e31bc866f2917",
+      "counts": {
+        "P1:UNAVAILABLE": 112,
+        "P2:UNAVAILABLE": 117,
+        "P3:UNAVAILABLE": 114,
+        "P4:UNAVAILABLE": 110,
+        "P5:UNAVAILABLE": 109,
+        "P1:MEASURED": 232,
+        "P2:MEASURED": 227,
+        "P3:MEASURED": 230,
+        "P4:MEASURED": 234,
+        "P5:MEASURED": 235
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "rows": 350,
+      "payoff_sha256": "0f2d657912dfb466348c865893a1ca12da3369563f008df4b0d89e58dd96b933",
+      "counts": {
+        "P1:MEASURED": 321,
+        "P2:UNAVAILABLE": 29,
+        "P3:UNAVAILABLE": 31,
+        "P4:UNAVAILABLE": 30,
+        "P5:UNAVAILABLE": 22,
+        "P2:MEASURED": 321,
+        "P3:MEASURED": 319,
+        "P4:MEASURED": 320,
+        "P5:MEASURED": 328,
+        "P1:UNAVAILABLE": 29
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "rows": 398,
+      "payoff_sha256": "e1f91490ae5e372a3c5f7f58ac5b3412c46b64e1baec16804061b9b3aaeaaa74",
+      "counts": {
+        "P1:MEASURED": 389,
+        "P2:UNAVAILABLE": 23,
+        "P3:UNAVAILABLE": 24,
+        "P4:UNAVAILABLE": 13,
+        "P5:UNAVAILABLE": 14,
+        "P2:MEASURED": 375,
+        "P3:MEASURED": 374,
+        "P4:MEASURED": 385,
+        "P5:MEASURED": 384,
+        "P1:UNAVAILABLE": 9
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "rows": 127,
+      "payoff_sha256": "e0532b59ca45b12fe13253efa10e0a4174a661b787c7cda55ae8ed61a63be973",
+      "counts": {
+        "P1:UNAVAILABLE": 104,
+        "P2:UNAVAILABLE": 92,
+        "P3:UNAVAILABLE": 87,
+        "P4:UNAVAILABLE": 100,
+        "P5:UNAVAILABLE": 95,
+        "P3:MEASURED": 40,
+        "P1:MEASURED": 23,
+        "P2:MEASURED": 35,
+        "P5:MEASURED": 32,
+        "P4:MEASURED": 27
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "rows": 561,
+      "payoff_sha256": "50cf79844698fbd09b515f7358b7e082244d9bf7ded2a7ee3d2d95b795ab73f7",
+      "counts": {
+        "P1:UNAVAILABLE": 15,
+        "P2:UNAVAILABLE": 20,
+        "P3:UNAVAILABLE": 22,
+        "P4:UNAVAILABLE": 17,
+        "P5:UNAVAILABLE": 18,
+        "P1:MEASURED": 546,
+        "P2:MEASURED": 541,
+        "P3:MEASURED": 539,
+        "P4:MEASURED": 544,
+        "P5:MEASURED": 543
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "rows": 510,
+      "payoff_sha256": "e4062245410fd792183de5620b38ec367c5c0a8e4891b65d55962d56dd00c3b1",
+      "counts": {
+        "P1:MEASURED": 497,
+        "P2:MEASURED": 498,
+        "P3:MEASURED": 498,
+        "P4:MEASURED": 499,
+        "P5:MEASURED": 492,
+        "P5:UNAVAILABLE": 18,
+        "P1:UNAVAILABLE": 13,
+        "P2:UNAVAILABLE": 12,
+        "P3:UNAVAILABLE": 12,
+        "P4:UNAVAILABLE": 11
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-27",
+      "rc": 0,
+      "rows": 685,
+      "payoff_sha256": "ed490cf95716d88788228e2943b461da03dd4c68c135b52b8b881dfa215b7fba",
+      "counts": {
+        "P1:MEASURED": 682,
+        "P2:UNAVAILABLE": 3,
+        "P3:UNAVAILABLE": 3,
+        "P4:UNAVAILABLE": 4,
+        "P5:UNAVAILABLE": 4,
+        "P2:MEASURED": 682,
+        "P3:MEASURED": 682,
+        "P4:MEASURED": 681,
+        "P5:MEASURED": 681,
+        "P1:UNAVAILABLE": 3
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "rows": 136,
+      "payoff_sha256": "0adb96ab3fcd53c144c2ec0cc3ae0bdb1f0b1cec8ee772a58c4e1e1adb8e72b0",
+      "counts": {
+        "P1:UNAVAILABLE": 93,
+        "P2:UNAVAILABLE": 96,
+        "P3:UNAVAILABLE": 93,
+        "P4:UNAVAILABLE": 92,
+        "P5:UNAVAILABLE": 93,
+        "P1:MEASURED": 43,
+        "P4:MEASURED": 44,
+        "P5:MEASURED": 43,
+        "P2:MEASURED": 40,
+        "P3:MEASURED": 43
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "rows": 862,
+      "payoff_sha256": "8536015109acc352bcf1ac7e6f883f0360f85a0d5dd0c970a1a2274b99983fe8",
+      "counts": {
+        "P1:MEASURED": 781,
+        "P2:MEASURED": 775,
+        "P3:MEASURED": 774,
+        "P4:MEASURED": 775,
+        "P5:UNAVAILABLE": 80,
+        "P5:MEASURED": 782,
+        "P1:UNAVAILABLE": 81,
+        "P2:UNAVAILABLE": 87,
+        "P3:UNAVAILABLE": 88,
+        "P4:UNAVAILABLE": 87
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "rows": 296,
+      "payoff_sha256": "7ad1021dc162beaf14855fd8607b8bceefdb03a20304f290db11bd3a907c14b2",
+      "counts": {
+        "P1:MEASURED": 135,
+        "P2:MEASURED": 119,
+        "P3:MEASURED": 121,
+        "P4:MEASURED": 113,
+        "P5:MEASURED": 133,
+        "P1:UNAVAILABLE": 161,
+        "P5:UNAVAILABLE": 163,
+        "P2:UNAVAILABLE": 177,
+        "P3:UNAVAILABLE": 175,
+        "P4:UNAVAILABLE": 183
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "rows": 179,
+      "payoff_sha256": "0ddbd6c7cd4abef3357c7f13f76f83999d5ff8fdbc4b7e6263c2aaf1b55cb936",
+      "counts": {
+        "P1:MEASURED": 100,
+        "P2:UNAVAILABLE": 101,
+        "P3:UNAVAILABLE": 101,
+        "P4:MEASURED": 87,
+        "P5:MEASURED": 89,
+        "P1:UNAVAILABLE": 79,
+        "P4:UNAVAILABLE": 92,
+        "P5:UNAVAILABLE": 90,
+        "P2:MEASURED": 78,
+        "P3:MEASURED": 78
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "rows": 433,
+      "payoff_sha256": "06344cac02e69b38f88770879ad1676864b162e94a8876c446a16bde835ad48d",
+      "counts": {
+        "P1:MEASURED": 415,
+        "P2:MEASURED": 408,
+        "P3:MEASURED": 407,
+        "P4:MEASURED": 414,
+        "P5:UNAVAILABLE": 27,
+        "P5:MEASURED": 406,
+        "P2:UNAVAILABLE": 25,
+        "P3:UNAVAILABLE": 26,
+        "P1:UNAVAILABLE": 18,
+        "P4:UNAVAILABLE": 19
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "rows": 346,
+      "payoff_sha256": "d6094b7de8602ebd417cd56a9e3897875c51735f4cf64e6302b06e2918b53ccb",
+      "counts": {
+        "P1:MEASURED": 331,
+        "P2:MEASURED": 331,
+        "P3:MEASURED": 331,
+        "P4:MEASURED": 331,
+        "P5:MEASURED": 335,
+        "P1:UNAVAILABLE": 15,
+        "P5:UNAVAILABLE": 11,
+        "P2:UNAVAILABLE": 15,
+        "P3:UNAVAILABLE": 15,
+        "P4:UNAVAILABLE": 15
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "rows": 125,
+      "payoff_sha256": "48c50a3e1d28093b6048cba44a6fca2ef8a3070b68ee8981d79dcdeaec20d004",
+      "counts": {
+        "P1:UNAVAILABLE": 87,
+        "P2:UNAVAILABLE": 85,
+        "P3:UNAVAILABLE": 85,
+        "P4:UNAVAILABLE": 81,
+        "P5:MEASURED": 42,
+        "P5:UNAVAILABLE": 83,
+        "P1:MEASURED": 38,
+        "P2:MEASURED": 40,
+        "P3:MEASURED": 40,
+        "P4:MEASURED": 44
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "rows": 761,
+      "payoff_sha256": "07db9f9705a986d317084db5e77e75e56d08e047c69aef68a33c50875374e0cd",
+      "counts": {
+        "P1:MEASURED": 760,
+        "P2:MEASURED": 759,
+        "P3:MEASURED": 759,
+        "P4:MEASURED": 759,
+        "P5:MEASURED": 759,
+        "P1:UNAVAILABLE": 1,
+        "P4:UNAVAILABLE": 2,
+        "P2:UNAVAILABLE": 2,
+        "P3:UNAVAILABLE": 2,
+        "P5:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "rows": 382,
+      "payoff_sha256": "c0b7d71360747f33906fb6f1c1d9b5b8ff3ee5b5a46930753ac99d81eb8b0d12",
+      "counts": {
+        "P1:MEASURED": 372,
+        "P2:MEASURED": 368,
+        "P3:MEASURED": 368,
+        "P4:MEASURED": 373,
+        "P5:MEASURED": 363,
+        "P1:UNAVAILABLE": 10,
+        "P5:UNAVAILABLE": 19,
+        "P2:UNAVAILABLE": 14,
+        "P3:UNAVAILABLE": 14,
+        "P4:UNAVAILABLE": 9
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-28",
+      "rc": 0,
+      "rows": 685,
+      "payoff_sha256": "2120d99a4781388ea26166984ce373aee721de6080c8331dbf45990c22a03929",
+      "counts": {
+        "P1:MEASURED": 678,
+        "P2:MEASURED": 679,
+        "P3:MEASURED": 679,
+        "P4:MEASURED": 681,
+        "P5:MEASURED": 680,
+        "P2:UNAVAILABLE": 6,
+        "P3:UNAVAILABLE": 6,
+        "P5:UNAVAILABLE": 5,
+        "P4:UNAVAILABLE": 4,
+        "P1:UNAVAILABLE": 7
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "rows": 303,
+      "payoff_sha256": "53bbc76a0363007adcca95ec093b458d4083965cbe42a9097316d7a2c826917c",
+      "counts": {
+        "P1:UNAVAILABLE": 133,
+        "P2:UNAVAILABLE": 144,
+        "P3:UNAVAILABLE": 139,
+        "P4:UNAVAILABLE": 142,
+        "P5:UNAVAILABLE": 151,
+        "P1:MEASURED": 170,
+        "P2:MEASURED": 159,
+        "P3:MEASURED": 164,
+        "P4:MEASURED": 161,
+        "P5:MEASURED": 152
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "rows": 778,
+      "payoff_sha256": "eacdc960ac860e430661d20dfcd1aae571beb4963c2e85ec12f61b124ec15785",
+      "counts": {
+        "P1:MEASURED": 654,
+        "P2:MEASURED": 665,
+        "P3:MEASURED": 665,
+        "P4:MEASURED": 672,
+        "P5:UNAVAILABLE": 95,
+        "P5:MEASURED": 683,
+        "P1:UNAVAILABLE": 124,
+        "P2:UNAVAILABLE": 113,
+        "P3:UNAVAILABLE": 113,
+        "P4:UNAVAILABLE": 106
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "rows": 286,
+      "payoff_sha256": "cdcdbf2826ce592b5e449c5e0b35872c8f1cfdc6c408cc298a4ea932f008eb39",
+      "counts": {
+        "P1:MEASURED": 114,
+        "P2:UNAVAILABLE": 179,
+        "P3:UNAVAILABLE": 179,
+        "P4:MEASURED": 113,
+        "P5:MEASURED": 113,
+        "P1:UNAVAILABLE": 172,
+        "P4:UNAVAILABLE": 173,
+        "P5:UNAVAILABLE": 173,
+        "P2:MEASURED": 107,
+        "P3:MEASURED": 107
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "rows": 274,
+      "payoff_sha256": "e61b7af113d4dec33b11ccd785066800232c467b8187fa6d85806e647adc311c",
+      "counts": {
+        "P1:MEASURED": 174,
+        "P2:MEASURED": 179,
+        "P3:MEASURED": 177,
+        "P4:MEASURED": 168,
+        "P5:MEASURED": 180,
+        "P2:UNAVAILABLE": 95,
+        "P3:UNAVAILABLE": 97,
+        "P4:UNAVAILABLE": 106,
+        "P5:UNAVAILABLE": 94,
+        "P1:UNAVAILABLE": 100
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "rows": 480,
+      "payoff_sha256": "afbe89741c9f8ae6b12b9c22af3d57eca3f9e359dfd21fbc3a3f55106cd6f383",
+      "counts": {
+        "P1:MEASURED": 459,
+        "P2:MEASURED": 464,
+        "P3:MEASURED": 464,
+        "P4:MEASURED": 461,
+        "P5:MEASURED": 467,
+        "P5:UNAVAILABLE": 13,
+        "P2:UNAVAILABLE": 16,
+        "P3:UNAVAILABLE": 16,
+        "P1:UNAVAILABLE": 21,
+        "P4:UNAVAILABLE": 19
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "rows": 530,
+      "payoff_sha256": "0056a5ed1b04908153745e7d5ec5eec74dd5533c20742edde6e2dbf3b51ce47e",
+      "counts": {
+        "P1:MEASURED": 526,
+        "P2:MEASURED": 527,
+        "P3:MEASURED": 527,
+        "P4:MEASURED": 527,
+        "P5:MEASURED": 526,
+        "P1:UNAVAILABLE": 4,
+        "P2:UNAVAILABLE": 3,
+        "P3:UNAVAILABLE": 3,
+        "P4:UNAVAILABLE": 3,
+        "P5:UNAVAILABLE": 4
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "rows": 128,
+      "payoff_sha256": "ab0f166338c0ea44e637412fddd7464637f7780ebfa4af103987e772ad38ed74",
+      "counts": {
+        "P1:UNAVAILABLE": 84,
+        "P2:UNAVAILABLE": 83,
+        "P3:UNAVAILABLE": 86,
+        "P4:UNAVAILABLE": 84,
+        "P5:UNAVAILABLE": 87,
+        "P1:MEASURED": 44,
+        "P4:MEASURED": 44,
+        "P2:MEASURED": 45,
+        "P3:MEASURED": 42,
+        "P5:MEASURED": 41
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "rows": 712,
+      "payoff_sha256": "bfb173517c417923d29946fb8ef95e9502c15a423732cb860aef17419071109b",
+      "counts": {
+        "P1:MEASURED": 699,
+        "P2:MEASURED": 705,
+        "P3:MEASURED": 702,
+        "P4:MEASURED": 701,
+        "P5:MEASURED": 700,
+        "P1:UNAVAILABLE": 13,
+        "P5:UNAVAILABLE": 12,
+        "P2:UNAVAILABLE": 7,
+        "P3:UNAVAILABLE": 10,
+        "P4:UNAVAILABLE": 11
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "rows": 447,
+      "payoff_sha256": "40b04df3e78be3a9982606b6fa1f44bbd9380d4caae12263eb1437dd197223c2",
+      "counts": {
+        "P1:MEASURED": 433,
+        "P2:MEASURED": 430,
+        "P3:MEASURED": 430,
+        "P4:MEASURED": 431,
+        "P5:MEASURED": 434,
+        "P4:UNAVAILABLE": 16,
+        "P2:UNAVAILABLE": 17,
+        "P3:UNAVAILABLE": 17,
+        "P1:UNAVAILABLE": 14,
+        "P5:UNAVAILABLE": 13
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-29",
+      "rc": 0,
+      "rows": 709,
+      "payoff_sha256": "9d5b63ef9da40bbb512f7b2980105d96f77c60034b4ec84d3d650f9e85cc4342",
+      "counts": {
+        "P1:MEASURED": 681,
+        "P2:MEASURED": 686,
+        "P3:MEASURED": 687,
+        "P4:MEASURED": 682,
+        "P5:MEASURED": 680,
+        "P1:UNAVAILABLE": 28,
+        "P5:UNAVAILABLE": 29,
+        "P2:UNAVAILABLE": 23,
+        "P3:UNAVAILABLE": 22,
+        "P4:UNAVAILABLE": 27
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "rows": 245,
+      "payoff_sha256": "b2dfa797d1ec617d62aeb3b6fa6176adb2d7bbeead1f1598ba8d1d576be30a15",
+      "counts": {
+        "P1:MEASURED": 106,
+        "P2:MEASURED": 110,
+        "P3:MEASURED": 104,
+        "P4:MEASURED": 92,
+        "P5:MEASURED": 108,
+        "P5:UNAVAILABLE": 137,
+        "P1:UNAVAILABLE": 139,
+        "P2:UNAVAILABLE": 135,
+        "P4:UNAVAILABLE": 153,
+        "P3:UNAVAILABLE": 141
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "rows": 683,
+      "payoff_sha256": "6449a1bf19ec100f6c751eed30ff5d18332a8f33f31b47e77e8690f8afb3e047",
+      "counts": {
+        "P1:MEASURED": 503,
+        "P2:MEASURED": 525,
+        "P3:MEASURED": 526,
+        "P4:MEASURED": 513,
+        "P5:MEASURED": 522,
+        "P3:UNAVAILABLE": 157,
+        "P5:UNAVAILABLE": 161,
+        "P2:UNAVAILABLE": 158,
+        "P1:UNAVAILABLE": 180,
+        "P4:UNAVAILABLE": 170
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "rows": 366,
+      "payoff_sha256": "3e0373b1ffab0511cd4ec0f495e738839b6803837991d4f7888e1c05ed1eeda0",
+      "counts": {
+        "P1:MEASURED": 167,
+        "P2:MEASURED": 170,
+        "P3:MEASURED": 163,
+        "P4:MEASURED": 164,
+        "P5:MEASURED": 172,
+        "P1:UNAVAILABLE": 199,
+        "P2:UNAVAILABLE": 196,
+        "P3:UNAVAILABLE": 203,
+        "P4:UNAVAILABLE": 202,
+        "P5:UNAVAILABLE": 194
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "rows": 402,
+      "payoff_sha256": "94b6697f72e648ea2bc2ccdbf8f9347db48d146277f0e90d3e547c9c5c13a9cb",
+      "counts": {
+        "P1:MEASURED": 313,
+        "P2:MEASURED": 317,
+        "P3:MEASURED": 313,
+        "P4:MEASURED": 325,
+        "P5:MEASURED": 322,
+        "P1:UNAVAILABLE": 89,
+        "P2:UNAVAILABLE": 85,
+        "P3:UNAVAILABLE": 89,
+        "P4:UNAVAILABLE": 77,
+        "P5:UNAVAILABLE": 80
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "rows": 412,
+      "payoff_sha256": "4a411d666bfd3bafb7b77d3f442899bc2cf2c2f2c33ebbc5df3aadb825bff84f",
+      "counts": {
+        "P1:MEASURED": 397,
+        "P2:MEASURED": 395,
+        "P3:MEASURED": 395,
+        "P4:MEASURED": 399,
+        "P5:MEASURED": 394,
+        "P2:UNAVAILABLE": 17,
+        "P3:UNAVAILABLE": 17,
+        "P5:UNAVAILABLE": 18,
+        "P1:UNAVAILABLE": 15,
+        "P4:UNAVAILABLE": 13
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "rows": 484,
+      "payoff_sha256": "c5ca91c0b35cff945557967d38cad5c183e486741fcf0c663c6c88d1cd3b4aca",
+      "counts": {
+        "P1:MEASURED": 482,
+        "P2:MEASURED": 482,
+        "P3:MEASURED": 482,
+        "P4:MEASURED": 481,
+        "P5:MEASURED": 483,
+        "P4:UNAVAILABLE": 3,
+        "P1:UNAVAILABLE": 2,
+        "P2:UNAVAILABLE": 2,
+        "P3:UNAVAILABLE": 2,
+        "P5:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "rows": 160,
+      "payoff_sha256": "688bb78a3376fb4eeb8ef2fb3a7ea5f639eb0ca6d5c81cc6d0c4e53970122b4c",
+      "counts": {
+        "P1:MEASURED": 35,
+        "P2:MEASURED": 32,
+        "P3:MEASURED": 32,
+        "P4:MEASURED": 28,
+        "P5:MEASURED": 27,
+        "P1:UNAVAILABLE": 125,
+        "P2:UNAVAILABLE": 128,
+        "P3:UNAVAILABLE": 128,
+        "P4:UNAVAILABLE": 132,
+        "P5:UNAVAILABLE": 133
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "rows": 758,
+      "payoff_sha256": "41c57272f66d88e7a3744e31f9dc6139ee1100bbc1b8e1ba365d4a31987e97c0",
+      "counts": {
+        "P1:MEASURED": 746,
+        "P2:MEASURED": 743,
+        "P3:MEASURED": 743,
+        "P4:MEASURED": 745,
+        "P5:MEASURED": 743,
+        "P2:UNAVAILABLE": 15,
+        "P3:UNAVAILABLE": 15,
+        "P4:UNAVAILABLE": 13,
+        "P5:UNAVAILABLE": 15,
+        "P1:UNAVAILABLE": 12
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "rows": 547,
+      "payoff_sha256": "731a497bd857bf697104088c327d333e4b9418216ab29e6f72042d741d2c5d2e",
+      "counts": {
+        "P1:MEASURED": 531,
+        "P2:MEASURED": 535,
+        "P3:MEASURED": 534,
+        "P4:MEASURED": 534,
+        "P5:MEASURED": 528,
+        "P5:UNAVAILABLE": 19,
+        "P2:UNAVAILABLE": 12,
+        "P3:UNAVAILABLE": 13,
+        "P1:UNAVAILABLE": 16,
+        "P4:UNAVAILABLE": 13
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-30",
+      "rc": 0,
+      "rows": 779,
+      "payoff_sha256": "05b7ca39b79e265d65c00c061992bf0a2ec25fe4d009ff4d01a70f2d215982e3",
+      "counts": {
+        "P1:MEASURED": 751,
+        "P2:MEASURED": 757,
+        "P3:MEASURED": 757,
+        "P4:MEASURED": 754,
+        "P5:MEASURED": 755,
+        "P2:UNAVAILABLE": 22,
+        "P3:UNAVAILABLE": 22,
+        "P1:UNAVAILABLE": 28,
+        "P4:UNAVAILABLE": 25,
+        "P5:UNAVAILABLE": 24
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "rows": 72,
+      "payoff_sha256": "9eb28ed7a7bef2ae4c80a18b607648113a3fe35773f8fb57dc9458933046ba34",
+      "counts": {
+        "P1:MEASURED": 11,
+        "P2:UNAVAILABLE": 59,
+        "P3:UNAVAILABLE": 59,
+        "P4:UNAVAILABLE": 58,
+        "P5:MEASURED": 12,
+        "P1:UNAVAILABLE": 61,
+        "P2:MEASURED": 13,
+        "P3:MEASURED": 13,
+        "P5:UNAVAILABLE": 60,
+        "P4:MEASURED": 14
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "rows": 497,
+      "payoff_sha256": "258534d33aeb7eb36af5116b03d115c6bb935a432130e5829fcee875c881b273",
+      "counts": {
+        "P1:MEASURED": 302,
+        "P2:MEASURED": 304,
+        "P3:MEASURED": 306,
+        "P4:MEASURED": 293,
+        "P5:MEASURED": 288,
+        "P3:UNAVAILABLE": 191,
+        "P4:UNAVAILABLE": 204,
+        "P1:UNAVAILABLE": 195,
+        "P2:UNAVAILABLE": 193,
+        "P5:UNAVAILABLE": 209
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "rows": 234,
+      "payoff_sha256": "8577f500a09f0eb932d33d7e22aa259375a712786d9682f9211c12d3cf3e4f9e",
+      "counts": {
+        "P1:UNAVAILABLE": 121,
+        "P2:MEASURED": 110,
+        "P3:MEASURED": 109,
+        "P4:UNAVAILABLE": 109,
+        "P5:UNAVAILABLE": 123,
+        "P2:UNAVAILABLE": 124,
+        "P3:UNAVAILABLE": 125,
+        "P4:MEASURED": 125,
+        "P5:MEASURED": 111,
+        "P1:MEASURED": 113
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "rows": 446,
+      "payoff_sha256": "79bb103a5395584afa61921f34a2a16743b0eabcf37151af631620e05ee521a6",
+      "counts": {
+        "P1:MEASURED": 403,
+        "P2:MEASURED": 395,
+        "P3:MEASURED": 392,
+        "P4:MEASURED": 405,
+        "P5:UNAVAILABLE": 53,
+        "P2:UNAVAILABLE": 51,
+        "P3:UNAVAILABLE": 54,
+        "P4:UNAVAILABLE": 41,
+        "P5:MEASURED": 393,
+        "P1:UNAVAILABLE": 43
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "rows": 249,
+      "payoff_sha256": "bfa4f31d0a6035884d72f931dee36b426b7a722da1a705464b821f10abd26f34",
+      "counts": {
+        "P1:MEASURED": 218,
+        "P2:MEASURED": 221,
+        "P3:MEASURED": 219,
+        "P4:MEASURED": 206,
+        "P5:MEASURED": 202,
+        "P5:UNAVAILABLE": 47,
+        "P1:UNAVAILABLE": 31,
+        "P2:UNAVAILABLE": 28,
+        "P3:UNAVAILABLE": 30,
+        "P4:UNAVAILABLE": 43
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "rows": 243,
+      "payoff_sha256": "9310575c428d74d4bfc0c0d5425ecd53afc4bb9ee0d93a06a50afb2a6d61c95e",
+      "counts": {
+        "P1:MEASURED": 231,
+        "P2:MEASURED": 230,
+        "P3:MEASURED": 230,
+        "P4:MEASURED": 233,
+        "P5:MEASURED": 233,
+        "P4:UNAVAILABLE": 10,
+        "P2:UNAVAILABLE": 13,
+        "P3:UNAVAILABLE": 13,
+        "P5:UNAVAILABLE": 10,
+        "P1:UNAVAILABLE": 12
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "rows": 60,
+      "payoff_sha256": "e898794fa0d964a82058d85cec16a04f8b58f77dbf82f0f8b70d2f6ce60de630",
+      "counts": {
+        "P1:UNAVAILABLE": 49,
+        "P2:MEASURED": 9,
+        "P3:MEASURED": 7,
+        "P4:MEASURED": 10,
+        "P5:UNAVAILABLE": 54,
+        "P2:UNAVAILABLE": 51,
+        "P3:UNAVAILABLE": 53,
+        "P4:UNAVAILABLE": 50,
+        "P1:MEASURED": 11,
+        "P5:MEASURED": 6
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "rows": 866,
+      "payoff_sha256": "d5e0c1a5b0234fce00e31ea224cbcf08bde29e444fecfddb9a699a324b023020",
+      "counts": {
+        "P1:MEASURED": 866,
+        "P2:MEASURED": 865,
+        "P3:MEASURED": 865,
+        "P4:MEASURED": 865,
+        "P5:MEASURED": 865,
+        "P4:UNAVAILABLE": 1,
+        "P5:UNAVAILABLE": 1,
+        "P2:UNAVAILABLE": 1,
+        "P3:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "rows": 405,
+      "payoff_sha256": "695808ac7c950359b45b658635df33285960bc08c2daa285d35603212842b597",
+      "counts": {
+        "P1:MEASURED": 370,
+        "P2:MEASURED": 362,
+        "P3:MEASURED": 358,
+        "P4:MEASURED": 369,
+        "P5:MEASURED": 360,
+        "P2:UNAVAILABLE": 43,
+        "P3:UNAVAILABLE": 47,
+        "P4:UNAVAILABLE": 36,
+        "P5:UNAVAILABLE": 45,
+        "P1:UNAVAILABLE": 35
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-10-31",
+      "rc": 0,
+      "rows": 587,
+      "payoff_sha256": "394ec4e7d345ccce6b75494dde9cfb4422b9a0c9334b43a1e85d623d7838046f",
+      "counts": {
+        "P1:MEASURED": 539,
+        "P2:MEASURED": 550,
+        "P3:MEASURED": 550,
+        "P4:MEASURED": 547,
+        "P5:MEASURED": 553,
+        "P4:UNAVAILABLE": 40,
+        "P1:UNAVAILABLE": 48,
+        "P2:UNAVAILABLE": 37,
+        "P3:UNAVAILABLE": 37,
+        "P5:UNAVAILABLE": 34
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "rows": 175,
+      "payoff_sha256": "f77bea7223ab6b792c78e4ce5329a9b33dd35eabc5f2bef02d91de9fc77b91b8",
+      "counts": {
+        "P1:MEASURED": 67,
+        "P2:UNAVAILABLE": 98,
+        "P3:UNAVAILABLE": 95,
+        "P4:MEASURED": 78,
+        "P5:UNAVAILABLE": 100,
+        "P1:UNAVAILABLE": 108,
+        "P4:UNAVAILABLE": 97,
+        "P5:MEASURED": 75,
+        "P2:MEASURED": 77,
+        "P3:MEASURED": 80
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "rows": 445,
+      "payoff_sha256": "5d8c047d6ef8f2a671a3b6ebc7df0f9f4b39576a64ea51aafda535c6f48d9f74",
+      "counts": {
+        "P1:UNAVAILABLE": 214,
+        "P2:UNAVAILABLE": 226,
+        "P3:UNAVAILABLE": 230,
+        "P4:UNAVAILABLE": 225,
+        "P5:UNAVAILABLE": 218,
+        "P1:MEASURED": 231,
+        "P2:MEASURED": 219,
+        "P4:MEASURED": 220,
+        "P5:MEASURED": 227,
+        "P3:MEASURED": 215
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "rows": 168,
+      "payoff_sha256": "e98c725c674be3cc4a7bcbe475b2ffcd626ee4723f041323559cb7a65917397c",
+      "counts": {
+        "P1:UNAVAILABLE": 115,
+        "P2:MEASURED": 41,
+        "P3:UNAVAILABLE": 131,
+        "P4:MEASURED": 43,
+        "P5:MEASURED": 52,
+        "P1:MEASURED": 53,
+        "P3:MEASURED": 37,
+        "P2:UNAVAILABLE": 127,
+        "P4:UNAVAILABLE": 125,
+        "P5:UNAVAILABLE": 116
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "rows": 483,
+      "payoff_sha256": "ef8eba553dde99f9bf780791c892ecda74808af116066650ab02a4b8c69a40ae",
+      "counts": {
+        "P1:MEASURED": 446,
+        "P2:MEASURED": 453,
+        "P3:MEASURED": 450,
+        "P4:MEASURED": 447,
+        "P5:MEASURED": 448,
+        "P5:UNAVAILABLE": 35,
+        "P1:UNAVAILABLE": 37,
+        "P2:UNAVAILABLE": 30,
+        "P3:UNAVAILABLE": 33,
+        "P4:UNAVAILABLE": 36
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "rows": 176,
+      "payoff_sha256": "b6b6f7d2307dedeef7fb5d266447b017aa50c3fd0641e998a395f43479ea6ab6",
+      "counts": {
+        "P1:UNAVAILABLE": 35,
+        "P2:MEASURED": 144,
+        "P3:MEASURED": 143,
+        "P4:MEASURED": 144,
+        "P5:MEASURED": 149,
+        "P1:MEASURED": 141,
+        "P2:UNAVAILABLE": 32,
+        "P3:UNAVAILABLE": 33,
+        "P4:UNAVAILABLE": 32,
+        "P5:UNAVAILABLE": 27
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "rows": 165,
+      "payoff_sha256": "ed0353607dd5f6a6e4cca76a3b150ade04f64448ce66cab286e8155f3bc8a0b3",
+      "counts": {
+        "P1:MEASURED": 156,
+        "P2:MEASURED": 154,
+        "P3:MEASURED": 153,
+        "P4:MEASURED": 155,
+        "P5:MEASURED": 151,
+        "P1:UNAVAILABLE": 9,
+        "P2:UNAVAILABLE": 11,
+        "P3:UNAVAILABLE": 12,
+        "P5:UNAVAILABLE": 14,
+        "P4:UNAVAILABLE": 10
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "rows": 68,
+      "payoff_sha256": "afe33d6c2e9cfb3237aec6a87c6ba9000e4adc9e66f66f26dbf125938d227973",
+      "counts": {
+        "P1:UNAVAILABLE": 59,
+        "P2:UNAVAILABLE": 62,
+        "P3:UNAVAILABLE": 62,
+        "P4:MEASURED": 3,
+        "P5:MEASURED": 11,
+        "P4:UNAVAILABLE": 65,
+        "P5:UNAVAILABLE": 57,
+        "P1:MEASURED": 9,
+        "P2:MEASURED": 6,
+        "P3:MEASURED": 6
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "rows": 749,
+      "payoff_sha256": "60b15c5c1843b32c0b9feb010c17cc30338ab69740b04abe90a6cd4f17bc5781",
+      "counts": {
+        "P1:MEASURED": 747,
+        "P2:MEASURED": 748,
+        "P3:MEASURED": 748,
+        "P4:MEASURED": 748,
+        "P5:MEASURED": 749,
+        "P4:UNAVAILABLE": 1,
+        "P1:UNAVAILABLE": 2,
+        "P2:UNAVAILABLE": 1,
+        "P3:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "rows": 253,
+      "payoff_sha256": "e70fa2024066f89fc43df166e9bb0707b4cbadfea200d29428b8b88b635939ef",
+      "counts": {
+        "P1:UNAVAILABLE": 45,
+        "P2:UNAVAILABLE": 50,
+        "P3:UNAVAILABLE": 51,
+        "P4:UNAVAILABLE": 51,
+        "P5:UNAVAILABLE": 57,
+        "P1:MEASURED": 208,
+        "P4:MEASURED": 202,
+        "P2:MEASURED": 203,
+        "P3:MEASURED": 202,
+        "P5:MEASURED": 196
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-01",
+      "rc": 0,
+      "rows": 493,
+      "payoff_sha256": "3efc225bde47b93434b5d5e1a359ab5e07753208770d3d45eafce13d441b3c27",
+      "counts": {
+        "P1:MEASURED": 434,
+        "P2:MEASURED": 432,
+        "P3:MEASURED": 430,
+        "P4:UNAVAILABLE": 67,
+        "P5:MEASURED": 434,
+        "P4:MEASURED": 426,
+        "P2:UNAVAILABLE": 61,
+        "P3:UNAVAILABLE": 63,
+        "P1:UNAVAILABLE": 59,
+        "P5:UNAVAILABLE": 59
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "rows": 190,
+      "payoff_sha256": "c4d6b0fd6568c21d42c0b1716d4e5eacf0225096aa321f2a70a8542d0b1434c8",
+      "counts": {
+        "P1:UNAVAILABLE": 106,
+        "P2:UNAVAILABLE": 112,
+        "P3:UNAVAILABLE": 110,
+        "P4:UNAVAILABLE": 112,
+        "P5:UNAVAILABLE": 122,
+        "P2:MEASURED": 78,
+        "P3:MEASURED": 80,
+        "P4:MEASURED": 78,
+        "P1:MEASURED": 84,
+        "P5:MEASURED": 68
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "rows": 613,
+      "payoff_sha256": "696922e6832237a61fa739da6f89a878f8872b0fb001f9a7ef60c07972248c59",
+      "counts": {
+        "P1:MEASURED": 539,
+        "P2:MEASURED": 543,
+        "P3:MEASURED": 543,
+        "P4:MEASURED": 542,
+        "P5:MEASURED": 540,
+        "P1:UNAVAILABLE": 74,
+        "P2:UNAVAILABLE": 70,
+        "P3:UNAVAILABLE": 70,
+        "P4:UNAVAILABLE": 71,
+        "P5:UNAVAILABLE": 73
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "rows": 207,
+      "payoff_sha256": "178b62cba20c8720b8489d561935d49fdee760082600c28a19f6e94eadea31a0",
+      "counts": {
+        "P1:UNAVAILABLE": 146,
+        "P2:MEASURED": 52,
+        "P3:MEASURED": 52,
+        "P4:UNAVAILABLE": 147,
+        "P5:UNAVAILABLE": 151,
+        "P2:UNAVAILABLE": 155,
+        "P3:UNAVAILABLE": 155,
+        "P1:MEASURED": 61,
+        "P4:MEASURED": 60,
+        "P5:MEASURED": 56
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "rows": 233,
+      "payoff_sha256": "6f7413e4d908a32cdd2c5879b5d0fea7bf185b48523228595fad04dc21f634c0",
+      "counts": {
+        "P1:UNAVAILABLE": 90,
+        "P2:UNAVAILABLE": 80,
+        "P3:MEASURED": 157,
+        "P4:MEASURED": 149,
+        "P5:MEASURED": 156,
+        "P3:UNAVAILABLE": 76,
+        "P4:UNAVAILABLE": 84,
+        "P5:UNAVAILABLE": 77,
+        "P1:MEASURED": 143,
+        "P2:MEASURED": 153
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "rows": 300,
+      "payoff_sha256": "2ab74c8f1fd85e33b963e5d535b25d3ea1acba7fb516483c40fcc487e1c781d1",
+      "counts": {
+        "P1:MEASURED": 275,
+        "P2:MEASURED": 277,
+        "P3:MEASURED": 276,
+        "P4:MEASURED": 275,
+        "P5:MEASURED": 275,
+        "P2:UNAVAILABLE": 23,
+        "P3:UNAVAILABLE": 24,
+        "P5:UNAVAILABLE": 25,
+        "P1:UNAVAILABLE": 25,
+        "P4:UNAVAILABLE": 25
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "rows": 332,
+      "payoff_sha256": "f46d95d21900af7007a5d1c063f1d90c45c34f29afeaffebe43a90a5f3329708",
+      "counts": {
+        "P1:MEASURED": 321,
+        "P2:MEASURED": 321,
+        "P3:MEASURED": 321,
+        "P4:MEASURED": 323,
+        "P5:MEASURED": 318,
+        "P5:UNAVAILABLE": 14,
+        "P2:UNAVAILABLE": 11,
+        "P3:UNAVAILABLE": 11,
+        "P4:UNAVAILABLE": 9,
+        "P1:UNAVAILABLE": 11
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "rows": 152,
+      "payoff_sha256": "fe441ffad9991a2326ac62536a17850a326c51a620f81b6299977362dd4e7f74",
+      "counts": {
+        "P1:MEASURED": 33,
+        "P2:UNAVAILABLE": 116,
+        "P3:UNAVAILABLE": 114,
+        "P4:MEASURED": 39,
+        "P5:UNAVAILABLE": 113,
+        "P1:UNAVAILABLE": 119,
+        "P4:UNAVAILABLE": 113,
+        "P5:MEASURED": 39,
+        "P2:MEASURED": 36,
+        "P3:MEASURED": 38
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "rows": 870,
+      "payoff_sha256": "39153eb62240d9df2d5a6913ad9138042a79a19a3a75e36cbf380b4f2458cef8",
+      "counts": {
+        "P1:MEASURED": 870,
+        "P2:MEASURED": 870,
+        "P3:MEASURED": 870,
+        "P4:MEASURED": 870,
+        "P5:MEASURED": 869,
+        "P5:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "rows": 338,
+      "payoff_sha256": "f4ab00d7d99e036d1561106114401ec034cc50ae3c0a8a084f01ded334469072",
+      "counts": {
+        "P1:MEASURED": 326,
+        "P2:MEASURED": 324,
+        "P3:MEASURED": 324,
+        "P4:MEASURED": 318,
+        "P5:MEASURED": 315,
+        "P5:UNAVAILABLE": 23,
+        "P1:UNAVAILABLE": 12,
+        "P2:UNAVAILABLE": 14,
+        "P3:UNAVAILABLE": 14,
+        "P4:UNAVAILABLE": 20
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-02",
+      "rc": 0,
+      "rows": 483,
+      "payoff_sha256": "8f3021e3b8cee314b6a5110e46ad533b87031712b36198fc2595fe43ed20ac32",
+      "counts": {
+        "P1:MEASURED": 416,
+        "P2:MEASURED": 409,
+        "P3:MEASURED": 407,
+        "P4:MEASURED": 410,
+        "P5:MEASURED": 412,
+        "P4:UNAVAILABLE": 73,
+        "P1:UNAVAILABLE": 67,
+        "P2:UNAVAILABLE": 74,
+        "P3:UNAVAILABLE": 76,
+        "P5:UNAVAILABLE": 71
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "rows": 577,
+      "payoff_sha256": "1fe24e966359b0fd3ac451de83cd88b2ea09b4a42a9581e832def112bb36abb9",
+      "counts": {
+        "P1:MEASURED": 506,
+        "P2:MEASURED": 520,
+        "P3:MEASURED": 520,
+        "P4:MEASURED": 509,
+        "P5:MEASURED": 521,
+        "P1:UNAVAILABLE": 71,
+        "P4:UNAVAILABLE": 68,
+        "P5:UNAVAILABLE": 56,
+        "P2:UNAVAILABLE": 57,
+        "P3:UNAVAILABLE": 57
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "rows": 781,
+      "payoff_sha256": "ee0c75c9f8cfc59a7b4321597ba4d9903f38a33969173a11681fc951448c8e27",
+      "counts": {
+        "P1:MEASURED": 777,
+        "P2:MEASURED": 777,
+        "P3:MEASURED": 776,
+        "P4:MEASURED": 778,
+        "P5:MEASURED": 777,
+        "P2:UNAVAILABLE": 4,
+        "P3:UNAVAILABLE": 5,
+        "P5:UNAVAILABLE": 4,
+        "P4:UNAVAILABLE": 3,
+        "P1:UNAVAILABLE": 4
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "rows": 121,
+      "payoff_sha256": "9f3132803b15364e7871e23fe5ade9b00c6619896aa95d01878eaa17d84722e8",
+      "counts": {
+        "P1:MEASURED": 33,
+        "P2:MEASURED": 30,
+        "P3:MEASURED": 31,
+        "P4:MEASURED": 29,
+        "P5:MEASURED": 26,
+        "P1:UNAVAILABLE": 88,
+        "P2:UNAVAILABLE": 91,
+        "P3:UNAVAILABLE": 90,
+        "P4:UNAVAILABLE": 92,
+        "P5:UNAVAILABLE": 95
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "rows": 221,
+      "payoff_sha256": "59d1b0a9f5c5a7fa0eac765cb7da352a2579540d54cdda720af2dc45720f0f5c",
+      "counts": {
+        "P1:MEASURED": 142,
+        "P2:UNAVAILABLE": 86,
+        "P3:UNAVAILABLE": 87,
+        "P4:UNAVAILABLE": 85,
+        "P5:UNAVAILABLE": 76,
+        "P1:UNAVAILABLE": 79,
+        "P4:MEASURED": 136,
+        "P5:MEASURED": 145,
+        "P2:MEASURED": 135,
+        "P3:MEASURED": 134
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "rows": 392,
+      "payoff_sha256": "f36ba53db686eb58ec826a03565d3745e6af233188ae304d3c54a8416910b875",
+      "counts": {
+        "P1:MEASURED": 375,
+        "P2:MEASURED": 371,
+        "P3:MEASURED": 372,
+        "P4:MEASURED": 374,
+        "P5:MEASURED": 367,
+        "P5:UNAVAILABLE": 25,
+        "P2:UNAVAILABLE": 21,
+        "P3:UNAVAILABLE": 20,
+        "P1:UNAVAILABLE": 17,
+        "P4:UNAVAILABLE": 18
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "rows": 316,
+      "payoff_sha256": "0ac36c55c11dcda8f3c40169623c4ce6ca38be575b0030dc349f096f24274cbf",
+      "counts": {
+        "P1:MEASURED": 306,
+        "P2:MEASURED": 306,
+        "P3:MEASURED": 306,
+        "P4:MEASURED": 309,
+        "P5:MEASURED": 309,
+        "P2:UNAVAILABLE": 10,
+        "P3:UNAVAILABLE": 10,
+        "P1:UNAVAILABLE": 10,
+        "P4:UNAVAILABLE": 7,
+        "P5:UNAVAILABLE": 7
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "rows": 165,
+      "payoff_sha256": "e0234559d05ee8fbace6864dd0ca89a75da39f1e630aaba12e718cc671db2402",
+      "counts": {
+        "P1:UNAVAILABLE": 124,
+        "P2:UNAVAILABLE": 125,
+        "P3:UNAVAILABLE": 126,
+        "P4:UNAVAILABLE": 123,
+        "P5:UNAVAILABLE": 128,
+        "P1:MEASURED": 41,
+        "P2:MEASURED": 40,
+        "P3:MEASURED": 39,
+        "P4:MEASURED": 42,
+        "P5:MEASURED": 37
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "rows": 763,
+      "payoff_sha256": "f69ae661b1c9b055d940da6f6aab2a1ad885b980af8de807ffb4f0dd31aeed54",
+      "counts": {
+        "P1:MEASURED": 762,
+        "P2:MEASURED": 762,
+        "P3:MEASURED": 763,
+        "P4:MEASURED": 763,
+        "P5:MEASURED": 762,
+        "P1:UNAVAILABLE": 1,
+        "P5:UNAVAILABLE": 1,
+        "P2:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "rows": 271,
+      "payoff_sha256": "fe9f0e83652a48b23a9fd201fa17dfd391d20bbb6205bf0b272ac4f3ddf83512",
+      "counts": {
+        "P1:MEASURED": 255,
+        "P2:MEASURED": 256,
+        "P3:MEASURED": 255,
+        "P4:MEASURED": 252,
+        "P5:MEASURED": 253,
+        "P2:UNAVAILABLE": 15,
+        "P3:UNAVAILABLE": 16,
+        "P4:UNAVAILABLE": 19,
+        "P5:UNAVAILABLE": 18,
+        "P1:UNAVAILABLE": 16
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-03",
+      "rc": 0,
+      "rows": 462,
+      "payoff_sha256": "fe1fdb8f4a65a16662f2b25e463b66b3ede30e7092ce22f81d992d1d0a53a3e7",
+      "counts": {
+        "P1:UNAVAILABLE": 68,
+        "P2:UNAVAILABLE": 63,
+        "P3:UNAVAILABLE": 64,
+        "P4:UNAVAILABLE": 65,
+        "P5:UNAVAILABLE": 61,
+        "P1:MEASURED": 394,
+        "P2:MEASURED": 399,
+        "P3:MEASURED": 398,
+        "P4:MEASURED": 397,
+        "P5:MEASURED": 401
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "rows": 340,
+      "payoff_sha256": "b355020b7629e6f864684b5ae6e5d48faefba8596bedc21949fda8a9534e0573",
+      "counts": {
+        "P1:MEASURED": 208,
+        "P2:UNAVAILABLE": 127,
+        "P3:UNAVAILABLE": 129,
+        "P4:UNAVAILABLE": 125,
+        "P5:MEASURED": 202,
+        "P2:MEASURED": 213,
+        "P3:MEASURED": 211,
+        "P4:MEASURED": 215,
+        "P5:UNAVAILABLE": 138,
+        "P1:UNAVAILABLE": 132
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "rows": 723,
+      "payoff_sha256": "b5b574d6b83e37d33238ae632e40ecae307e86ee29c1780c9c800576b620048c",
+      "counts": {
+        "P1:MEASURED": 709,
+        "P2:MEASURED": 709,
+        "P3:MEASURED": 709,
+        "P4:MEASURED": 709,
+        "P5:MEASURED": 707,
+        "P2:UNAVAILABLE": 14,
+        "P3:UNAVAILABLE": 14,
+        "P1:UNAVAILABLE": 14,
+        "P5:UNAVAILABLE": 16,
+        "P4:UNAVAILABLE": 14
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "rows": 765,
+      "payoff_sha256": "625b42c2642691d49ab624f878e851aaab41c83a53e441a0ec70edd45f652ea2",
+      "counts": {
+        "P1:MEASURED": 652,
+        "P2:MEASURED": 644,
+        "P3:MEASURED": 643,
+        "P4:UNAVAILABLE": 113,
+        "P5:UNAVAILABLE": 122,
+        "P1:UNAVAILABLE": 113,
+        "P2:UNAVAILABLE": 121,
+        "P3:UNAVAILABLE": 122,
+        "P4:MEASURED": 652,
+        "P5:MEASURED": 643
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "rows": 249,
+      "payoff_sha256": "4b24799208c8a7ec5c2178091f852c464bf8aa76c0bb100999d238686663b33c",
+      "counts": {
+        "P1:MEASURED": 156,
+        "P2:MEASURED": 157,
+        "P3:MEASURED": 157,
+        "P4:UNAVAILABLE": 91,
+        "P5:MEASURED": 156,
+        "P1:UNAVAILABLE": 93,
+        "P4:MEASURED": 158,
+        "P5:UNAVAILABLE": 93,
+        "P3:UNAVAILABLE": 92,
+        "P2:UNAVAILABLE": 92
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "rows": 556,
+      "payoff_sha256": "a928700d93bf09306f5abec7db4a9c87f80fa0dc734ae658a0004cde66edee66",
+      "counts": {
+        "P1:MEASURED": 552,
+        "P2:MEASURED": 550,
+        "P3:MEASURED": 550,
+        "P4:MEASURED": 552,
+        "P5:MEASURED": 554,
+        "P2:UNAVAILABLE": 6,
+        "P3:UNAVAILABLE": 6,
+        "P1:UNAVAILABLE": 4,
+        "P4:UNAVAILABLE": 4,
+        "P5:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "rows": 465,
+      "payoff_sha256": "1284d3c82315e581f4c5f8fdad69650c4325f4ee090e5826183e9a0418dcae1f",
+      "counts": {
+        "P1:MEASURED": 461,
+        "P2:MEASURED": 460,
+        "P3:MEASURED": 460,
+        "P4:MEASURED": 456,
+        "P5:MEASURED": 457,
+        "P5:UNAVAILABLE": 8,
+        "P2:UNAVAILABLE": 5,
+        "P3:UNAVAILABLE": 5,
+        "P4:UNAVAILABLE": 9,
+        "P1:UNAVAILABLE": 4
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "rows": 101,
+      "payoff_sha256": "670cec32caf88f3a3587b320bd3129a4eb429b795748bc4f52bb02b2ef0236c1",
+      "counts": {
+        "P1:MEASURED": 17,
+        "P2:UNAVAILABLE": 87,
+        "P3:UNAVAILABLE": 88,
+        "P4:UNAVAILABLE": 85,
+        "P5:UNAVAILABLE": 86,
+        "P1:UNAVAILABLE": 84,
+        "P5:MEASURED": 15,
+        "P2:MEASURED": 14,
+        "P3:MEASURED": 13,
+        "P4:MEASURED": 16
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "rows": 961,
+      "payoff_sha256": "c59c22eb2927e96299646babd23f2d9cded8276c747265854d15a0ca6354d26a",
+      "counts": {
+        "P1:MEASURED": 960,
+        "P2:MEASURED": 959,
+        "P3:MEASURED": 959,
+        "P4:MEASURED": 959,
+        "P5:MEASURED": 960,
+        "P1:UNAVAILABLE": 1,
+        "P2:UNAVAILABLE": 2,
+        "P3:UNAVAILABLE": 2,
+        "P4:UNAVAILABLE": 2,
+        "P5:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "rows": 453,
+      "payoff_sha256": "c2ea7da7424716a039b6da591143aa69e5c9575705a62c042d2f14a2fa6ea9ab",
+      "counts": {
+        "P1:MEASURED": 440,
+        "P2:MEASURED": 437,
+        "P3:MEASURED": 437,
+        "P4:MEASURED": 436,
+        "P5:MEASURED": 435,
+        "P5:UNAVAILABLE": 18,
+        "P1:UNAVAILABLE": 13,
+        "P4:UNAVAILABLE": 17,
+        "P2:UNAVAILABLE": 16,
+        "P3:UNAVAILABLE": 16
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-04",
+      "rc": 0,
+      "rows": 603,
+      "payoff_sha256": "89343bdf188db901f012eb2de7468bec5a7a9e33b8f3618c5bdae65623486b98",
+      "counts": {
+        "P1:MEASURED": 575,
+        "P2:MEASURED": 575,
+        "P3:MEASURED": 577,
+        "P4:UNAVAILABLE": 25,
+        "P5:MEASURED": 582,
+        "P4:MEASURED": 578,
+        "P1:UNAVAILABLE": 28,
+        "P2:UNAVAILABLE": 28,
+        "P3:UNAVAILABLE": 26,
+        "P5:UNAVAILABLE": 21
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "rows": 534,
+      "payoff_sha256": "5ea68df52f4a30ce3e6e6913ef85207da2af65d8d0254eb3a57466d4c5d72b4a",
+      "counts": {
+        "P1:MEASURED": 445,
+        "P2:MEASURED": 450,
+        "P3:MEASURED": 446,
+        "P4:UNAVAILABLE": 82,
+        "P5:MEASURED": 440,
+        "P1:UNAVAILABLE": 89,
+        "P2:UNAVAILABLE": 84,
+        "P3:UNAVAILABLE": 88,
+        "P5:UNAVAILABLE": 94,
+        "P4:MEASURED": 452
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "rows": 781,
+      "payoff_sha256": "3bb491ca624a40821b8d3ed9b0027a3a635ead6a44b6b02c2d6343df182808bf",
+      "counts": {
+        "P1:MEASURED": 766,
+        "P2:MEASURED": 767,
+        "P3:MEASURED": 766,
+        "P4:MEASURED": 764,
+        "P5:MEASURED": 764,
+        "P5:UNAVAILABLE": 17,
+        "P4:UNAVAILABLE": 17,
+        "P3:UNAVAILABLE": 15,
+        "P1:UNAVAILABLE": 15,
+        "P2:UNAVAILABLE": 14
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "rows": 810,
+      "payoff_sha256": "d16e802fffd360a624e8174ff986eb1242eabdc0d7136b0696e7623b0af55bf5",
+      "counts": {
+        "P1:MEASURED": 808,
+        "P2:MEASURED": 805,
+        "P3:MEASURED": 805,
+        "P4:MEASURED": 808,
+        "P5:MEASURED": 808,
+        "P2:UNAVAILABLE": 5,
+        "P3:UNAVAILABLE": 5,
+        "P1:UNAVAILABLE": 2,
+        "P4:UNAVAILABLE": 2,
+        "P5:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "rows": 261,
+      "payoff_sha256": "7d563910d56a8d1e55f211b6db9b56dfc0fcaff08505391e6c2ccd6f95d99d46",
+      "counts": {
+        "P1:MEASURED": 168,
+        "P2:MEASURED": 181,
+        "P3:MEASURED": 175,
+        "P4:MEASURED": 173,
+        "P5:UNAVAILABLE": 95,
+        "P4:UNAVAILABLE": 88,
+        "P5:MEASURED": 166,
+        "P1:UNAVAILABLE": 93,
+        "P2:UNAVAILABLE": 80,
+        "P3:UNAVAILABLE": 86
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "rows": 558,
+      "payoff_sha256": "c818b7c8d6542849141ba4c10e7fe4481d59b02fe44fd2528ba75ebcb570b39e",
+      "counts": {
+        "P1:MEASURED": 552,
+        "P2:MEASURED": 552,
+        "P3:MEASURED": 552,
+        "P4:MEASURED": 548,
+        "P5:MEASURED": 551,
+        "P5:UNAVAILABLE": 7,
+        "P1:UNAVAILABLE": 6,
+        "P4:UNAVAILABLE": 10,
+        "P2:UNAVAILABLE": 6,
+        "P3:UNAVAILABLE": 6
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "rows": 533,
+      "payoff_sha256": "76c9506238fd7adadd2804fbcc5509067aee9f16d3bd631e5b932c62bb985f67",
+      "counts": {
+        "P1:MEASURED": 531,
+        "P2:MEASURED": 531,
+        "P3:MEASURED": 531,
+        "P4:MEASURED": 528,
+        "P5:MEASURED": 530,
+        "P1:UNAVAILABLE": 2,
+        "P4:UNAVAILABLE": 5,
+        "P5:UNAVAILABLE": 3,
+        "P2:UNAVAILABLE": 2,
+        "P3:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "rows": 97,
+      "payoff_sha256": "2385333f97ccb9744dba75b661a740530e61d34fa8dd697b4337617b6863a7cc",
+      "counts": {
+        "P1:UNAVAILABLE": 66,
+        "P2:UNAVAILABLE": 79,
+        "P3:UNAVAILABLE": 80,
+        "P4:UNAVAILABLE": 74,
+        "P5:UNAVAILABLE": 84,
+        "P5:MEASURED": 13,
+        "P1:MEASURED": 31,
+        "P2:MEASURED": 18,
+        "P3:MEASURED": 17,
+        "P4:MEASURED": 23
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "rows": 928,
+      "payoff_sha256": "71b03985e1185db1cb0ae4cca3caeea5bae0f873263ab2afdced89ea2716f46a",
+      "counts": {
+        "P1:MEASURED": 927,
+        "P2:MEASURED": 927,
+        "P3:MEASURED": 927,
+        "P4:MEASURED": 928,
+        "P5:MEASURED": 928,
+        "P2:UNAVAILABLE": 1,
+        "P3:UNAVAILABLE": 1,
+        "P1:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "rows": 449,
+      "payoff_sha256": "278fbc616ded5d0a15660fe48e43857169219333f6b9b34c8df791181f18c31d",
+      "counts": {
+        "P1:MEASURED": 434,
+        "P2:MEASURED": 430,
+        "P3:MEASURED": 427,
+        "P4:MEASURED": 437,
+        "P5:MEASURED": 436,
+        "P1:UNAVAILABLE": 15,
+        "P4:UNAVAILABLE": 12,
+        "P2:UNAVAILABLE": 19,
+        "P3:UNAVAILABLE": 22,
+        "P5:UNAVAILABLE": 13
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-05",
+      "rc": 0,
+      "rows": 702,
+      "payoff_sha256": "21337ca42bbb8f0182233403643333f0c37ddb747e18280d72793a4b766e32e3",
+      "counts": {
+        "P1:MEASURED": 702,
+        "P2:MEASURED": 702,
+        "P3:MEASURED": 702,
+        "P4:MEASURED": 702,
+        "P5:MEASURED": 701,
+        "P5:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "rows": 502,
+      "payoff_sha256": "2c5b6eada9a23c0fa8e6ae6e5e2c6cd4148ce998c990dabd6080f377bc41ca99",
+      "counts": {
+        "P1:UNAVAILABLE": 87,
+        "P2:MEASURED": 427,
+        "P3:MEASURED": 424,
+        "P4:MEASURED": 420,
+        "P5:MEASURED": 419,
+        "P1:MEASURED": 415,
+        "P4:UNAVAILABLE": 82,
+        "P5:UNAVAILABLE": 83,
+        "P2:UNAVAILABLE": 75,
+        "P3:UNAVAILABLE": 78
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "rows": 888,
+      "payoff_sha256": "f177d00ed664d7b73afc60f399b0cf34052c953a564c969bc6ea56d37cc88163",
+      "counts": {
+        "P1:MEASURED": 878,
+        "P2:MEASURED": 878,
+        "P3:MEASURED": 879,
+        "P4:MEASURED": 882,
+        "P5:MEASURED": 883,
+        "P1:UNAVAILABLE": 10,
+        "P2:UNAVAILABLE": 10,
+        "P3:UNAVAILABLE": 9,
+        "P5:UNAVAILABLE": 5,
+        "P4:UNAVAILABLE": 6
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "rows": 633,
+      "payoff_sha256": "6c6c876c5a857f4e508f55a284516e56fd67810aa3736ad93b0a260645ab4758",
+      "counts": {
+        "P1:MEASURED": 567,
+        "P2:MEASURED": 563,
+        "P3:MEASURED": 562,
+        "P4:MEASURED": 568,
+        "P5:MEASURED": 572,
+        "P2:UNAVAILABLE": 70,
+        "P3:UNAVAILABLE": 71,
+        "P1:UNAVAILABLE": 66,
+        "P4:UNAVAILABLE": 65,
+        "P5:UNAVAILABLE": 61
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "rows": 138,
+      "payoff_sha256": "8621fc2bf9f2326bc3dccc27f04a43c817545776bbf7f3f1b852d300cea7cf31",
+      "counts": {
+        "P1:MEASURED": 71,
+        "P2:MEASURED": 77,
+        "P3:MEASURED": 76,
+        "P4:MEASURED": 64,
+        "P5:MEASURED": 77,
+        "P1:UNAVAILABLE": 67,
+        "P2:UNAVAILABLE": 61,
+        "P3:UNAVAILABLE": 62,
+        "P4:UNAVAILABLE": 74,
+        "P5:UNAVAILABLE": 61
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "rows": 395,
+      "payoff_sha256": "1eb0162f82d2ceaf922c28adaea5b58a41d8b3698acf635032c136e782c3a674",
+      "counts": {
+        "P1:MEASURED": 386,
+        "P2:MEASURED": 382,
+        "P3:MEASURED": 382,
+        "P4:MEASURED": 386,
+        "P5:MEASURED": 385,
+        "P1:UNAVAILABLE": 9,
+        "P2:UNAVAILABLE": 13,
+        "P3:UNAVAILABLE": 13,
+        "P4:UNAVAILABLE": 9,
+        "P5:UNAVAILABLE": 10
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "rows": 516,
+      "payoff_sha256": "fae4a9dcc9c6f777d1556eb8c1531880500117ecb17cd7d60a8facf021b3ecfd",
+      "counts": {
+        "P1:MEASURED": 514,
+        "P2:MEASURED": 514,
+        "P3:MEASURED": 514,
+        "P4:MEASURED": 514,
+        "P5:MEASURED": 514,
+        "P5:UNAVAILABLE": 2,
+        "P2:UNAVAILABLE": 2,
+        "P1:UNAVAILABLE": 2,
+        "P3:UNAVAILABLE": 2,
+        "P4:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "rows": 80,
+      "payoff_sha256": "7a8413d1cd2d7d408ff8f4d619371801bc097f5cdd806a26b270628bcb5aa64e",
+      "counts": {
+        "P1:UNAVAILABLE": 64,
+        "P2:UNAVAILABLE": 64,
+        "P3:UNAVAILABLE": 66,
+        "P4:UNAVAILABLE": 63,
+        "P5:UNAVAILABLE": 68,
+        "P1:MEASURED": 16,
+        "P2:MEASURED": 16,
+        "P3:MEASURED": 14,
+        "P4:MEASURED": 17,
+        "P5:MEASURED": 12
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "rows": 811,
+      "payoff_sha256": "404170db04307d1372385f3241268e99188ef2cc553cdc66ebda27446f14adfa",
+      "counts": {
+        "P1:MEASURED": 811,
+        "P2:MEASURED": 811,
+        "P3:MEASURED": 811,
+        "P4:MEASURED": 811,
+        "P5:MEASURED": 811
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "rows": 326,
+      "payoff_sha256": "4d5f1fbf26bed7d830c84eb97210db72a88afcff2a56a757129e2a8114c45144",
+      "counts": {
+        "P1:MEASURED": 312,
+        "P2:MEASURED": 310,
+        "P3:MEASURED": 311,
+        "P4:MEASURED": 309,
+        "P5:MEASURED": 306,
+        "P5:UNAVAILABLE": 20,
+        "P4:UNAVAILABLE": 17,
+        "P2:UNAVAILABLE": 16,
+        "P3:UNAVAILABLE": 15,
+        "P1:UNAVAILABLE": 14
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-06",
+      "rc": 0,
+      "rows": 587,
+      "payoff_sha256": "22b0d58bdd3a8fc62e9d4143533db448522720c9d7d9749c473a6dff859bc377",
+      "counts": {
+        "P1:MEASURED": 576,
+        "P2:MEASURED": 581,
+        "P3:MEASURED": 580,
+        "P4:MEASURED": 576,
+        "P5:MEASURED": 579,
+        "P4:UNAVAILABLE": 11,
+        "P1:UNAVAILABLE": 11,
+        "P5:UNAVAILABLE": 8,
+        "P2:UNAVAILABLE": 6,
+        "P3:UNAVAILABLE": 7
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "rows": 466,
+      "payoff_sha256": "1f2f02151727dc5d0732cdeb01eca8ddd04ee771e2b6d5b84935eef40ad9317e",
+      "counts": {
+        "P1:UNAVAILABLE": 81,
+        "P2:MEASURED": 393,
+        "P3:MEASURED": 391,
+        "P4:MEASURED": 383,
+        "P5:UNAVAILABLE": 80,
+        "P1:MEASURED": 385,
+        "P5:MEASURED": 386,
+        "P4:UNAVAILABLE": 83,
+        "P2:UNAVAILABLE": 73,
+        "P3:UNAVAILABLE": 75
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "rows": 774,
+      "payoff_sha256": "6b842949fd5ebce3b4112afc3cba449d63f1d23cf4f017eebe8cf6255a4cb163",
+      "counts": {
+        "P1:MEASURED": 768,
+        "P2:MEASURED": 762,
+        "P3:MEASURED": 760,
+        "P4:MEASURED": 764,
+        "P5:MEASURED": 766,
+        "P2:UNAVAILABLE": 12,
+        "P3:UNAVAILABLE": 14,
+        "P4:UNAVAILABLE": 10,
+        "P5:UNAVAILABLE": 8,
+        "P1:UNAVAILABLE": 6
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "rows": 451,
+      "payoff_sha256": "55e9d2cec7f5536b18c5a13ee1e39848e1ac2662b2d3fa750a3690906428ee20",
+      "counts": {
+        "P1:MEASURED": 293,
+        "P2:MEASURED": 300,
+        "P3:MEASURED": 302,
+        "P4:MEASURED": 281,
+        "P5:MEASURED": 282,
+        "P2:UNAVAILABLE": 151,
+        "P3:UNAVAILABLE": 149,
+        "P1:UNAVAILABLE": 158,
+        "P4:UNAVAILABLE": 170,
+        "P5:UNAVAILABLE": 169
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "rows": 73,
+      "payoff_sha256": "f10b0f464a1506b641ca64057e222b6d82d6efc324133ba1bf3303205677b9be",
+      "counts": {
+        "P1:MEASURED": 30,
+        "P2:MEASURED": 34,
+        "P3:MEASURED": 34,
+        "P4:MEASURED": 26,
+        "P5:UNAVAILABLE": 43,
+        "P1:UNAVAILABLE": 43,
+        "P5:MEASURED": 30,
+        "P2:UNAVAILABLE": 39,
+        "P3:UNAVAILABLE": 39,
+        "P4:UNAVAILABLE": 47
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "rows": 174,
+      "payoff_sha256": "6aff0a4aa4cac3cf1ca26cb543782cf646d757fa7a5fdcf94c8341dccc161d04",
+      "counts": {
+        "P1:MEASURED": 141,
+        "P2:UNAVAILABLE": 39,
+        "P3:UNAVAILABLE": 40,
+        "P4:MEASURED": 148,
+        "P5:MEASURED": 141,
+        "P2:MEASURED": 135,
+        "P3:MEASURED": 134,
+        "P5:UNAVAILABLE": 33,
+        "P4:UNAVAILABLE": 26,
+        "P1:UNAVAILABLE": 33
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "rows": 245,
+      "payoff_sha256": "2ad110cbf617506d95759a8c78d8a79e81dc6e7a39274efb905926bcde9ff997",
+      "counts": {
+        "P1:MEASURED": 235,
+        "P2:MEASURED": 234,
+        "P3:MEASURED": 234,
+        "P4:MEASURED": 233,
+        "P5:MEASURED": 231,
+        "P2:UNAVAILABLE": 11,
+        "P3:UNAVAILABLE": 11,
+        "P1:UNAVAILABLE": 10,
+        "P4:UNAVAILABLE": 12,
+        "P5:UNAVAILABLE": 14
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "rows": 16,
+      "payoff_sha256": "4a7bcdef54396e8742f88ec04aafff8b7a49f589f89eb8f78437d9ab9ee180e7",
+      "counts": {
+        "P1:MEASURED": 3,
+        "P2:UNAVAILABLE": 16,
+        "P3:UNAVAILABLE": 16,
+        "P4:UNAVAILABLE": 14,
+        "P5:UNAVAILABLE": 15,
+        "P1:UNAVAILABLE": 13,
+        "P4:MEASURED": 2,
+        "P5:MEASURED": 1
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "rows": 699,
+      "payoff_sha256": "69097a15436f33219e2365ce697d78cbe2974dc2564db1efda53dfe4c68c825f",
+      "counts": {
+        "P1:MEASURED": 699,
+        "P2:MEASURED": 699,
+        "P3:MEASURED": 699,
+        "P4:MEASURED": 699,
+        "P5:MEASURED": 699
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "rows": 279,
+      "payoff_sha256": "0dcae9df343506d3f92a091e3dab6d6c15afb68e5ea77151797691992331e1fe",
+      "counts": {
+        "P1:UNAVAILABLE": 32,
+        "P2:MEASURED": 240,
+        "P3:MEASURED": 240,
+        "P4:UNAVAILABLE": 35,
+        "P5:MEASURED": 239,
+        "P1:MEASURED": 247,
+        "P2:UNAVAILABLE": 39,
+        "P3:UNAVAILABLE": 39,
+        "P4:MEASURED": 244,
+        "P5:UNAVAILABLE": 40
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-07",
+      "rc": 0,
+      "rows": 627,
+      "payoff_sha256": "ffccd5999304e7e89b06362553f5a60f624a6041d1fa5edb60bad457200ea20e",
+      "counts": {
+        "P1:MEASURED": 610,
+        "P2:MEASURED": 608,
+        "P3:MEASURED": 608,
+        "P4:MEASURED": 614,
+        "P5:MEASURED": 604,
+        "P5:UNAVAILABLE": 23,
+        "P2:UNAVAILABLE": 19,
+        "P3:UNAVAILABLE": 19,
+        "P4:UNAVAILABLE": 13,
+        "P1:UNAVAILABLE": 17
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "rows": 440,
+      "payoff_sha256": "6a2da5349c7ae887a4c22b80097011c3d79a0fc20bdbbe4ceb2153a0fff62380",
+      "counts": {
+        "P1:MEASURED": 366,
+        "P2:MEASURED": 352,
+        "P3:MEASURED": 351,
+        "P4:UNAVAILABLE": 87,
+        "P5:MEASURED": 356,
+        "P5:UNAVAILABLE": 84,
+        "P1:UNAVAILABLE": 74,
+        "P2:UNAVAILABLE": 88,
+        "P3:UNAVAILABLE": 89,
+        "P4:MEASURED": 353
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "rows": 723,
+      "payoff_sha256": "4dc7a38865cb237a50392fabfb790a783b49371d90e32623bba3355b055bde66",
+      "counts": {
+        "P1:MEASURED": 693,
+        "P2:MEASURED": 694,
+        "P3:MEASURED": 691,
+        "P4:MEASURED": 689,
+        "P5:MEASURED": 693,
+        "P4:UNAVAILABLE": 34,
+        "P2:UNAVAILABLE": 29,
+        "P3:UNAVAILABLE": 32,
+        "P5:UNAVAILABLE": 30,
+        "P1:UNAVAILABLE": 30
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "rows": 511,
+      "payoff_sha256": "30916f5be05e17e9a8b31f225f26470f88527c5eec53f602996e8a11c0524699",
+      "counts": {
+        "P1:UNAVAILABLE": 211,
+        "P2:MEASURED": 307,
+        "P3:MEASURED": 308,
+        "P4:MEASURED": 302,
+        "P5:MEASURED": 288,
+        "P4:UNAVAILABLE": 209,
+        "P1:MEASURED": 300,
+        "P2:UNAVAILABLE": 204,
+        "P3:UNAVAILABLE": 203,
+        "P5:UNAVAILABLE": 223
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "rows": 123,
+      "payoff_sha256": "b30053933273dc11fc04e8b42dc333c58ef3c3d04289c7a284853a363475365a",
+      "counts": {
+        "P1:MEASURED": 70,
+        "P2:MEASURED": 73,
+        "P3:MEASURED": 73,
+        "P4:UNAVAILABLE": 58,
+        "P5:MEASURED": 70,
+        "P1:UNAVAILABLE": 53,
+        "P2:UNAVAILABLE": 50,
+        "P3:UNAVAILABLE": 50,
+        "P5:UNAVAILABLE": 53,
+        "P4:MEASURED": 65
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "rows": 203,
+      "payoff_sha256": "4980ae18e6e3b93e592430f6fbfb32d4a24e054b72b7f2dab510f861d9e740b8",
+      "counts": {
+        "P1:MEASURED": 173,
+        "P2:MEASURED": 160,
+        "P3:MEASURED": 159,
+        "P4:UNAVAILABLE": 45,
+        "P5:MEASURED": 165,
+        "P2:UNAVAILABLE": 43,
+        "P3:UNAVAILABLE": 44,
+        "P5:UNAVAILABLE": 38,
+        "P4:MEASURED": 158,
+        "P1:UNAVAILABLE": 30
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "rows": 215,
+      "payoff_sha256": "47e8e71bfb9f106c4763b6c988acf08e8c6ad268cd9fb17ed88cb0cc426f62ca",
+      "counts": {
+        "P1:MEASURED": 198,
+        "P2:MEASURED": 202,
+        "P3:MEASURED": 202,
+        "P4:MEASURED": 203,
+        "P5:MEASURED": 205,
+        "P1:UNAVAILABLE": 17,
+        "P5:UNAVAILABLE": 10,
+        "P2:UNAVAILABLE": 13,
+        "P3:UNAVAILABLE": 13,
+        "P4:UNAVAILABLE": 12
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "rows": 29,
+      "payoff_sha256": "e1da4a7ced92253107824ff4b368feb3c1047fad7b6617b59ec414a16eeb5d0d",
+      "counts": {
+        "P1:MEASURED": 1,
+        "P2:MEASURED": 3,
+        "P3:MEASURED": 3,
+        "P4:UNAVAILABLE": 29,
+        "P5:UNAVAILABLE": 29,
+        "P1:UNAVAILABLE": 28,
+        "P2:UNAVAILABLE": 26,
+        "P3:UNAVAILABLE": 26
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "rows": 812,
+      "payoff_sha256": "69bba0d22d01717e215c0d922dcad6745cd5287c6fbcf75b48d60e448f40a9fa",
+      "counts": {
+        "P1:MEASURED": 812,
+        "P2:MEASURED": 812,
+        "P3:MEASURED": 812,
+        "P4:MEASURED": 809,
+        "P5:MEASURED": 811,
+        "P4:UNAVAILABLE": 3,
+        "P5:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "rows": 243,
+      "payoff_sha256": "15ca230aa04aa5402059fb6ae65a22f4ebee6628ff0c425e292e9ff661026e80",
+      "counts": {
+        "P1:UNAVAILABLE": 28,
+        "P2:MEASURED": 219,
+        "P3:MEASURED": 218,
+        "P4:UNAVAILABLE": 24,
+        "P5:MEASURED": 215,
+        "P2:UNAVAILABLE": 24,
+        "P3:UNAVAILABLE": 25,
+        "P5:UNAVAILABLE": 28,
+        "P1:MEASURED": 215,
+        "P4:MEASURED": 219
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-08",
+      "rc": 0,
+      "rows": 495,
+      "payoff_sha256": "6ef761abbd1180d6a22216911624b844f115a5b307128d1ef243cba81a0676b9",
+      "counts": {
+        "P1:MEASURED": 477,
+        "P2:MEASURED": 472,
+        "P3:MEASURED": 471,
+        "P4:MEASURED": 469,
+        "P5:MEASURED": 463,
+        "P4:UNAVAILABLE": 26,
+        "P5:UNAVAILABLE": 32,
+        "P2:UNAVAILABLE": 23,
+        "P3:UNAVAILABLE": 24,
+        "P1:UNAVAILABLE": 18
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "rows": 661,
+      "payoff_sha256": "f75e8b09cf81bf05ece182e179550450d872153c229860caba423fc822c7cb3b",
+      "counts": {
+        "P1:MEASURED": 637,
+        "P2:MEASURED": 642,
+        "P3:MEASURED": 644,
+        "P4:MEASURED": 641,
+        "P5:MEASURED": 643,
+        "P1:UNAVAILABLE": 24,
+        "P2:UNAVAILABLE": 19,
+        "P3:UNAVAILABLE": 17,
+        "P4:UNAVAILABLE": 20,
+        "P5:UNAVAILABLE": 18
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "rows": 721,
+      "payoff_sha256": "9e8ef1260b445f84815a39cc82a4efd0e797d9398146f63cc258578cf18397ee",
+      "counts": {
+        "P1:MEASURED": 675,
+        "P2:MEASURED": 675,
+        "P3:MEASURED": 674,
+        "P4:MEASURED": 680,
+        "P5:MEASURED": 687,
+        "P4:UNAVAILABLE": 41,
+        "P2:UNAVAILABLE": 46,
+        "P3:UNAVAILABLE": 47,
+        "P1:UNAVAILABLE": 46,
+        "P5:UNAVAILABLE": 34
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "rows": 396,
+      "payoff_sha256": "413359ef6295836ce3806d1b36c9f1ddefd7c5a9007b5d8ffbac0e89046a507f",
+      "counts": {
+        "P1:MEASURED": 211,
+        "P2:MEASURED": 206,
+        "P3:MEASURED": 208,
+        "P4:MEASURED": 206,
+        "P5:MEASURED": 215,
+        "P4:UNAVAILABLE": 190,
+        "P5:UNAVAILABLE": 181,
+        "P1:UNAVAILABLE": 185,
+        "P2:UNAVAILABLE": 190,
+        "P3:UNAVAILABLE": 188
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "rows": 356,
+      "payoff_sha256": "aa0f63c8e47519ef10dd7434b15bed6ae4c69b545279a14c0da7547fe231c0e0",
+      "counts": {
+        "P1:MEASURED": 310,
+        "P2:MEASURED": 318,
+        "P3:MEASURED": 317,
+        "P4:MEASURED": 315,
+        "P5:MEASURED": 314,
+        "P1:UNAVAILABLE": 46,
+        "P2:UNAVAILABLE": 38,
+        "P3:UNAVAILABLE": 39,
+        "P4:UNAVAILABLE": 41,
+        "P5:UNAVAILABLE": 42
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "rows": 454,
+      "payoff_sha256": "1a1d848146d2e905290132cde3c459edaf7783bb4b53158352f4c10ed67395d3",
+      "counts": {
+        "P1:MEASURED": 436,
+        "P2:MEASURED": 438,
+        "P3:MEASURED": 435,
+        "P4:MEASURED": 435,
+        "P5:MEASURED": 433,
+        "P2:UNAVAILABLE": 16,
+        "P3:UNAVAILABLE": 19,
+        "P1:UNAVAILABLE": 18,
+        "P5:UNAVAILABLE": 21,
+        "P4:UNAVAILABLE": 19
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "rows": 468,
+      "payoff_sha256": "425ae9af54ca2b9434562047dc9011c353643d2b80384db1a2824042eb462639",
+      "counts": {
+        "P1:MEASURED": 458,
+        "P2:MEASURED": 462,
+        "P3:MEASURED": 462,
+        "P4:MEASURED": 457,
+        "P5:MEASURED": 459,
+        "P4:UNAVAILABLE": 11,
+        "P1:UNAVAILABLE": 10,
+        "P2:UNAVAILABLE": 6,
+        "P3:UNAVAILABLE": 6,
+        "P5:UNAVAILABLE": 9
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "rows": 174,
+      "payoff_sha256": "3bcdb242e3d025e7758ae4d4ced521f4e0dacf8e0513155a3a3f48f74ac79da0",
+      "counts": {
+        "P1:UNAVAILABLE": 107,
+        "P2:UNAVAILABLE": 101,
+        "P3:MEASURED": 74,
+        "P4:UNAVAILABLE": 104,
+        "P5:MEASURED": 66,
+        "P3:UNAVAILABLE": 100,
+        "P5:UNAVAILABLE": 108,
+        "P2:MEASURED": 73,
+        "P4:MEASURED": 70,
+        "P1:MEASURED": 67
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "rows": 759,
+      "payoff_sha256": "93ccc6f92d0e9dd0ea2285fbe7c5f8e4e80f314847bfaf1c70291ad77ab881ac",
+      "counts": {
+        "P1:MEASURED": 756,
+        "P2:MEASURED": 754,
+        "P3:MEASURED": 754,
+        "P4:MEASURED": 757,
+        "P5:MEASURED": 756,
+        "P2:UNAVAILABLE": 5,
+        "P3:UNAVAILABLE": 5,
+        "P5:UNAVAILABLE": 3,
+        "P1:UNAVAILABLE": 3,
+        "P4:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "rows": 415,
+      "payoff_sha256": "723989f00638ca85c68c654002d9143667940dd33cb3b1b7e3dd270a5b7bf0ab",
+      "counts": {
+        "P1:MEASURED": 400,
+        "P2:MEASURED": 397,
+        "P3:MEASURED": 396,
+        "P4:MEASURED": 396,
+        "P5:MEASURED": 397,
+        "P1:UNAVAILABLE": 15,
+        "P2:UNAVAILABLE": 18,
+        "P3:UNAVAILABLE": 19,
+        "P4:UNAVAILABLE": 19,
+        "P5:UNAVAILABLE": 18
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-09",
+      "rc": 0,
+      "rows": 451,
+      "payoff_sha256": "b6ee9be022942650d533915c1a2fc33b8b59806a0c39151565c5d3e4bdaf652f",
+      "counts": {
+        "P1:MEASURED": 395,
+        "P2:MEASURED": 401,
+        "P3:MEASURED": 401,
+        "P4:MEASURED": 394,
+        "P5:MEASURED": 402,
+        "P1:UNAVAILABLE": 56,
+        "P4:UNAVAILABLE": 57,
+        "P5:UNAVAILABLE": 49,
+        "P2:UNAVAILABLE": 50,
+        "P3:UNAVAILABLE": 50
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "rows": 772,
+      "payoff_sha256": "e342ed6f2aa7470f7dd0186a811341f6712b1de50035ac1a36710228af66903b",
+      "counts": {
+        "P1:MEASURED": 769,
+        "P2:MEASURED": 771,
+        "P3:MEASURED": 771,
+        "P4:MEASURED": 771,
+        "P5:MEASURED": 772,
+        "P1:UNAVAILABLE": 3,
+        "P4:UNAVAILABLE": 1,
+        "P2:UNAVAILABLE": 1,
+        "P3:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "rows": 804,
+      "payoff_sha256": "2814ce80e1f84f135a60cc32b227f6b3b2e42682789d48c5f4fcd748350c5bfe",
+      "counts": {
+        "P1:MEASURED": 792,
+        "P2:MEASURED": 792,
+        "P3:MEASURED": 792,
+        "P4:MEASURED": 789,
+        "P5:UNAVAILABLE": 18,
+        "P5:MEASURED": 786,
+        "P4:UNAVAILABLE": 15,
+        "P1:UNAVAILABLE": 12,
+        "P2:UNAVAILABLE": 12,
+        "P3:UNAVAILABLE": 12
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "rows": 546,
+      "payoff_sha256": "ce9f03a5ea836014e806250d5d79ecd3e4a650ba8f50c08245698644b77719bf",
+      "counts": {
+        "P1:MEASURED": 328,
+        "P2:MEASURED": 332,
+        "P3:MEASURED": 322,
+        "P4:UNAVAILABLE": 228,
+        "P5:MEASURED": 335,
+        "P1:UNAVAILABLE": 218,
+        "P4:MEASURED": 318,
+        "P2:UNAVAILABLE": 214,
+        "P3:UNAVAILABLE": 224,
+        "P5:UNAVAILABLE": 211
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "rows": 456,
+      "payoff_sha256": "8e9db8cb59f64005096931156d6e03e8e4c673e5ed9f47de0b755ea5b90259c9",
+      "counts": {
+        "P1:MEASURED": 406,
+        "P2:MEASURED": 407,
+        "P3:MEASURED": 406,
+        "P4:MEASURED": 409,
+        "P5:MEASURED": 420,
+        "P5:UNAVAILABLE": 36,
+        "P4:UNAVAILABLE": 47,
+        "P1:UNAVAILABLE": 50,
+        "P2:UNAVAILABLE": 49,
+        "P3:UNAVAILABLE": 50
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "rows": 354,
+      "payoff_sha256": "f87ad11dd9f91392233341fef237441ba213f7ad49724cff643f70c07df0dd5e",
+      "counts": {
+        "P1:MEASURED": 332,
+        "P2:MEASURED": 331,
+        "P3:MEASURED": 332,
+        "P4:MEASURED": 330,
+        "P5:MEASURED": 336,
+        "P1:UNAVAILABLE": 22,
+        "P2:UNAVAILABLE": 23,
+        "P3:UNAVAILABLE": 22,
+        "P4:UNAVAILABLE": 24,
+        "P5:UNAVAILABLE": 18
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "rows": 479,
+      "payoff_sha256": "010b03b556baadb668c0926448eb1c969c3d7a3dc1b3f3308e6ada99b4f4e21d",
+      "counts": {
+        "P1:MEASURED": 461,
+        "P2:MEASURED": 469,
+        "P3:MEASURED": 468,
+        "P4:MEASURED": 466,
+        "P5:MEASURED": 468,
+        "P1:UNAVAILABLE": 18,
+        "P2:UNAVAILABLE": 10,
+        "P3:UNAVAILABLE": 11,
+        "P4:UNAVAILABLE": 13,
+        "P5:UNAVAILABLE": 11
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "rows": 171,
+      "payoff_sha256": "d20fda482f65352dc7452aa938463800613282a1cad5202b2bb5b4fdbfb8f734",
+      "counts": {
+        "P1:MEASURED": 45,
+        "P2:MEASURED": 56,
+        "P3:MEASURED": 59,
+        "P4:MEASURED": 49,
+        "P5:MEASURED": 48,
+        "P4:UNAVAILABLE": 122,
+        "P5:UNAVAILABLE": 123,
+        "P1:UNAVAILABLE": 126,
+        "P2:UNAVAILABLE": 115,
+        "P3:UNAVAILABLE": 112
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "rows": 819,
+      "payoff_sha256": "09b5448fd6a925b66f05dce8a4d9875a268b1384702d4a295251011ecb3f37ad",
+      "counts": {
+        "P1:MEASURED": 815,
+        "P2:MEASURED": 816,
+        "P3:MEASURED": 815,
+        "P4:MEASURED": 815,
+        "P5:MEASURED": 815,
+        "P2:UNAVAILABLE": 3,
+        "P3:UNAVAILABLE": 4,
+        "P1:UNAVAILABLE": 4,
+        "P4:UNAVAILABLE": 4,
+        "P5:UNAVAILABLE": 4
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "rows": 308,
+      "payoff_sha256": "ea4047c00c607a68e6a921bc6e115f6f693beb0e50348a97c8d83ca6e397c10e",
+      "counts": {
+        "P1:MEASURED": 300,
+        "P2:MEASURED": 295,
+        "P3:MEASURED": 295,
+        "P4:MEASURED": 292,
+        "P5:MEASURED": 302,
+        "P4:UNAVAILABLE": 16,
+        "P5:UNAVAILABLE": 6,
+        "P2:UNAVAILABLE": 13,
+        "P3:UNAVAILABLE": 13,
+        "P1:UNAVAILABLE": 8
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-10",
+      "rc": 0,
+      "rows": 603,
+      "payoff_sha256": "d9ab99f59d73beb378eb27fb2bfc8d0f1a0b99800cdb10b38e758538445b8c54",
+      "counts": {
+        "P1:MEASURED": 552,
+        "P2:MEASURED": 547,
+        "P3:MEASURED": 546,
+        "P4:MEASURED": 547,
+        "P5:MEASURED": 548,
+        "P4:UNAVAILABLE": 56,
+        "P5:UNAVAILABLE": 55,
+        "P2:UNAVAILABLE": 56,
+        "P3:UNAVAILABLE": 57,
+        "P1:UNAVAILABLE": 51
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "rows": 686,
+      "payoff_sha256": "a6c0145fd435fd282fa9ecaef02ab4e7350012f40de263b55216a4ec78b55380",
+      "counts": {
+        "P1:MEASURED": 677,
+        "P2:MEASURED": 677,
+        "P3:MEASURED": 676,
+        "P4:MEASURED": 677,
+        "P5:MEASURED": 679,
+        "P4:UNAVAILABLE": 9,
+        "P1:UNAVAILABLE": 9,
+        "P5:UNAVAILABLE": 7,
+        "P3:UNAVAILABLE": 10,
+        "P2:UNAVAILABLE": 9
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "rows": 753,
+      "payoff_sha256": "c0ed562f50f23039c2f54317358d3df215c810d52dc709bbf4fb0deef12cf30d",
+      "counts": {
+        "P1:MEASURED": 753,
+        "P2:MEASURED": 753,
+        "P3:MEASURED": 753,
+        "P4:MEASURED": 753,
+        "P5:MEASURED": 753
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "rows": 414,
+      "payoff_sha256": "e811e5a0c9fecd8acf5eed43f4a1792986fd8f3be4f7d390e77a9c261631e466",
+      "counts": {
+        "P1:MEASURED": 177,
+        "P2:MEASURED": 184,
+        "P3:MEASURED": 184,
+        "P4:MEASURED": 173,
+        "P5:MEASURED": 176,
+        "P1:UNAVAILABLE": 237,
+        "P2:UNAVAILABLE": 230,
+        "P4:UNAVAILABLE": 241,
+        "P3:UNAVAILABLE": 230,
+        "P5:UNAVAILABLE": 238
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "rows": 424,
+      "payoff_sha256": "901adb04129a711c5f817580edcd8adab0edf77cc2be70cbb39c28ebb5d6546c",
+      "counts": {
+        "P1:MEASURED": 355,
+        "P2:MEASURED": 355,
+        "P3:MEASURED": 351,
+        "P4:MEASURED": 364,
+        "P5:MEASURED": 348,
+        "P4:UNAVAILABLE": 60,
+        "P5:UNAVAILABLE": 76,
+        "P3:UNAVAILABLE": 73,
+        "P1:UNAVAILABLE": 69,
+        "P2:UNAVAILABLE": 69
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "rows": 425,
+      "payoff_sha256": "f037b6f24aa7d760b8b73dd428d958c8b667d4911e7e6aff25a6da1c2d5ead10",
+      "counts": {
+        "P1:MEASURED": 399,
+        "P2:MEASURED": 406,
+        "P3:MEASURED": 402,
+        "P4:MEASURED": 408,
+        "P5:MEASURED": 396,
+        "P1:UNAVAILABLE": 26,
+        "P5:UNAVAILABLE": 29,
+        "P4:UNAVAILABLE": 17,
+        "P3:UNAVAILABLE": 23,
+        "P2:UNAVAILABLE": 19
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "rows": 444,
+      "payoff_sha256": "aabfe05c7c9d5412e0e987d21b06eb973abaf534f34f013fd06fe3f1cb679919",
+      "counts": {
+        "P1:MEASURED": 441,
+        "P2:MEASURED": 440,
+        "P3:MEASURED": 440,
+        "P4:MEASURED": 438,
+        "P5:MEASURED": 436,
+        "P1:UNAVAILABLE": 3,
+        "P2:UNAVAILABLE": 4,
+        "P3:UNAVAILABLE": 4,
+        "P4:UNAVAILABLE": 6,
+        "P5:UNAVAILABLE": 8
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "rows": 36,
+      "payoff_sha256": "6c30465be6d71ef0f71fe1cdf4b2c4c57fddbd4fde392db70ff7c93bff3e1feb",
+      "counts": {
+        "P1:UNAVAILABLE": 32,
+        "P2:UNAVAILABLE": 32,
+        "P3:UNAVAILABLE": 33,
+        "P4:UNAVAILABLE": 34,
+        "P5:UNAVAILABLE": 32,
+        "P1:MEASURED": 4,
+        "P2:MEASURED": 4,
+        "P3:MEASURED": 3,
+        "P5:MEASURED": 4,
+        "P4:MEASURED": 2
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "rows": 876,
+      "payoff_sha256": "cb9a00d9a1a040fcc94b07437d5a220efff19bba8dd4d9d54efb73b7f1c9bd6b",
+      "counts": {
+        "P1:MEASURED": 866,
+        "P2:MEASURED": 867,
+        "P3:MEASURED": 867,
+        "P4:MEASURED": 867,
+        "P5:MEASURED": 867,
+        "P1:UNAVAILABLE": 10,
+        "P2:UNAVAILABLE": 9,
+        "P3:UNAVAILABLE": 9,
+        "P4:UNAVAILABLE": 9,
+        "P5:UNAVAILABLE": 9
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "rows": 305,
+      "payoff_sha256": "7147c9817f8d9abae236fed2e5eadc9c845e5a213c210b8fc73916edff9dbb08",
+      "counts": {
+        "P1:MEASURED": 289,
+        "P2:MEASURED": 291,
+        "P3:MEASURED": 290,
+        "P4:MEASURED": 291,
+        "P5:MEASURED": 288,
+        "P5:UNAVAILABLE": 17,
+        "P4:UNAVAILABLE": 14,
+        "P1:UNAVAILABLE": 16,
+        "P2:UNAVAILABLE": 14,
+        "P3:UNAVAILABLE": 15
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-11",
+      "rc": 0,
+      "rows": 507,
+      "payoff_sha256": "47fad62271a0fc55c08505d064b7dc4fb412d9ede8dd305a5fc6b570008894e4",
+      "counts": {
+        "P1:MEASURED": 475,
+        "P2:MEASURED": 473,
+        "P3:MEASURED": 473,
+        "P4:MEASURED": 474,
+        "P5:MEASURED": 477,
+        "P5:UNAVAILABLE": 30,
+        "P1:UNAVAILABLE": 32,
+        "P2:UNAVAILABLE": 34,
+        "P3:UNAVAILABLE": 34,
+        "P4:UNAVAILABLE": 33
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "rows": 532,
+      "payoff_sha256": "7c712c0ed99b3268eb90d59372f8e04abfcd0a4f47a6b83cb062de20df1184b6",
+      "counts": {
+        "P1:MEASURED": 504,
+        "P2:MEASURED": 500,
+        "P3:MEASURED": 498,
+        "P4:MEASURED": 500,
+        "P5:MEASURED": 495,
+        "P5:UNAVAILABLE": 37,
+        "P2:UNAVAILABLE": 32,
+        "P3:UNAVAILABLE": 34,
+        "P4:UNAVAILABLE": 32,
+        "P1:UNAVAILABLE": 28
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "rows": 874,
+      "payoff_sha256": "dfd3a2bba3749f47f9640d96f4186f0490560918b4e15c6fc924a4a6d54aa928",
+      "counts": {
+        "P1:MEASURED": 874,
+        "P2:MEASURED": 873,
+        "P3:MEASURED": 873,
+        "P4:MEASURED": 874,
+        "P5:MEASURED": 874,
+        "P2:UNAVAILABLE": 1,
+        "P3:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "rows": 364,
+      "payoff_sha256": "0878472a1ffb68d3500bf56807bb5f63fa96a93786d8be88ec8203a4f99c2463",
+      "counts": {
+        "P1:UNAVAILABLE": 179,
+        "P2:UNAVAILABLE": 195,
+        "P3:UNAVAILABLE": 192,
+        "P4:UNAVAILABLE": 204,
+        "P5:UNAVAILABLE": 199,
+        "P1:MEASURED": 185,
+        "P2:MEASURED": 169,
+        "P3:MEASURED": 172,
+        "P4:MEASURED": 160,
+        "P5:MEASURED": 165
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "rows": 560,
+      "payoff_sha256": "bf617bc6a3cc41674ea88a8df993ce875967280d2af09ebf6a38ee832d50456c",
+      "counts": {
+        "P1:MEASURED": 490,
+        "P2:MEASURED": 492,
+        "P3:MEASURED": 490,
+        "P4:MEASURED": 484,
+        "P5:MEASURED": 492,
+        "P4:UNAVAILABLE": 76,
+        "P5:UNAVAILABLE": 68,
+        "P1:UNAVAILABLE": 70,
+        "P2:UNAVAILABLE": 68,
+        "P3:UNAVAILABLE": 70
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "rows": 335,
+      "payoff_sha256": "c9a466792f8a236624b7127f8c9823a52c1f2973359b19461bcb82f74dd917c5",
+      "counts": {
+        "P1:MEASURED": 319,
+        "P2:MEASURED": 322,
+        "P3:MEASURED": 321,
+        "P4:MEASURED": 317,
+        "P5:MEASURED": 316,
+        "P2:UNAVAILABLE": 13,
+        "P1:UNAVAILABLE": 16,
+        "P3:UNAVAILABLE": 14,
+        "P4:UNAVAILABLE": 18,
+        "P5:UNAVAILABLE": 19
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "rows": 393,
+      "payoff_sha256": "a8bcd829097c0f77ed013668b2a269f87cbbaf54caa667703b1829390e6cbc30",
+      "counts": {
+        "P1:MEASURED": 385,
+        "P2:MEASURED": 382,
+        "P3:MEASURED": 382,
+        "P4:MEASURED": 378,
+        "P5:MEASURED": 384,
+        "P2:UNAVAILABLE": 11,
+        "P3:UNAVAILABLE": 11,
+        "P5:UNAVAILABLE": 9,
+        "P1:UNAVAILABLE": 8,
+        "P4:UNAVAILABLE": 15
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "rows": 45,
+      "payoff_sha256": "57bc6689363d3874a75e429869e3c1c42db4848a185625c16a339f3eb5698a97",
+      "counts": {
+        "P1:UNAVAILABLE": 39,
+        "P2:UNAVAILABLE": 43,
+        "P3:UNAVAILABLE": 43,
+        "P4:UNAVAILABLE": 40,
+        "P5:UNAVAILABLE": 40,
+        "P1:MEASURED": 6,
+        "P4:MEASURED": 5,
+        "P5:MEASURED": 5,
+        "P2:MEASURED": 2,
+        "P3:MEASURED": 2
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "rows": 846,
+      "payoff_sha256": "c02f28adad6abf5b8480f1157d3161eb0cada86b89604e99e8809b17f33585a5",
+      "counts": {
+        "P1:MEASURED": 842,
+        "P2:MEASURED": 841,
+        "P3:MEASURED": 840,
+        "P4:MEASURED": 841,
+        "P5:MEASURED": 837,
+        "P5:UNAVAILABLE": 9,
+        "P2:UNAVAILABLE": 5,
+        "P3:UNAVAILABLE": 6,
+        "P4:UNAVAILABLE": 5,
+        "P1:UNAVAILABLE": 4
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "rows": 359,
+      "payoff_sha256": "1949ec377ae760f9dd7bb8dbb3857dc3b0b4febcbb6461d449fb6c0b73afb979",
+      "counts": {
+        "P1:MEASURED": 344,
+        "P2:MEASURED": 348,
+        "P3:MEASURED": 349,
+        "P4:MEASURED": 347,
+        "P5:MEASURED": 348,
+        "P1:UNAVAILABLE": 15,
+        "P2:UNAVAILABLE": 11,
+        "P3:UNAVAILABLE": 10,
+        "P5:UNAVAILABLE": 11,
+        "P4:UNAVAILABLE": 12
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-12",
+      "rc": 0,
+      "rows": 414,
+      "payoff_sha256": "70503754420d30d3b0861fdf337b049a58d981a6536af667f4019dfb7733a6d6",
+      "counts": {
+        "P1:MEASURED": 378,
+        "P2:MEASURED": 382,
+        "P3:MEASURED": 380,
+        "P4:MEASURED": 375,
+        "P5:MEASURED": 376,
+        "P5:UNAVAILABLE": 38,
+        "P4:UNAVAILABLE": 39,
+        "P1:UNAVAILABLE": 36,
+        "P2:UNAVAILABLE": 32,
+        "P3:UNAVAILABLE": 34
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "rows": 554,
+      "payoff_sha256": "1d8f74c28f35b9d42607bc98eacdc6fec233be4cb137628d217de61c4a28688f",
+      "counts": {
+        "P1:UNAVAILABLE": 56,
+        "P2:UNAVAILABLE": 55,
+        "P3:UNAVAILABLE": 55,
+        "P4:UNAVAILABLE": 50,
+        "P5:UNAVAILABLE": 45,
+        "P1:MEASURED": 498,
+        "P2:MEASURED": 499,
+        "P3:MEASURED": 499,
+        "P4:MEASURED": 504,
+        "P5:MEASURED": 509
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "rows": 870,
+      "payoff_sha256": "7b1876628a50fd1c5c7efba528cbcacc4fdec3fdbfc1e0b9b21d91ada9cf6aeb",
+      "counts": {
+        "P1:MEASURED": 868,
+        "P2:MEASURED": 870,
+        "P3:MEASURED": 870,
+        "P4:MEASURED": 870,
+        "P5:MEASURED": 868,
+        "P1:UNAVAILABLE": 2,
+        "P5:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "rows": 378,
+      "payoff_sha256": "7b3218803fe77a3d7311eb3a9f272ce43f6ea54a1ad011710600abf71ab23a60",
+      "counts": {
+        "P1:MEASURED": 211,
+        "P2:MEASURED": 193,
+        "P3:MEASURED": 191,
+        "P4:MEASURED": 194,
+        "P5:MEASURED": 196,
+        "P4:UNAVAILABLE": 184,
+        "P5:UNAVAILABLE": 182,
+        "P2:UNAVAILABLE": 185,
+        "P3:UNAVAILABLE": 187,
+        "P1:UNAVAILABLE": 167
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "rows": 371,
+      "payoff_sha256": "b608222096a57ccb2bce3bd193ac89040ebef45058c8b6af29f179214d735881",
+      "counts": {
+        "P1:MEASURED": 300,
+        "P2:MEASURED": 295,
+        "P3:MEASURED": 298,
+        "P4:MEASURED": 290,
+        "P5:MEASURED": 301,
+        "P2:UNAVAILABLE": 76,
+        "P3:UNAVAILABLE": 73,
+        "P1:UNAVAILABLE": 71,
+        "P4:UNAVAILABLE": 81,
+        "P5:UNAVAILABLE": 70
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "rows": 505,
+      "payoff_sha256": "adcb5b70fde860cac9553ae5e80c6c4b62f1a5f80131860e6c2489f8da7b08d7",
+      "counts": {
+        "P1:MEASURED": 497,
+        "P2:MEASURED": 497,
+        "P3:MEASURED": 498,
+        "P4:MEASURED": 501,
+        "P5:MEASURED": 498,
+        "P1:UNAVAILABLE": 8,
+        "P2:UNAVAILABLE": 8,
+        "P3:UNAVAILABLE": 7,
+        "P5:UNAVAILABLE": 7,
+        "P4:UNAVAILABLE": 4
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "rows": 583,
+      "payoff_sha256": "96937a896ebb409760389bfe507683018b36bf8d5c758f2ec1f9330e8edf749e",
+      "counts": {
+        "P1:MEASURED": 583,
+        "P2:MEASURED": 581,
+        "P3:MEASURED": 582,
+        "P4:MEASURED": 583,
+        "P5:MEASURED": 582,
+        "P2:UNAVAILABLE": 2,
+        "P3:UNAVAILABLE": 1,
+        "P5:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "rows": 165,
+      "payoff_sha256": "78a8c10e0d726d23a44d13cb453fb68a9f7424c52532b6d88b8df30670427cac",
+      "counts": {
+        "P1:UNAVAILABLE": 142,
+        "P2:UNAVAILABLE": 133,
+        "P3:UNAVAILABLE": 133,
+        "P4:UNAVAILABLE": 141,
+        "P5:UNAVAILABLE": 136,
+        "P2:MEASURED": 32,
+        "P3:MEASURED": 32,
+        "P4:MEASURED": 24,
+        "P5:MEASURED": 29,
+        "P1:MEASURED": 23
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "rows": 642,
+      "payoff_sha256": "9f7a00cd7f86476f6061586f5c4ce95b6c46d83bbd7c9a31663d68d57060c5fa",
+      "counts": {
+        "P1:MEASURED": 637,
+        "P2:MEASURED": 639,
+        "P3:MEASURED": 638,
+        "P4:MEASURED": 638,
+        "P5:MEASURED": 639,
+        "P4:UNAVAILABLE": 4,
+        "P5:UNAVAILABLE": 3,
+        "P2:UNAVAILABLE": 3,
+        "P3:UNAVAILABLE": 4,
+        "P1:UNAVAILABLE": 5
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "rows": 463,
+      "payoff_sha256": "8ec61c10045cf674c9b29d57023a8495938ee525e59e08810357544762d6619d",
+      "counts": {
+        "P1:MEASURED": 450,
+        "P2:MEASURED": 453,
+        "P3:MEASURED": 452,
+        "P4:MEASURED": 452,
+        "P5:MEASURED": 451,
+        "P1:UNAVAILABLE": 13,
+        "P2:UNAVAILABLE": 10,
+        "P3:UNAVAILABLE": 11,
+        "P4:UNAVAILABLE": 11,
+        "P5:UNAVAILABLE": 12
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-13",
+      "rc": 0,
+      "rows": 556,
+      "payoff_sha256": "0160225c0c42033524774bf76e4de9cc9ac64e9acb7f086938738a79f2e73dc6",
+      "counts": {
+        "P1:MEASURED": 511,
+        "P2:MEASURED": 524,
+        "P3:MEASURED": 523,
+        "P4:MEASURED": 519,
+        "P5:UNAVAILABLE": 38,
+        "P2:UNAVAILABLE": 32,
+        "P3:UNAVAILABLE": 33,
+        "P5:MEASURED": 518,
+        "P1:UNAVAILABLE": 45,
+        "P4:UNAVAILABLE": 37
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "rows": 729,
+      "payoff_sha256": "b41b63bb932491ea2386c78c7eb764449010f127ff73d5ada9ae0d77c401eeb1",
+      "counts": {
+        "P1:MEASURED": 720,
+        "P2:MEASURED": 723,
+        "P3:MEASURED": 721,
+        "P4:UNAVAILABLE": 17,
+        "P5:MEASURED": 719,
+        "P4:MEASURED": 712,
+        "P2:UNAVAILABLE": 6,
+        "P3:UNAVAILABLE": 8,
+        "P1:UNAVAILABLE": 9,
+        "P5:UNAVAILABLE": 10
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "rows": 801,
+      "payoff_sha256": "c82cd3bc3d0526cadba2b94a6b8daa21d70ba7ef7f2b9cf713d40c390c966fd1",
+      "counts": {
+        "P1:MEASURED": 795,
+        "P2:MEASURED": 793,
+        "P3:MEASURED": 793,
+        "P4:MEASURED": 795,
+        "P5:MEASURED": 797,
+        "P2:UNAVAILABLE": 8,
+        "P3:UNAVAILABLE": 8,
+        "P1:UNAVAILABLE": 6,
+        "P4:UNAVAILABLE": 6,
+        "P5:UNAVAILABLE": 4
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "rows": 406,
+      "payoff_sha256": "f3b47ac7296b9bb63f441f47ff66f245f8c1bddb01f2451c3c1fefd215d0fa66",
+      "counts": {
+        "P1:UNAVAILABLE": 206,
+        "P2:UNAVAILABLE": 217,
+        "P3:UNAVAILABLE": 219,
+        "P4:UNAVAILABLE": 221,
+        "P5:UNAVAILABLE": 223,
+        "P4:MEASURED": 185,
+        "P5:MEASURED": 183,
+        "P1:MEASURED": 200,
+        "P2:MEASURED": 189,
+        "P3:MEASURED": 187
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "rows": 311,
+      "payoff_sha256": "be21e0a81c721bb489002a94ca88d146c5d4dea3f98315812eae800a451bf552",
+      "counts": {
+        "P1:MEASURED": 216,
+        "P2:MEASURED": 212,
+        "P3:MEASURED": 210,
+        "P4:MEASURED": 196,
+        "P5:MEASURED": 199,
+        "P1:UNAVAILABLE": 95,
+        "P4:UNAVAILABLE": 115,
+        "P2:UNAVAILABLE": 99,
+        "P3:UNAVAILABLE": 101,
+        "P5:UNAVAILABLE": 112
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "rows": 530,
+      "payoff_sha256": "49170e14d9b745a801ec1c1abaf71141ca1c5eb626aa7dc8f1fa5daa48635974",
+      "counts": {
+        "P1:MEASURED": 502,
+        "P2:MEASURED": 502,
+        "P3:MEASURED": 502,
+        "P4:MEASURED": 508,
+        "P5:MEASURED": 508,
+        "P1:UNAVAILABLE": 28,
+        "P2:UNAVAILABLE": 28,
+        "P3:UNAVAILABLE": 28,
+        "P4:UNAVAILABLE": 22,
+        "P5:UNAVAILABLE": 22
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "rows": 626,
+      "payoff_sha256": "b761b207e0ec46b08ee22e0feae6089623a80e4b0b4429fd134304ea747505c8",
+      "counts": {
+        "P1:MEASURED": 626,
+        "P2:MEASURED": 625,
+        "P3:MEASURED": 625,
+        "P4:MEASURED": 626,
+        "P5:MEASURED": 625,
+        "P2:UNAVAILABLE": 1,
+        "P3:UNAVAILABLE": 1,
+        "P5:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "rows": 129,
+      "payoff_sha256": "7b67c062764334806fba87660b4af6cb481c56c3b6a94fb0754f6a9775e02d73",
+      "counts": {
+        "P1:UNAVAILABLE": 111,
+        "P2:UNAVAILABLE": 108,
+        "P3:UNAVAILABLE": 110,
+        "P4:UNAVAILABLE": 115,
+        "P5:UNAVAILABLE": 116,
+        "P1:MEASURED": 18,
+        "P2:MEASURED": 21,
+        "P4:MEASURED": 14,
+        "P5:MEASURED": 13,
+        "P3:MEASURED": 19
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "rows": 681,
+      "payoff_sha256": "e54ae9eaa96104fa85b1561f5d3adb30a349569a31c169e8606b88802715b365",
+      "counts": {
+        "P1:MEASURED": 681,
+        "P2:MEASURED": 681,
+        "P3:MEASURED": 681,
+        "P4:MEASURED": 681,
+        "P5:MEASURED": 681
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "rows": 473,
+      "payoff_sha256": "3a7109ab300798483671016e6ad4e58c6a13f4dbc42d86721b0ca2c2b45358a6",
+      "counts": {
+        "P1:MEASURED": 458,
+        "P2:MEASURED": 456,
+        "P3:MEASURED": 454,
+        "P4:UNAVAILABLE": 16,
+        "P5:MEASURED": 462,
+        "P2:UNAVAILABLE": 17,
+        "P3:UNAVAILABLE": 19,
+        "P4:MEASURED": 457,
+        "P1:UNAVAILABLE": 15,
+        "P5:UNAVAILABLE": 11
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-14",
+      "rc": 0,
+      "rows": 523,
+      "payoff_sha256": "10de7040ae0221e84bceabd46027341b7b1fc5a970dc810584c9c073e2677190",
+      "counts": {
+        "P1:MEASURED": 503,
+        "P2:MEASURED": 504,
+        "P3:MEASURED": 503,
+        "P4:MEASURED": 510,
+        "P5:MEASURED": 512,
+        "P2:UNAVAILABLE": 19,
+        "P3:UNAVAILABLE": 20,
+        "P1:UNAVAILABLE": 20,
+        "P4:UNAVAILABLE": 13,
+        "P5:UNAVAILABLE": 11
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "rows": 827,
+      "payoff_sha256": "98332298485451762b4f3410e631334e6cf72936ecfee1b4bc13f80d358e8715",
+      "counts": {
+        "P1:MEASURED": 821,
+        "P2:MEASURED": 823,
+        "P3:MEASURED": 823,
+        "P4:MEASURED": 820,
+        "P5:MEASURED": 818,
+        "P1:UNAVAILABLE": 6,
+        "P2:UNAVAILABLE": 4,
+        "P3:UNAVAILABLE": 4,
+        "P4:UNAVAILABLE": 7,
+        "P5:UNAVAILABLE": 9
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "rows": 772,
+      "payoff_sha256": "649525d8f20caeb95c97215eef742d5fb73fd942cca7adac3a552bc86e833200",
+      "counts": {
+        "P1:MEASURED": 770,
+        "P2:MEASURED": 770,
+        "P3:MEASURED": 770,
+        "P4:MEASURED": 768,
+        "P5:MEASURED": 770,
+        "P4:UNAVAILABLE": 4,
+        "P1:UNAVAILABLE": 2,
+        "P2:UNAVAILABLE": 2,
+        "P3:UNAVAILABLE": 2,
+        "P5:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "rows": 363,
+      "payoff_sha256": "ded843ed4f6b089e01ea19beb150c594eb1b275a3d254c46fba6596202a37745",
+      "counts": {
+        "P1:MEASURED": 121,
+        "P2:MEASURED": 138,
+        "P3:MEASURED": 137,
+        "P4:MEASURED": 128,
+        "P5:MEASURED": 135,
+        "P1:UNAVAILABLE": 242,
+        "P4:UNAVAILABLE": 235,
+        "P2:UNAVAILABLE": 225,
+        "P3:UNAVAILABLE": 226,
+        "P5:UNAVAILABLE": 228
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "rows": 300,
+      "payoff_sha256": "b0489b982bc507ac4dc1369d6b61376a8abfb1183a112541a4a262b0df974730",
+      "counts": {
+        "P1:MEASURED": 212,
+        "P2:UNAVAILABLE": 81,
+        "P3:UNAVAILABLE": 81,
+        "P4:MEASURED": 214,
+        "P5:MEASURED": 204,
+        "P1:UNAVAILABLE": 88,
+        "P2:MEASURED": 219,
+        "P3:MEASURED": 219,
+        "P4:UNAVAILABLE": 86,
+        "P5:UNAVAILABLE": 96
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "rows": 647,
+      "payoff_sha256": "2b3aa7c04ff4adddaadd8afd9206c20e1f82b43a9d5cef3adeaf4f39ccb36366",
+      "counts": {
+        "P1:MEASURED": 646,
+        "P2:MEASURED": 641,
+        "P3:MEASURED": 641,
+        "P4:MEASURED": 645,
+        "P5:MEASURED": 643,
+        "P2:UNAVAILABLE": 6,
+        "P3:UNAVAILABLE": 6,
+        "P5:UNAVAILABLE": 4,
+        "P1:UNAVAILABLE": 1,
+        "P4:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "rows": 663,
+      "payoff_sha256": "f86ae080f3dc65911f315722f7f99d49f36ccfec2689a0db11a886c064e45faf",
+      "counts": {
+        "P1:MEASURED": 658,
+        "P2:MEASURED": 658,
+        "P3:MEASURED": 658,
+        "P4:MEASURED": 656,
+        "P5:MEASURED": 658,
+        "P4:UNAVAILABLE": 7,
+        "P1:UNAVAILABLE": 5,
+        "P2:UNAVAILABLE": 5,
+        "P3:UNAVAILABLE": 5,
+        "P5:UNAVAILABLE": 5
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "rows": 45,
+      "payoff_sha256": "a41c69592bc637bf6d4cd65af3e40bcab2a2c8bd124f5070831500ed8f5fc40e",
+      "counts": {
+        "P1:UNAVAILABLE": 38,
+        "P2:UNAVAILABLE": 38,
+        "P3:UNAVAILABLE": 38,
+        "P4:UNAVAILABLE": 43,
+        "P5:UNAVAILABLE": 40,
+        "P5:MEASURED": 5,
+        "P4:MEASURED": 2,
+        "P1:MEASURED": 7,
+        "P2:MEASURED": 7,
+        "P3:MEASURED": 7
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "rows": 692,
+      "payoff_sha256": "09eb2894cea5209319cd24baa4b36c8f8eb11adaca43e2769216f9cf4a70be75",
+      "counts": {
+        "P1:MEASURED": 692,
+        "P2:MEASURED": 692,
+        "P3:MEASURED": 692,
+        "P4:MEASURED": 692,
+        "P5:MEASURED": 692
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "rows": 516,
+      "payoff_sha256": "dd0572fdac4acd550cdfdc6c316b8624aa9a6bc9dcc77d4e6ec120cfb680c1b3",
+      "counts": {
+        "P1:MEASURED": 497,
+        "P2:MEASURED": 506,
+        "P3:MEASURED": 506,
+        "P4:MEASURED": 503,
+        "P5:MEASURED": 501,
+        "P1:UNAVAILABLE": 19,
+        "P5:UNAVAILABLE": 15,
+        "P4:UNAVAILABLE": 13,
+        "P2:UNAVAILABLE": 10,
+        "P3:UNAVAILABLE": 10
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-15",
+      "rc": 0,
+      "rows": 447,
+      "payoff_sha256": "e49ad834985907709b47fd4392cc54efdaa9f7f79c08898c34d0a76582e555e5",
+      "counts": {
+        "P1:MEASURED": 408,
+        "P2:MEASURED": 408,
+        "P3:MEASURED": 411,
+        "P4:MEASURED": 409,
+        "P5:MEASURED": 409,
+        "P3:UNAVAILABLE": 36,
+        "P4:UNAVAILABLE": 38,
+        "P1:UNAVAILABLE": 39,
+        "P5:UNAVAILABLE": 38,
+        "P2:UNAVAILABLE": 39
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "rows": 679,
+      "payoff_sha256": "33a34a715e2c56e56b8d4dd628f7d337d4b52e5a163a55c0bebed3121792ebdd",
+      "counts": {
+        "P1:MEASURED": 655,
+        "P2:MEASURED": 659,
+        "P3:MEASURED": 658,
+        "P4:MEASURED": 659,
+        "P5:MEASURED": 664,
+        "P1:UNAVAILABLE": 24,
+        "P2:UNAVAILABLE": 20,
+        "P3:UNAVAILABLE": 21,
+        "P4:UNAVAILABLE": 20,
+        "P5:UNAVAILABLE": 15
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "rows": 876,
+      "payoff_sha256": "4f6756409e5546c8b2ac47027680e390087f382ddc2e58d9eb2e9d92c66ffd97",
+      "counts": {
+        "P1:MEASURED": 873,
+        "P2:MEASURED": 873,
+        "P3:MEASURED": 873,
+        "P4:MEASURED": 873,
+        "P5:MEASURED": 874,
+        "P5:UNAVAILABLE": 2,
+        "P2:UNAVAILABLE": 3,
+        "P3:UNAVAILABLE": 3,
+        "P1:UNAVAILABLE": 3,
+        "P4:UNAVAILABLE": 3
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "rows": 305,
+      "payoff_sha256": "58b37c00acd766b815f2af5dd6e19d311264289f8036c7dd5fc4269f33ed760f",
+      "counts": {
+        "P1:MEASURED": 79,
+        "P2:MEASURED": 85,
+        "P3:MEASURED": 85,
+        "P4:MEASURED": 82,
+        "P5:MEASURED": 93,
+        "P1:UNAVAILABLE": 226,
+        "P2:UNAVAILABLE": 220,
+        "P3:UNAVAILABLE": 220,
+        "P4:UNAVAILABLE": 223,
+        "P5:UNAVAILABLE": 212
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "rows": 227,
+      "payoff_sha256": "309cfa74eea1a9d8690d2cfe25112789c5c29a45faf8c81e8cc5f3b6477c06f4",
+      "counts": {
+        "P1:MEASURED": 150,
+        "P2:MEASURED": 157,
+        "P3:MEASURED": 158,
+        "P4:UNAVAILABLE": 75,
+        "P5:MEASURED": 153,
+        "P4:MEASURED": 152,
+        "P5:UNAVAILABLE": 74,
+        "P1:UNAVAILABLE": 77,
+        "P2:UNAVAILABLE": 70,
+        "P3:UNAVAILABLE": 69
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "rows": 492,
+      "payoff_sha256": "aa1a8539425501cd420c465c0b249089f0b3f9171c82b090e13291a23759faa0",
+      "counts": {
+        "P1:MEASURED": 470,
+        "P2:MEASURED": 478,
+        "P3:MEASURED": 477,
+        "P4:MEASURED": 469,
+        "P5:MEASURED": 475,
+        "P4:UNAVAILABLE": 23,
+        "P1:UNAVAILABLE": 22,
+        "P2:UNAVAILABLE": 14,
+        "P3:UNAVAILABLE": 15,
+        "P5:UNAVAILABLE": 17
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "rows": 586,
+      "payoff_sha256": "e64760a87f111531852ea48b06062689f757b9dc048c24a72ca64db2f4cf8ba0",
+      "counts": {
+        "P1:MEASURED": 582,
+        "P2:MEASURED": 581,
+        "P3:MEASURED": 581,
+        "P4:MEASURED": 584,
+        "P5:MEASURED": 581,
+        "P1:UNAVAILABLE": 4,
+        "P2:UNAVAILABLE": 5,
+        "P3:UNAVAILABLE": 5,
+        "P5:UNAVAILABLE": 5,
+        "P4:UNAVAILABLE": 2
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "rows": 70,
+      "payoff_sha256": "51a1c14e17b88abffad4653abcfd47131a0762fb236e71565dcddbd7dc61bbe5",
+      "counts": {
+        "P1:UNAVAILABLE": 60,
+        "P2:UNAVAILABLE": 67,
+        "P3:UNAVAILABLE": 68,
+        "P4:UNAVAILABLE": 66,
+        "P5:UNAVAILABLE": 65,
+        "P4:MEASURED": 4,
+        "P1:MEASURED": 10,
+        "P2:MEASURED": 3,
+        "P3:MEASURED": 2,
+        "P5:MEASURED": 5
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "rows": 743,
+      "payoff_sha256": "4a795adc52f588fe89a7386e1857f514deeec7ad24ea035c6610a4a78e17fdf8",
+      "counts": {
+        "P1:MEASURED": 742,
+        "P2:MEASURED": 743,
+        "P3:MEASURED": 743,
+        "P4:MEASURED": 742,
+        "P5:MEASURED": 743,
+        "P4:UNAVAILABLE": 1,
+        "P1:UNAVAILABLE": 1
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "rows": 447,
+      "payoff_sha256": "ffd6b202aae4bd880ed2ba1ee81a569790ea0e169343ed44791fa538bc27c726",
+      "counts": {
+        "P1:MEASURED": 428,
+        "P2:MEASURED": 427,
+        "P3:MEASURED": 426,
+        "P4:MEASURED": 429,
+        "P5:MEASURED": 424,
+        "P2:UNAVAILABLE": 20,
+        "P3:UNAVAILABLE": 21,
+        "P1:UNAVAILABLE": 19,
+        "P5:UNAVAILABLE": 23,
+        "P4:UNAVAILABLE": 18
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-16",
+      "rc": 0,
+      "rows": 372,
+      "payoff_sha256": "770eb2b974c7992676465282db14523c946a15b3b9cf522682e24d9f75ae8af8",
+      "counts": {
+        "P1:MEASURED": 328,
+        "P2:UNAVAILABLE": 50,
+        "P3:UNAVAILABLE": 50,
+        "P4:MEASURED": 332,
+        "P5:MEASURED": 323,
+        "P2:MEASURED": 322,
+        "P3:MEASURED": 322,
+        "P5:UNAVAILABLE": 49,
+        "P1:UNAVAILABLE": 44,
+        "P4:UNAVAILABLE": 40
+      }
+    },
+    {
+      "symbol": "PIEVERSEUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "rows": 499,
+      "payoff_sha256": "509e22f6fa5a14204dc015c9874e99956ef88263effcb50358ca98413fd39a41",
+      "counts": {
+        "P1:MEASURED": 477,
+        "P2:MEASURED": 473,
+        "P3:MEASURED": 471,
+        "P4:MEASURED": 466,
+        "P5:MEASURED": 476,
+        "P1:UNAVAILABLE": 22,
+        "P2:UNAVAILABLE": 26,
+        "P3:UNAVAILABLE": 28,
+        "P4:UNAVAILABLE": 33,
+        "P5:UNAVAILABLE": 23
+      }
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "rows": 635,
+      "payoff_sha256": "0a193c57e0d6541521c8dbbb0c1315ee2c1b5e4f9e14c153b9cc18989ce3ad5f",
+      "counts": {
+        "P1:MEASURED": 622,
+        "P2:MEASURED": 625,
+        "P3:MEASURED": 624,
+        "P4:MEASURED": 626,
+        "P5:MEASURED": 627,
+        "P1:UNAVAILABLE": 13,
+        "P2:UNAVAILABLE": 10,
+        "P3:UNAVAILABLE": 11,
+        "P4:UNAVAILABLE": 9,
+        "P5:UNAVAILABLE": 8
+      }
+    },
+    {
+      "symbol": "ELSAUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "rows": 151,
+      "payoff_sha256": "66ca95981a6833ed3360a340f6926e703828c3a142c09b1df0fd77baca7c99ca",
+      "counts": {
+        "P1:UNAVAILABLE": 108,
+        "P2:UNAVAILABLE": 114,
+        "P3:UNAVAILABLE": 115,
+        "P4:UNAVAILABLE": 112,
+        "P5:UNAVAILABLE": 109,
+        "P2:MEASURED": 37,
+        "P3:MEASURED": 36,
+        "P5:MEASURED": 42,
+        "P4:MEASURED": 39,
+        "P1:MEASURED": 43
+      }
+    },
+    {
+      "symbol": "PROMUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "rows": 367,
+      "payoff_sha256": "1bdc76d86a350c3b66334a29ce38bdb23e3a45a25b6e3704fda109f49b3b161d",
+      "counts": {
+        "P1:UNAVAILABLE": 51,
+        "P2:UNAVAILABLE": 51,
+        "P3:UNAVAILABLE": 51,
+        "P4:UNAVAILABLE": 62,
+        "P5:UNAVAILABLE": 67,
+        "P1:MEASURED": 316,
+        "P2:MEASURED": 316,
+        "P3:MEASURED": 316,
+        "P4:MEASURED": 305,
+        "P5:MEASURED": 300
+      }
+    },
+    {
+      "symbol": "VVVUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "rows": 482,
+      "payoff_sha256": "00f03e8455758d8940a8027a402f5294f0b7ea50fb5e75c380d7f3cc519ae6f2",
+      "counts": {
+        "P1:MEASURED": 479,
+        "P2:MEASURED": 477,
+        "P3:MEASURED": 478,
+        "P4:MEASURED": 478,
+        "P5:MEASURED": 472,
+        "P4:UNAVAILABLE": 4,
+        "P5:UNAVAILABLE": 10,
+        "P2:UNAVAILABLE": 5,
+        "P3:UNAVAILABLE": 4,
+        "P1:UNAVAILABLE": 3
+      }
+    },
+    {
+      "symbol": "INJUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "rows": 478,
+      "payoff_sha256": "b52cb0f4cc459d5ea620fc9753aa03548305f0e43a54fe842f5a4a481a318b29",
+      "counts": {
+        "P1:MEASURED": 476,
+        "P2:MEASURED": 474,
+        "P3:MEASURED": 473,
+        "P4:MEASURED": 474,
+        "P5:MEASURED": 475,
+        "P2:UNAVAILABLE": 4,
+        "P3:UNAVAILABLE": 5,
+        "P4:UNAVAILABLE": 4,
+        "P1:UNAVAILABLE": 2,
+        "P5:UNAVAILABLE": 3
+      }
+    },
+    {
+      "symbol": "PHAROSUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "rows": 343,
+      "payoff_sha256": "420e301035d4c190374f3a5c9166255ac6381930f481ec793cca319f6fbd50d3",
+      "counts": {
+        "P1:UNAVAILABLE": 73,
+        "P2:UNAVAILABLE": 72,
+        "P3:UNAVAILABLE": 70,
+        "P4:UNAVAILABLE": 78,
+        "P5:UNAVAILABLE": 71,
+        "P2:MEASURED": 271,
+        "P3:MEASURED": 273,
+        "P5:MEASURED": 272,
+        "P1:MEASURED": 270,
+        "P4:MEASURED": 265
+      }
+    },
+    {
+      "symbol": "AKEUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "rows": 625,
+      "payoff_sha256": "8671a0da901afc841a7d2ac348f98644271b017861ebc5329c40c6668a626a11",
+      "counts": {
+        "P1:MEASURED": 625,
+        "P2:MEASURED": 625,
+        "P3:MEASURED": 625,
+        "P4:MEASURED": 625,
+        "P5:MEASURED": 625
+      }
+    },
+    {
+      "symbol": "QNTUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "rows": 260,
+      "payoff_sha256": "dd42b568e768ac34ae2d3d9cd63edbedc7343f48f123ac0fa56ccce318be36f2",
+      "counts": {
+        "P1:MEASURED": 239,
+        "P2:MEASURED": 237,
+        "P3:MEASURED": 236,
+        "P4:MEASURED": 246,
+        "P5:MEASURED": 242,
+        "P5:UNAVAILABLE": 18,
+        "P2:UNAVAILABLE": 23,
+        "P3:UNAVAILABLE": 24,
+        "P1:UNAVAILABLE": 21,
+        "P4:UNAVAILABLE": 14
+      }
+    },
+    {
+      "symbol": "CAPUSDT",
+      "day": "2026-11-17",
+      "rc": 0,
+      "rows": 266,
+      "payoff_sha256": "d144c86d0ba1de48f0dcd691544d5af16a718a86d5fbec0ddf52d2e93b0de839",
+      "counts": {
+        "P1:MEASURED": 233,
+        "P2:MEASURED": 223,
+        "P3:MEASURED": 223,
+        "P4:MEASURED": 216,
+        "P5:MEASURED": 217,
+        "P1:UNAVAILABLE": 33,
+        "P4:UNAVAILABLE": 50,
+        "P5:UNAVAILABLE": 49,
+        "P2:UNAVAILABLE": 43,
+        "P3:UNAVAILABLE": 43
+      }
+    }
+  ],
+  "order_authorized": false,
+  "test_included": false
+}

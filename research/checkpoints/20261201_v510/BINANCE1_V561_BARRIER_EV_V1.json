@@ -1,0 +1,800 @@
+{
+  "scope": "development late calibration only, matched barrier/payoff profiles; conditional class mean approximation, not validated EV",
+  "models": [
+    {
+      "direction": "LONG",
+      "regime": -1,
+      "profile": "P1",
+      "state": "MEASURED",
+      "fit_n": 3346,
+      "eval_n": 3489,
+      "class_counts": [
+        813,
+        631,
+        1902
+      ],
+      "class_means": {
+        "ARM_FIRST": 0.4118733345168597,
+        "STOP_FIRST": -1.0498601343799947,
+        "TIMEOUT": -0.33662743548161705
+      },
+      "baseline_mean": -0.2892630323124942,
+      "rmse": 0.5099473913308005,
+      "baseline_rmse": 0.5092633198040137,
+      "eval": {
+        "n": 3489,
+        "mean": -0.2827118438660522,
+        "stress": -0.4427118438660522,
+        "wins": 1004,
+        "worst": -2.4115727422777544
+      },
+      "thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.16,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.21,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        }
+      ],
+      "arm_top5": {
+        "cut": 0.4610393059931863,
+        "n": 76,
+        "mean": -0.2930453326137338,
+        "stress": -0.4530453326137338,
+        "wins": 38,
+        "worst": -2.4115727422777544,
+        "days": 3
+      }
+    },
+    {
+      "direction": "LONG",
+      "regime": -1,
+      "profile": "P4",
+      "state": "MEASURED",
+      "fit_n": 3356,
+      "eval_n": 3467,
+      "class_counts": [
+        2185,
+        521,
+        650
+      ],
+      "class_means": {
+        "ARM_FIRST": 0.378248521447646,
+        "STOP_FIRST": -2.255131507991664,
+        "TIMEOUT": -0.8267694360178197
+      },
+      "baseline_mean": -0.26396025915141036,
+      "rmse": 0.9913441609410798,
+      "baseline_rmse": 0.9873331190163662,
+      "eval": {
+        "n": 3467,
+        "mean": -0.24188896263625762,
+        "stress": -0.4018889626362576,
+        "wins": 2206,
+        "worst": -5.14192143134967
+      },
+      "thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.16,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.21,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        }
+      ],
+      "arm_top5": {
+        "cut": 0.7130271129384395,
+        "n": 118,
+        "mean": -0.3146518594809534,
+        "stress": -0.47465185948095345,
+        "wins": 80,
+        "worst": -3.5625749977204224,
+        "days": 4
+      }
+    },
+    {
+      "direction": "LONG",
+      "regime": -1,
+      "profile": "P5",
+      "state": "MEASURED",
+      "fit_n": 3361,
+      "eval_n": 3470,
+      "class_counts": [
+        2332,
+        603,
+        426
+      ],
+      "class_means": {
+        "ARM_FIRST": 0.3709299830836,
+        "STOP_FIRST": -2.254789342014202,
+        "TIMEOUT": -0.91354616824132
+      },
+      "baseline_mean": -0.2629574294419551,
+      "rmse": 1.0409869290862892,
+      "baseline_rmse": 1.0355177155099509,
+      "eval": {
+        "n": 3470,
+        "mean": -0.24281236948944784,
+        "stress": -0.4028123694894479,
+        "wins": 2330,
+        "worst": -5.14192143134967
+      },
+      "thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.16,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.21,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        }
+      ],
+      "arm_top5": {
+        "cut": 0.7217481357104696,
+        "n": 136,
+        "mean": -0.30493334517095194,
+        "stress": -0.464933345170952,
+        "wins": 88,
+        "worst": -2.554901668969909,
+        "days": 4
+      }
+    },
+    {
+      "direction": "LONG",
+      "regime": 1,
+      "profile": "P1",
+      "state": "MEASURED",
+      "fit_n": 3292,
+      "eval_n": 3548,
+      "class_counts": [
+        906,
+        644,
+        1742
+      ],
+      "class_means": {
+        "ARM_FIRST": 0.413743408222908,
+        "STOP_FIRST": -1.0542236681298474,
+        "TIMEOUT": -0.33088291556502564
+      },
+      "baseline_mean": -0.2674564256804197,
+      "rmse": 0.575101071009957,
+      "baseline_rmse": 0.5735881928936448,
+      "eval": {
+        "n": 3548,
+        "mean": -0.2799615412488851,
+        "stress": -0.4399615412488851,
+        "wins": 1081,
+        "worst": -8.058053009660657
+      },
+      "thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 2,
+          "mean": 0.02460955713937918,
+          "stress": -0.13539044286062082,
+          "wins": 1,
+          "worst": -0.003413082561229741,
+          "days": 1
+        },
+        {
+          "threshold": 0.16,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.21,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        }
+      ],
+      "arm_top5": {
+        "cut": 0.5319261886747532,
+        "n": 77,
+        "mean": -0.3160432478208798,
+        "stress": -0.4760432478208798,
+        "wins": 32,
+        "worst": -2.820130534485763,
+        "days": 3
+      }
+    },
+    {
+      "direction": "LONG",
+      "regime": 1,
+      "profile": "P4",
+      "state": "MEASURED",
+      "fit_n": 3273,
+      "eval_n": 3543,
+      "class_counts": [
+        2101,
+        533,
+        639
+      ],
+      "class_means": {
+        "ARM_FIRST": 0.3611525318171753,
+        "STOP_FIRST": -2.3158603826803588,
+        "TIMEOUT": -0.8773027861471734
+      },
+      "baseline_mean": -0.31658068896082786,
+      "rmse": 1.0620560476911467,
+      "baseline_rmse": 1.0576729717317799,
+      "eval": {
+        "n": 3543,
+        "mean": -0.26961416792008647,
+        "stress": -0.42961416792008644,
+        "wins": 2281,
+        "worst": -8.107594748575684
+      },
+      "thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.16,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.21,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        }
+      ],
+      "arm_top5": {
+        "cut": 0.7319916697668329,
+        "n": 105,
+        "mean": -0.39140352621658825,
+        "stress": -0.5514035262165883,
+        "wins": 66,
+        "worst": -4.468750213711745,
+        "days": 4
+      }
+    },
+    {
+      "direction": "LONG",
+      "regime": 1,
+      "profile": "P5",
+      "state": "MEASURED",
+      "fit_n": 3299,
+      "eval_n": 3554,
+      "class_counts": [
+        2277,
+        603,
+        419
+      ],
+      "class_means": {
+        "ARM_FIRST": 0.3586170756066671,
+        "STOP_FIRST": -2.3084882042344312,
+        "TIMEOUT": -0.9900524456679048
+      },
+      "baseline_mean": -0.30017559282565415,
+      "rmse": 1.0982088973024615,
+      "baseline_rmse": 1.094294961242336,
+      "eval": {
+        "n": 3554,
+        "mean": -0.2610390936351817,
+        "stress": -0.42103909363518166,
+        "wins": 2411,
+        "worst": -8.107594748575684
+      },
+      "thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 4,
+          "mean": -0.05251309850023178,
+          "stress": -0.21251309850023178,
+          "wins": 3,
+          "worst": -0.8618786367414619,
+          "days": 2
+        },
+        {
+          "threshold": 0.16,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.21,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        }
+      ],
+      "arm_top5": {
+        "cut": 0.7394022995255232,
+        "n": 133,
+        "mean": -0.21318434884627774,
+        "stress": -0.3731843488462777,
+        "wins": 90,
+        "worst": -5.189347202644243,
+        "days": 4
+      }
+    },
+    {
+      "direction": "SHORT",
+      "regime": -1,
+      "profile": "P1",
+      "state": "MEASURED",
+      "fit_n": 3204,
+      "eval_n": 3297,
+      "class_counts": [
+        852,
+        662,
+        1690
+      ],
+      "class_means": {
+        "ARM_FIRST": 0.42315752652373323,
+        "STOP_FIRST": -1.0601208630384227,
+        "TIMEOUT": -0.3179131957860931
+      },
+      "baseline_mean": -0.2742019661709465,
+      "rmse": 0.5521736305500772,
+      "baseline_rmse": 0.5505057947158786,
+      "eval": {
+        "n": 3297,
+        "mean": -0.2667821860130586,
+        "stress": -0.4267821860130586,
+        "wins": 1050,
+        "worst": -2.218735944164405
+      },
+      "thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.16,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.21,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        }
+      ],
+      "arm_top5": {
+        "cut": 0.4905799036155876,
+        "n": 79,
+        "mean": -0.19116328799473775,
+        "stress": -0.3511632879947377,
+        "wins": 39,
+        "worst": -1.5695248189365827,
+        "days": 3
+      }
+    },
+    {
+      "direction": "SHORT",
+      "regime": -1,
+      "profile": "P4",
+      "state": "MEASURED",
+      "fit_n": 3185,
+      "eval_n": 3301,
+      "class_counts": [
+        2100,
+        527,
+        558
+      ],
+      "class_means": {
+        "ARM_FIRST": 0.3657700837469157,
+        "STOP_FIRST": -2.3492154471406854,
+        "TIMEOUT": -0.8331807938600247
+      },
+      "baseline_mean": -0.2935115377546349,
+      "rmse": 1.0775358499382646,
+      "baseline_rmse": 1.073349159105284,
+      "eval": {
+        "n": 3301,
+        "mean": -0.27068210062719233,
+        "stress": -0.43068210062719237,
+        "wins": 2158,
+        "worst": -4.950950587192557
+      },
+      "thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.16,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.21,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        }
+      ],
+      "arm_top5": {
+        "cut": 0.7258556634484384,
+        "n": 271,
+        "mean": -0.23641459140282173,
+        "stress": -0.39641459140282176,
+        "wins": 193,
+        "worst": -3.6176792698826654,
+        "days": 4
+      }
+    },
+    {
+      "direction": "SHORT",
+      "regime": -1,
+      "profile": "P5",
+      "state": "MEASURED",
+      "fit_n": 3186,
+      "eval_n": 3291,
+      "class_counts": [
+        2218,
+        606,
+        362
+      ],
+      "class_means": {
+        "ARM_FIRST": 0.35946419852202105,
+        "STOP_FIRST": -2.3418622337890733,
+        "TIMEOUT": -1.0012018956415947
+      },
+      "baseline_mean": -0.30894915492046243,
+      "rmse": 1.1217353113884592,
+      "baseline_rmse": 1.117522448802082,
+      "eval": {
+        "n": 3291,
+        "mean": -0.2708744711490602,
+        "stress": -0.4308744711490602,
+        "wins": 2258,
+        "worst": -4.950950587192557
+      },
+      "thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.16,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.21,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        }
+      ],
+      "arm_top5": {
+        "cut": 0.7375517834104509,
+        "n": 241,
+        "mean": -0.2811277789796679,
+        "stress": -0.44112777897966793,
+        "wins": 170,
+        "worst": -3.279577524292363,
+        "days": 4
+      }
+    },
+    {
+      "direction": "SHORT",
+      "regime": 1,
+      "profile": "P1",
+      "state": "MEASURED",
+      "fit_n": 3404,
+      "eval_n": 3190,
+      "class_counts": [
+        935,
+        558,
+        1911
+      ],
+      "class_means": {
+        "ARM_FIRST": 0.37910599702308745,
+        "STOP_FIRST": -1.047188107743388,
+        "TIMEOUT": -0.32278049117285057
+      },
+      "baseline_mean": -0.24873689058035872,
+      "rmse": 0.534274655304817,
+      "baseline_rmse": 0.532328283933554,
+      "eval": {
+        "n": 3190,
+        "mean": -0.26716853692037706,
+        "stress": -0.42716853692037704,
+        "wins": 958,
+        "worst": -2.4332298447671574
+      },
+      "thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.16,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.21,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        }
+      ],
+      "arm_top5": {
+        "cut": 0.5098294115959011,
+        "n": 69,
+        "mean": -0.13567210252249295,
+        "stress": -0.295672102522493,
+        "wins": 35,
+        "worst": -1.3911647905695854,
+        "days": 3
+      }
+    },
+    {
+      "direction": "SHORT",
+      "regime": 1,
+      "profile": "P4",
+      "state": "MEASURED",
+      "fit_n": 3367,
+      "eval_n": 3176,
+      "class_counts": [
+        2306,
+        458,
+        603
+      ],
+      "class_means": {
+        "ARM_FIRST": 0.35156992758354894,
+        "STOP_FIRST": -2.3141098901856676,
+        "TIMEOUT": -0.8409881709130302
+      },
+      "baseline_mean": -0.2246088339049389,
+      "rmse": 1.0372209715192036,
+      "baseline_rmse": 1.0365915488893542,
+      "eval": {
+        "n": 3176,
+        "mean": -0.2725361363274883,
+        "stress": -0.43253613632748833,
+        "wins": 2017,
+        "worst": -3.571744093443061
+      },
+      "thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 5,
+          "mean": -0.13601704025357075,
+          "stress": -0.2960170402535708,
+          "wins": 2,
+          "worst": -0.8569557101646061,
+          "days": 2
+        },
+        {
+          "threshold": 0.16,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.21,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        }
+      ],
+      "arm_top5": {
+        "cut": 0.7400392998914572,
+        "n": 113,
+        "mean": -0.08571166317313764,
+        "stress": -0.24571166317313764,
+        "wins": 82,
+        "worst": -2.5560917838637875,
+        "days": 4
+      }
+    },
+    {
+      "direction": "SHORT",
+      "regime": 1,
+      "profile": "P5",
+      "state": "MEASURED",
+      "fit_n": 3387,
+      "eval_n": 3179,
+      "class_counts": [
+        2438,
+        540,
+        409
+      ],
+      "class_means": {
+        "ARM_FIRST": 0.34767458895473413,
+        "STOP_FIRST": -2.3092940436390275,
+        "TIMEOUT": -0.8986513716252112
+      },
+      "baseline_mean": -0.22643535479425578,
+      "rmse": 1.0958692032875865,
+      "baseline_rmse": 1.0940349765613118,
+      "eval": {
+        "n": 3179,
+        "mean": -0.29172404120368767,
+        "stress": -0.4517240412036877,
+        "wins": 2112,
+        "worst": -3.7450427229382166
+      },
+      "thresholds": [
+        {
+          "threshold": 0.0,
+          "n": 19,
+          "mean": -0.021734027492170016,
+          "stress": -0.18173402749217002,
+          "wins": 15,
+          "worst": -2.2591666666666876,
+          "days": 3
+        },
+        {
+          "threshold": 0.16,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        },
+        {
+          "threshold": 0.21,
+          "n": 0,
+          "mean": null,
+          "stress": null,
+          "wins": 0,
+          "worst": null,
+          "days": 0
+        }
+      ],
+      "arm_top5": {
+        "cut": 0.7604798752001537,
+        "n": 122,
+        "mean": -0.22711389901830673,
+        "stress": -0.38711389901830673,
+        "wins": 88,
+        "worst": -2.5886269744835966,
+        "days": 4
+      }
+    }
+  ],
+  "model_sha256": "c7707d80ad22965e6dacee23993ee297942bc2bbdb545a616ac14e461b536cbc",
+  "test_used": false,
+  "order_authorized": false
+}

@@ -221,6 +221,11 @@ case "$MODE" in
       log "would start the 4 original NEAR collectors if not already running."
       exit 0
     fi
+    # Research checkpoint: explicit pause is not a live-ready deployment.
+    if [[ -e "$ROOT/config/RESEARCH_PAUSED" || -e "$HOME/binance1/config/RESEARCH_PAUSED" ]]; then
+      err "Research pause is active; no services started. Revalidate and explicitly lift pause first."
+      exit 3
+    fi
     log "Starting both stacks: SHORT1 ~/binance1 (dry-run as configured) and LONG1 ~/binance1-pro (may be LIVE)."
     log "No strategy/risk parameter changed. Launching risk and exchange stop first."
     if ! redis-cli ping >/dev/null 2>&1; then err "Redis unavailable; aborting start.";exit 1;fi

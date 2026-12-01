@@ -166,3 +166,15 @@ training_logs/
 
 # Public historical market ZIP cache, not source code
 research/local_market_data/
+
+# V5.10 research pause: local state and secret-bearing legacy envs
+.envy
+.envy.*
+.runtime_secrets.env
+**/.env
+**/.env.*
+run/ops/
+run/shadow/
+run/signal_center/
+*.before_*
+*.pause-tmp

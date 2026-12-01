@@ -1,0 +1,20 @@
+{
+ "schema":"pilot.integration.v1",
+ "mode":"SHADOW_ONLY",
+ "order_authorized":false,
+ "telegram_ready":false,
+ "symbols":["PIEVERSEUSDT","ARIAUSDT","ELSAUSDT","PROMUSDT","VVVUSDT","INJUSDT","PHAROSUSDT","AKEUSDT","QNTUSDT","CAPUSDT"],
+ "leverage":2,
+ "max_long":4,
+ "max_short":4,
+ "max_total":8,
+ "max_per_symbol":1,
+ "prearm":{"threshold":50,"lead_minutes":5,"grace":3,"ttl_minutes":45},
+ "amgg":{"quantiles":[0.98,0.99,0.992,0.995],"history_hours":24,"refresh_minutes":60},
+ "ignition":{"ret":0.10,"flow":0.20,"volume":1.2,"breakout_bars":10},
+ "exit":{"adaptive":true,"stop_roi":2,"continuation_seconds":300,"reversal_seconds":900,"flow_exit":false},
+ "correlation":{"mode":"observe","threshold":0.50,"windows_5m":[288,864,2016]},
+ "cost_pct":0.14,
+ "model_target":"directional next-open to 5m close gross return >= 1%",
+ "production_authorized":false
+}
